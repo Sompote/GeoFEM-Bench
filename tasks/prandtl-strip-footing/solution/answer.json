@@ -1,0 +1,7 @@
+{
+ "task": "prandtl-strip-footing",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "ultimate_bearing_pressure": 257.07963267948963
+ }
+}

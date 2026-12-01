@@ -1,0 +1,19 @@
+mesh: 46 elements (15-noded triangles, 46 of them 25-noded quadrilaterals), 837 nodes, 0 interfaces
+phase Shake (dynamic)
+  out-of-balance of the phase before (2.019e-10 kN) kept: no static change in this phase
+  dynamic: 14 s in 3500 steps of 4.0000e-3 s, Newmark β = 0.25, γ = 0.5; boundaries x min Tied, x max Tied, base None, 184 supports released
+  3500 time steps of 4.000e-3 s to t = 14.0000 s, 0 plastic points
+  (7.3 s)
+mesh: 46 elements (15-noded triangles, 46 of them 25-noded quadrilaterals), 837 nodes, 0 interfaces
+phase Shake (dynamic)
+  out-of-balance of the phase before (2.019e-10 kN) kept: no static change in this phase
+  dynamic: 14 s in 3500 steps of 4.0000e-3 s, Newmark β = 0.25, γ = 0.5; boundaries x min Tied, x max Tied, base None, 184 supports released
+  3500 time steps of 4.000e-3 s to t = 14.0000 s, 0 plastic points
+  (7.1 s)
+mesh: 46 elements (15-noded triangles, 46 of them 25-noded quadrilaterals), 837 nodes, 0 interfaces
+phase Shake (dynamic)
+  out-of-balance of the phase before (2.019e-10 kN) kept: no static change in this phase
+  dynamic: 14 s in 3500 steps of 4.0000e-3 s, Newmark β = 0.25, γ = 0.5; boundaries x min Tied, x max Tied, base None, 184 supports released
+  3500 time steps of 4.000e-3 s to t = 14.0000 s, 0 plastic points
+  (7.3 s)
+wrote /root/gb_out/t2d_ray/rayleigh.csv

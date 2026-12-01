@@ -1,0 +1,7 @@
+mesh: 198 elements (15-noded triangles, 198 of them 25-noded quadrilaterals), 3573 nodes, 0 interfaces
+phase Shake (dynamic)
+  out-of-balance of the phase before (5.898e-9 kN) kept: no static change in this phase
+  dynamic: 25 s in 5000 steps of 5.0000e-3 s, Newmark β = 0.25, γ = 0.5; boundaries x min Tied, x max Tied, base None, 792 supports released
+  5000 time steps of 5.000e-3 s to t = 25.0000 s, 0 plastic points
+  (27.0 s)
+wrote /root/gb_out/t2d_gvda/gvda_E.csv

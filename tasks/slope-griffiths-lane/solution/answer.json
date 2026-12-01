@@ -1,0 +1,7 @@
+{
+ "task": "slope-griffiths-lane",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "factor_of_safety": 1.4
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "task": "gvda-site-response",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "pga_E": 0.08214441,
+  "pga_N": 0.034075798
+ }
+}

@@ -1,0 +1,8 @@
+k10 H=1.0 footing slice: HS 13.923 mm (Tellus 2D 14.00, 10 steps, 11.0 s), HS small 12.571 mm (12.65, 23 steps, 18.8 s), MC E = Eurref 5.697 mm (6.06); FoS HS 1.802 / HS small 1.605 / MC 1.938 (Tellus 2D 1.466 / 1.469)
+k100 H=1.0 footing slice: HS 13.923 mm (Tellus 2D 14.00, 10 steps, 11.6 s), HS small 12.570 mm (12.65, 23 steps, 18.3 s), MC E = Eurref 5.697 mm (6.06); FoS HS 1.743 / HS small 1.605 / MC 1.627 (Tellus 2D 1.466 / 1.469)
+k100cap H=1.0 footing slice: HS 13.923 mm (Tellus 2D 14.00, 10 steps, 11.7 s), HS small 12.570 mm (12.65, 23 steps, 18.9 s), MC E = Eurref 5.697 mm (6.06); FoS HS 1.743 / HS small 1.605 / MC 1.627 (Tellus 2D 1.466 / 1.469)
+strict H=1.0 footing slice: HS 13.923 mm (Tellus 2D 14.00, 10 steps, 12.9 s), HS small 12.571 mm (12.65, 23 steps, 18.6 s), MC E = Eurref 5.697 mm (6.06); FoS HS 1.741 / HS small 1.605 / MC 1.627 (Tellus 2D 1.466 / 1.469)
+k100cap H=0.5 footing slice: HS 14.018 mm (Tellus 2D 14.00, 12 steps, 81.0 s), HS small 12.627 mm (12.65, 37 steps, 164.4 s), MC E = Eurref 5.820 mm (6.06); FoS HS 1.355 / HS small 1.369 / MC 1.358 (Tellus 2D 1.466 / 1.469)
+k100 H=0.5 footing slice: HS 14.018 mm (Tellus 2D 14.00, 12 steps, 81.9 s), HS small 12.627 mm (12.65, 37 steps, 164.2 s), MC E = Eurref 5.820 mm (6.06); FoS HS 1.355 / HS small 1.369 / MC 1.358 (Tellus 2D 1.466 / 1.469)
+k10 H=0.5 footing slice: HS 14.018 mm (Tellus 2D 14.00, 12 steps, 84.8 s), HS small 12.656 mm (12.65, 37 steps, 165.5 s), MC E = Eurref 5.820 mm (6.06); FoS HS 1.463 / HS small 1.402 / MC 1.446 (Tellus 2D 1.466 / 1.469)
+strict H=0.5 footing slice: HS 14.018 mm (Tellus 2D 14.00, 12 steps, 81.3 s), HS small 12.617 mm (12.65, 36 steps, 169.7 s), MC E = Eurref 5.820 mm (6.06); FoS HS 1.355 / HS small 1.377 / MC 1.405 (Tellus 2D 1.466 / 1.469)

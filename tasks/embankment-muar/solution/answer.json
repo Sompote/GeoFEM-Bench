@@ -1,0 +1,8 @@
+{
+ "task": "embankment-muar",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "failure_height": 5.5,
+  "centre_settlement_H4m": 0.39
+ }
+}

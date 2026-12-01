@@ -1,0 +1,4 @@
+
+thread 'main' (6446) panicked at fem/src/tri.rs:16:9:
+triangle order must be 2 or 4
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
