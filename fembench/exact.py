@@ -211,3 +211,25 @@ def elastic_rock_amplification(f, H, Vs, rho, Vr, rhor):
     1 / |cos kH + i alpha sin kH|, alpha = rho Vs / (rhor Vr) (Kramer 1996)."""
     kH, al = 2 * math.pi * f * H / Vs, rho * Vs / (rhor * Vr)
     return 1 / abs(complex(math.cos(kH), al * math.sin(kH)))
+
+
+def davis_infinite_slope(c, phi_deg, z, beta_deg, gamma, gamma_sat=None, gw=9.81):
+    """Strength-reduction factor of an infinite slope with zero dilatancy (psi = 0). The slope cannot strain along
+    its length, so with psi = 0 plastic flow is admissible only on the reduced strength of Davis (1968): failure on
+    the base when tau = c_F cos(phi_F) + sigma'_n sin(phi_F), with c_F = c/F and tan(phi_F) = tan(phi)/F. Dry soil
+    of unit weight gamma, or slope-parallel seepage with the water table at the surface when gamma_sat is given
+    (u = gw z cos^2 beta). For associated flow the limit-equilibrium formula applies instead."""
+    b = math.radians(beta_deg); t = math.tan(math.radians(phi_deg))
+    if gamma_sat is None:
+        sig, tau = gamma * z * math.cos(b) ** 2, gamma * z * math.sin(b) * math.cos(b)
+    else:
+        sig, tau = (gamma_sat - gw) * z * math.cos(b) ** 2, gamma_sat * z * math.sin(b) * math.cos(b)
+    g = lambda F: (c / F) * math.cos(math.atan(t / F)) + sig * math.sin(math.atan(t / F)) - tau
+    lo, hi = 0.2, 10.0
+    for _ in range(200):
+        mid = 0.5 * (lo + hi)
+        if g(mid) > 0:
+            lo = mid
+        else:
+            hi = mid
+    return 0.5 * (lo + hi)

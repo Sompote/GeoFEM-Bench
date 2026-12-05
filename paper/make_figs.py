@@ -677,7 +677,8 @@ with open(os.path.join(HERE, "gen_results.tex"), "a") as f:
     f.write(f"\\newcommand{{\\davisSeep}}{{{dS:.3f}}}\n\\newcommand{{\\davisDry}}{{{dD:.3f}}}\n"
             f"\\newcommand{{\\fsSeepAgent}}{{{gS:.3g}}}\n\\newcommand{{\\fsDryAgent}}{{{gD:.3g}}}\n"
             f"\\newcommand{{\\devSeepDavis}}{{{100 * (gS - dS) / dS:+.1f}}}\n\\newcommand{{\\devDryDavis}}{{{100 * (gD - dD) / dD:+.1f}}}\n"
-            f"\\newcommand{{\\refSeep}}{{{rs_['infinite-slope-seepage']['q'][0]['reference']:.3f}}}\n\\newcommand{{\\refDry}}{{{rs_['infinite-slope-dry']['q'][0]['reference']:.3f}}}\n")
+            f"\\newcommand{{\\refSeep}}{{{(10.0 + (20.0 - 9.81) * 3.0 * _m.cos(_m.radians(20)) ** 2 * _m.tan(_m.radians(32))) / (20.0 * 3.0 * _m.sin(_m.radians(20)) * _m.cos(_m.radians(20))):.3f}}}\n"
+            f"\\newcommand{{\\refDry}}{{{(5.0 + 19.0 * 4.0 * _m.cos(_m.radians(25)) ** 2 * _m.tan(_m.radians(30))) / (19.0 * 4.0 * _m.sin(_m.radians(25)) * _m.cos(_m.radians(25))):.3f}}}\n")   # limit equilibrium, the version 0.2 references
 print("failure analysis written: Davis", round(dS, 3), round(dD, 3))
 
 
