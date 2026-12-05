@@ -1,0 +1,3011 @@
+{
+  "format": "tellus3d-project",
+  "version": 1,
+  "extent": [
+    0.0,
+    0.0,
+    0.443113,
+    0.443113
+  ],
+  "materials": [
+    {
+      "name": "Sand",
+      "colour": [
+        230,
+        200,
+        120
+      ],
+      "model": "mohr_coulomb",
+      "gamma_unsat": 17.0,
+      "gamma_sat": 20.0,
+      "e": 30000.0,
+      "nu": 0.3,
+      "c": 1.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Clay",
+      "colour": [
+        150,
+        170,
+        210
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 18.0,
+      "gamma_sat": 18.0,
+      "e": 2000.0,
+      "nu": 0.0,
+      "c": 5.0,
+      "phi": 25.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "undrained",
+      "k_h": 0.0000864,
+      "k_v": 0.0000864,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Smear",
+      "colour": [
+        200,
+        120,
+        120
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 18.0,
+      "gamma_sat": 18.0,
+      "e": 2000.0,
+      "nu": 0.0,
+      "c": 1.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "undrained",
+      "k_h": 0.0000288,
+      "k_v": 0.0000288,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Cap",
+      "colour": [
+        140,
+        140,
+        200
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 18.0,
+      "gamma_sat": 18.0,
+      "e": 100000000.0,
+      "nu": 0.0,
+      "c": 1.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "undrained",
+      "k_h": 1e-12,
+      "k_v": 1e-12,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "layers": [],
+  "boreholes": [],
+  "volumes": [
+    {
+      "name": "ClayCell",
+      "min": [
+        0.0,
+        0.0,
+        -0.1
+      ],
+      "max": [
+        0.443113,
+        0.443113,
+        0.0
+      ],
+      "material": 1,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.443113,
+          0.0
+        ],
+        [
+          0.443113,
+          0.443113
+        ],
+        [
+          0.0,
+          0.443113
+        ]
+      ],
+      "top": 0.0,
+      "bottom": -0.1
+    },
+    {
+      "name": "Smear",
+      "min": [
+        0.0,
+        0.0,
+        -0.1
+      ],
+      "max": [
+        0.05,
+        0.05,
+        0.0
+      ],
+      "material": 2,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.05,
+          0.0
+        ],
+        [
+          0.049039,
+          0.009755
+        ],
+        [
+          0.046194,
+          0.019134
+        ],
+        [
+          0.041573,
+          0.027779
+        ],
+        [
+          0.035355,
+          0.035355
+        ],
+        [
+          0.027779,
+          0.041573
+        ],
+        [
+          0.019134,
+          0.046194
+        ],
+        [
+          0.009755,
+          0.049039
+        ],
+        [
+          0.0,
+          0.05
+        ]
+      ],
+      "top": 0.0,
+      "bottom": -0.1,
+      "size": 0.012
+    },
+    {
+      "name": "Drain",
+      "min": [
+        0.0,
+        0.0,
+        -0.1
+      ],
+      "max": [
+        0.025,
+        0.025,
+        0.0
+      ],
+      "material": 1,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.025,
+          0.0
+        ],
+        [
+          0.02452,
+          0.004877
+        ],
+        [
+          0.023097,
+          0.009567
+        ],
+        [
+          0.020787,
+          0.013889
+        ],
+        [
+          0.017678,
+          0.017678
+        ],
+        [
+          0.013889,
+          0.020787
+        ],
+        [
+          0.009567,
+          0.023097
+        ],
+        [
+          0.004877,
+          0.02452
+        ],
+        [
+          0.0,
+          0.025
+        ]
+      ],
+      "top": 0.0,
+      "bottom": -0.1
+    },
+    {
+      "name": "Cap",
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        0.443113,
+        0.443113,
+        0.05
+      ],
+      "material": 3,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.443113,
+          0.0
+        ],
+        [
+          0.443113,
+          0.443113
+        ],
+        [
+          0.0,
+          0.443113
+        ]
+      ],
+      "top": 0.05,
+      "bottom": 0.0
+    }
+  ],
+  "loads": [
+    {
+      "name": "Plate",
+      "geom": {
+        "kind": "surface",
+        "rect": [
+          0.0,
+          0.0,
+          0.443113,
+          0.443113
+        ],
+        "z": 0.05
+      },
+      "dir": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "plates": [],
+  "piles": [],
+  "tunnels": [],
+  "drains": [],
+  "pools": [],
+  "open_sides": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "initial": {
+    "method": "k0",
+    "head": 0.05,
+    "from_boreholes": false,
+    "layers_on": [],
+    "volumes_on": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "seepage": false,
+    "pools": []
+  },
+  "phases": [
+    {
+      "name": "Load_undrained",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=0.05d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.05,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=0.1d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.05,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=0.25d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.15,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=0.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.25,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=1d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=1.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=2d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=2.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=3d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=3.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=4d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=4.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=5.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=6d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=6.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=7d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=7.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=8d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=8.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=9d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=9.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=10d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=10.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=11d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=11.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=12d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=12.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=13d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=13.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=14d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=14.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=15d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=15.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=16d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=16.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=17d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=17.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=18d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=18.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=19d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=19.5d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=20d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 0.5,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=25d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 5.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=30d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 5.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=40d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 10.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=60d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 20.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=100d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 40.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=200d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 100.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "t=1000d",
+      "calc": "consolidation",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -50.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": 0.05,
+      "from_boreholes": false,
+      "time": 800.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    }
+  ],
+  "element_size": 0.08,
+  "refine": [],
+  "pore_profile": [],
+  "free_water": null,
+  "signals": [],
+  "monitors": [],
+  "sides": {
+    "x_min": "normal",
+    "x_max": "normal",
+    "y_min": "normal",
+    "y_max": "normal",
+    "bottom": "fixed"
+  },
+  "supports": [
+    {
+      "name": "drainwall",
+      "line": [
+        [
+          0.025,
+          0.0
+        ],
+        [
+          0.02452,
+          0.004877
+        ],
+        [
+          0.023097,
+          0.009567
+        ],
+        [
+          0.020787,
+          0.013889
+        ],
+        [
+          0.017678,
+          0.017678
+        ],
+        [
+          0.013889,
+          0.020787
+        ],
+        [
+          0.009567,
+          0.023097
+        ],
+        [
+          0.004877,
+          0.02452
+        ],
+        [
+          0.0,
+          0.025
+        ]
+      ],
+      "condition": "horizontal"
+    }
+  ]
+}

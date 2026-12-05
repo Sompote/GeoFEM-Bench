@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 jobs/
+
+# blind-run operational files (machine IPs, logs) and duplicate archives
+tools/blind/state/
+tools/blind/boxes/
+tools/blind/results.tgz

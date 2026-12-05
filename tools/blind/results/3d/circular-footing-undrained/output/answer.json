@@ -1,0 +1,8 @@
+{
+  "task": "circular-footing-undrained",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "q_ult_smooth": 220.0,
+    "q_ult_rough": 245.0
+  }
+}

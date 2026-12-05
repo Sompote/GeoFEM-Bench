@@ -1,0 +1,432 @@
+{
+  "format": "tellus3d-project",
+  "version": 1,
+  "extent": [
+    0.0,
+    0.0,
+    160.0,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "Soil",
+      "colour": [
+        230,
+        200,
+        120
+      ],
+      "model": "mohr_coulomb",
+      "gamma_unsat": 19.0,
+      "gamma_sat": 19.0,
+      "e": 20000.0,
+      "nu": 0.3,
+      "c": 5.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Bedrock",
+      "colour": [
+        150,
+        170,
+        210
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 22.0,
+      "gamma_sat": 22.0,
+      "e": 20000000.0,
+      "nu": 0.2,
+      "c": 5.0,
+      "phi": 25.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "SoilElasticEnd",
+      "colour": [
+        200,
+        120,
+        120
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 19.0,
+      "gamma_sat": 19.0,
+      "e": 20000.0,
+      "nu": 0.3,
+      "c": 5.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "layers": [],
+  "boreholes": [],
+  "volumes": [
+    {
+      "name": "Bedrock",
+      "min": [
+        0.0,
+        0.0,
+        -5.0
+      ],
+      "max": [
+        160.0,
+        2.0,
+        70.6092
+      ],
+      "material": 1,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          160.0,
+          0.0
+        ],
+        [
+          160.0,
+          2.0
+        ],
+        [
+          0.0,
+          2.0
+        ]
+      ],
+      "top": {
+        "section": {
+          "along": "x",
+          "points": [
+            [
+              0.0,
+              70.6092
+            ],
+            [
+              160.0,
+              -4.0
+            ]
+          ]
+        }
+      },
+      "bottom": -5.0
+    },
+    {
+      "name": "SoilLayer",
+      "min": [
+        0.0,
+        0.0,
+        -4.0
+      ],
+      "max": [
+        160.0,
+        2.0,
+        74.6092
+      ],
+      "material": 0,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          160.0,
+          0.0
+        ],
+        [
+          160.0,
+          2.0
+        ],
+        [
+          0.0,
+          2.0
+        ]
+      ],
+      "top": {
+        "section": {
+          "along": "x",
+          "points": [
+            [
+              0.0,
+              74.6092
+            ],
+            [
+              160.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "bottom": {
+        "on": "Bedrock",
+        "face": "top",
+        "offset": 0.0
+      }
+    },
+    {
+      "name": "EndUp",
+      "min": [
+        0.0,
+        0.0,
+        66.87874000000001
+      ],
+      "max": [
+        8.0,
+        2.0,
+        74.6092
+      ],
+      "material": 2,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          8.0,
+          0.0
+        ],
+        [
+          8.0,
+          2.0
+        ],
+        [
+          0.0,
+          2.0
+        ]
+      ],
+      "top": {
+        "section": {
+          "along": "x",
+          "points": [
+            [
+              0.0,
+              74.6092
+            ],
+            [
+              160.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "bottom": {
+        "on": "Bedrock",
+        "face": "top",
+        "offset": 0.0
+      }
+    },
+    {
+      "name": "EndDown",
+      "min": [
+        152.0,
+        0.0,
+        -4.0
+      ],
+      "max": [
+        160.0,
+        2.0,
+        3.730460000000008
+      ],
+      "material": 2,
+      "plan": [
+        [
+          152.0,
+          0.0
+        ],
+        [
+          160.0,
+          0.0
+        ],
+        [
+          160.0,
+          2.0
+        ],
+        [
+          152.0,
+          2.0
+        ]
+      ],
+      "top": {
+        "section": {
+          "along": "x",
+          "points": [
+            [
+              0.0,
+              74.6092
+            ],
+            [
+              160.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "bottom": {
+        "on": "Bedrock",
+        "face": "top",
+        "offset": 0.0
+      }
+    }
+  ],
+  "loads": [],
+  "plates": [],
+  "piles": [],
+  "tunnels": [],
+  "drains": [],
+  "pools": [],
+  "open_sides": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "initial": {
+    "method": "gravity",
+    "head": -100.0,
+    "from_boreholes": false,
+    "layers_on": [],
+    "volumes_on": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "seepage": false,
+    "pools": []
+  },
+  "phases": [
+    {
+      "name": "Gravity",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "loads": [],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "SRF",
+      "calc": "safety",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "loads": [],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    }
+  ],
+  "element_size": 0.8,
+  "refine": [],
+  "pore_profile": [],
+  "free_water": null,
+  "signals": [],
+  "monitors": [],
+  "sides": {
+    "x_min": "normal",
+    "x_max": "normal",
+    "y_min": "normal",
+    "y_max": "normal",
+    "bottom": "fixed"
+  }
+}

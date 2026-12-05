@@ -1,0 +1,7 @@
+{
+  "task": "strip-footing-ngamma-rough",
+  "software": "Tellus3D 4.4.4",
+  "quantities": {
+    "q_ult": 257.0
+  }
+}

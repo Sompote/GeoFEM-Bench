@@ -1,0 +1,7 @@
+{
+  "task": "rigid-circular-footing-settlement",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "footing_settlement": 7.1
+  }
+}

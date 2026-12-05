@@ -1,0 +1,8 @@
+{
+ "task": "gravity-column",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "top_settlement": 0.26742857142857146,
+  "sigma_h_10m": 77.14285714285715
+ }
+}

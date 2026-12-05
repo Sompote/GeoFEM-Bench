@@ -1,0 +1,7 @@
+{
+ "task": "strip-footing-inclined-undrained",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "V_ult": 448.40192817759333
+ }
+}

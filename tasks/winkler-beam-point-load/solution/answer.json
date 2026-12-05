@@ -1,0 +1,8 @@
+{
+ "task": "winkler-beam-point-load",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "deflection_max": 11.8217701125397,
+  "moment_max": 264.342815860141
+ }
+}

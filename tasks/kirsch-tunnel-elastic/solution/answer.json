@@ -1,0 +1,8 @@
+{
+ "task": "kirsch-tunnel-elastic",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "hoop_stress_springline": 5000.0,
+  "hoop_stress_crown": 1000.0
+ }
+}

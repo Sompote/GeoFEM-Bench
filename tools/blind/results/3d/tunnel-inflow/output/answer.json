@@ -1,0 +1,7 @@
+{
+  "task": "tunnel-inflow",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "inflow": 4.865e-05
+  }
+}

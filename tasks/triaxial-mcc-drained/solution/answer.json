@@ -1,0 +1,8 @@
+{
+ "task": "triaxial-mcc-drained",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "q_failure": 300.0,
+  "volumetric_strain_failure": 0.09599828525561208
+ }
+}

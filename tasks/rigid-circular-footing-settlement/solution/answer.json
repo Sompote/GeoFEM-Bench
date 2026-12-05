@@ -1,0 +1,7 @@
+{
+ "task": "rigid-circular-footing-settlement",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "footing_settlement": 7.14712328691678
+ }
+}

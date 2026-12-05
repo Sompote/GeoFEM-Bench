@@ -1,0 +1,8 @@
+{
+ "task": "rectangular-load-stress",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "sigma_z_1m": 70.08859302811948,
+  "sigma_z_2m": 33.61075806935968
+ }
+}

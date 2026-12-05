@@ -1,0 +1,7 @@
+{
+ "task": "tunnel-inflow",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "inflow": 4.862028665534242e-05
+ }
+}

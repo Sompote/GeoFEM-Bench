@@ -1,0 +1,7 @@
+{
+ "task": "dam-free-surface-seepage",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "discharge": 2.9999999999999997e-06
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "task": "embankment-muar",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "failure_height": 4.4,
+    "centre_settlement_H4m": 0.234
+  }
+}

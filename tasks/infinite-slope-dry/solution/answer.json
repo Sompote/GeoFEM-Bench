@@ -1,0 +1,7 @@
+{
+ "task": "infinite-slope-dry",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "factor_of_safety": 1.4098957648526138
+ }
+}

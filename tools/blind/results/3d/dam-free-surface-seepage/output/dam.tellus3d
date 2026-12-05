@@ -1,0 +1,221 @@
+{
+  "format": "tellus3d-project",
+  "version": 1,
+  "extent": [
+    -1.0,
+    0.0,
+    11.0,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "DamSoil",
+      "colour": [
+        230,
+        200,
+        120
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 17.0,
+      "gamma_sat": 20.0,
+      "e": 30000.0,
+      "nu": 0.3,
+      "c": 1.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 0.0864,
+      "k_v": 0.0864,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Clay",
+      "colour": [
+        150,
+        170,
+        210
+      ],
+      "model": "mohr_coulomb",
+      "gamma_unsat": 16.0,
+      "gamma_sat": 18.0,
+      "e": 10000.0,
+      "nu": 0.3,
+      "c": 5.0,
+      "phi": 25.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "layers": [],
+  "boreholes": [],
+  "volumes": [
+    {
+      "name": "Dam",
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        10.0,
+        1.0,
+        10.0
+      ],
+      "material": 0,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          0.0
+        ],
+        [
+          10.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "top": 10.0,
+      "bottom": 0.0
+    }
+  ],
+  "loads": [],
+  "plates": [],
+  "piles": [],
+  "tunnels": [],
+  "drains": [],
+  "pools": [
+    {
+      "name": "Reservoir",
+      "rect": [
+        -1.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Tailwater",
+      "rect": [
+        10.0,
+        0.0,
+        11.0,
+        1.0
+      ]
+    }
+  ],
+  "open_sides": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "initial": {
+    "method": "gravity",
+    "head": -2.0,
+    "from_boreholes": false,
+    "layers_on": [],
+    "volumes_on": [
+      true
+    ],
+    "seepage": true,
+    "pools": [
+      [
+        true,
+        8.0
+      ],
+      [
+        true,
+        2.0
+      ]
+    ]
+  },
+  "phases": [
+    {
+      "name": "Phase_1",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [],
+      "volumes_on": [
+        true
+      ],
+      "loads": [],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -2.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": true,
+      "pools": [
+        [
+          true,
+          8.0
+        ],
+        [
+          true,
+          2.0
+        ]
+      ],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    }
+  ],
+  "element_size": 0.5,
+  "refine": [],
+  "pore_profile": [],
+  "free_water": null,
+  "signals": [],
+  "monitors": [],
+  "sides": {
+    "x_min": "normal",
+    "x_max": "normal",
+    "y_min": "normal",
+    "y_max": "normal",
+    "bottom": "fixed"
+  }
+}

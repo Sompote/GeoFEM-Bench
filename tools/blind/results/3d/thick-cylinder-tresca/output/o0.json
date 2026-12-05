@@ -1,0 +1,17 @@
+[
+ {
+  "server": {
+   "name": "tellus3d",
+   "title": "Tellus3D geotechnical FE",
+   "version": "0.1.0"
+  }
+ },
+ {
+  "call": "get_compute",
+  "args": {},
+  "result": {
+   "gpu": false,
+   "where": "this computer"
+  }
+ }
+]

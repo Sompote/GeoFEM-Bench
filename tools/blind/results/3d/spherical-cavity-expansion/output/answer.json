@@ -1,0 +1,7 @@
+{
+  "task": "spherical-cavity-expansion",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "p_limit": 570.0
+  }
+}

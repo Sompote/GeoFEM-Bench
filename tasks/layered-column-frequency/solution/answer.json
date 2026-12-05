@@ -1,0 +1,7 @@
+{
+ "task": "layered-column-frequency",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "f1": 2.8164357789948156
+ }
+}

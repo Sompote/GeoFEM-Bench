@@ -1,0 +1,8 @@
+{
+  "task": "gravity-column",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "top_settlement": 0.26743,
+    "sigma_h_10m": 77.14
+  }
+}

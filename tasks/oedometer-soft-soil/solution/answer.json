@@ -1,0 +1,7 @@
+{
+ "task": "oedometer-soft-soil",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "compression": 1.3862943611198906
+ }
+}

@@ -1,0 +1,1456 @@
+{
+ "format": "tellus3d-project",
+ "version": 1,
+ "extent": [
+  0.0,
+  0.0,
+  1.0,
+  1.0
+ ],
+ "materials": [
+  {
+   "name": "Clay",
+   "colour": [
+    230,
+    200,
+    120
+   ],
+   "model": "linear_elastic",
+   "gamma_unsat": 0.0,
+   "gamma_sat": 0.0,
+   "e": 2000.0,
+   "nu": 0.0,
+   "c": 1.0,
+   "phi": 30.0,
+   "psi": 0.0,
+   "k0": null,
+   "hs": null,
+   "ssc": null,
+   "drainage": "undrained",
+   "k_h": 8.807339449541284e-05,
+   "k_v": 8.807339449541284e-05,
+   "rayleigh": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "layers": [
+  0
+ ],
+ "boreholes": [
+  {
+   "name": "BH",
+   "x": 0.5,
+   "y": 0.5,
+   "top": 0.0,
+   "thicknesses": [
+    10.0
+   ],
+   "water": 0.0
+  }
+ ],
+ "volumes": [],
+ "loads": [
+  {
+   "name": "q",
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "z": 0.0
+   },
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "plates": [],
+ "piles": [],
+ "tunnels": [],
+ "drains": [],
+ "pools": [],
+ "open_sides": [
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "initial": {
+  "method": "k0",
+  "head": 0.0,
+  "from_boreholes": false,
+  "layers_on": [
+   true
+  ],
+  "volumes_on": [],
+  "seepage": false,
+  "pools": []
+ },
+ "phases": [
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.05",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -5.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.10",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -10.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.15",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -15.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.20",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -20.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.25",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -25.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.30",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -30.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.35",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -35.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.40",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -40.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.45",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -45.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.50",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -50.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.55",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -55.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.60",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -60.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.65",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -65.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.70",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -70.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.75",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -75.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.80",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -80.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.85",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -85.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.90",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -90.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_0.95",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -95.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "ramp_1.00",
+   "time": 18.2625,
+   "loads": [
+    [
+     true,
+     -100.0
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_1.25",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_1.50",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_1.75",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_2.00",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_2.25",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_2.50",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_2.75",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "consolidation",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": 0,
+   "layers_on": [
+    true
+   ],
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "tunnels": [],
+   "volumes_on": [],
+   "name": "hold_3.00",
+   "time": 91.3125,
+   "loads": [
+    [
+     true,
+     -100
+    ]
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  }
+ ],
+ "element_size": 0.5,
+ "refine": [],
+ "pore_profile": [],
+ "free_water": null,
+ "signals": [],
+ "monitors": [],
+ "sides": {
+  "x_min": "normal",
+  "x_max": "normal",
+  "y_min": "normal",
+  "y_max": "normal",
+  "bottom": "fixed"
+ }
+}

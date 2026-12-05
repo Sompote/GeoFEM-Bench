@@ -1,0 +1,7 @@
+{
+  "task": "strip-footing-surcharge-undrained",
+  "software": "Tellus3D (MCP server build, project format v1)",
+  "quantities": {
+    "q_ult": 175.1
+  }
+}

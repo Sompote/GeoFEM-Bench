@@ -1,0 +1,8 @@
+{
+ "task": "winkler-lateral-pile",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "head_deflection": 3.9763536438352536,
+  "moment_max": 81.07853848579668
+ }
+}

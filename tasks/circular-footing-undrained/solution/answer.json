@@ -1,0 +1,8 @@
+{
+ "task": "circular-footing-undrained",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "q_ult_smooth": 227.60000000000002,
+  "q_ult_rough": 242.0
+ }
+}

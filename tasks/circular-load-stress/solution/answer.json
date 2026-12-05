@@ -1,0 +1,8 @@
+{
+ "task": "circular-load-stress",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "sigma_z_1m": 64.64466094067262,
+  "sigma_z_2m": 28.44582472000672
+ }
+}

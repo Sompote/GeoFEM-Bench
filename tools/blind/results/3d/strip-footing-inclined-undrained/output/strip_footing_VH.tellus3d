@@ -1,0 +1,340 @@
+{
+  "format": "tellus3d-project",
+  "version": 1,
+  "extent": [
+    -8.0,
+    0.0,
+    8.0,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "Footing",
+      "colour": [
+        230,
+        200,
+        120
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 0.0,
+      "gamma_sat": 0.0,
+      "e": 30000000.0,
+      "nu": 0.2,
+      "c": 1.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Clay",
+      "colour": [
+        150,
+        170,
+        210
+      ],
+      "model": "mohr_coulomb",
+      "gamma_unsat": 20.0,
+      "gamma_sat": 20.0,
+      "e": 15000.0,
+      "nu": 0.49,
+      "c": 50.0,
+      "phi": 0.0,
+      "psi": 0.0,
+      "k0": 1.0,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "layers": [
+    1
+  ],
+  "boreholes": [
+    {
+      "name": "BH1",
+      "x": 0.0,
+      "y": 0.25,
+      "top": 0.0,
+      "thicknesses": [
+        6.0
+      ],
+      "water": null
+    }
+  ],
+  "volumes": [
+    {
+      "name": "FineZone",
+      "min": [
+        -3.5,
+        0.0,
+        -2.5
+      ],
+      "max": [
+        3.5,
+        0.5,
+        0.0
+      ],
+      "material": 1,
+      "plan": [
+        [
+          -3.5,
+          0.0
+        ],
+        [
+          3.5,
+          0.0
+        ],
+        [
+          3.5,
+          0.5
+        ],
+        [
+          -3.5,
+          0.5
+        ]
+      ],
+      "top": 0.0,
+      "bottom": -2.5,
+      "size": 0.1
+    },
+    {
+      "name": "FootingBlock",
+      "min": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        1.0,
+        0.5,
+        0.3
+      ],
+      "material": 0,
+      "plan": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          -1.0,
+          0.5
+        ]
+      ],
+      "top": 0.3,
+      "bottom": 0.0,
+      "size": 0.1
+    }
+  ],
+  "loads": [
+    {
+      "name": "V",
+      "geom": {
+        "kind": "surface",
+        "rect": [
+          -1.0,
+          0.0,
+          1.0,
+          0.5
+        ],
+        "z": 0.3
+      },
+      "dir": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "H",
+      "geom": {
+        "kind": "surface",
+        "rect": [
+          -1.0,
+          0.0,
+          1.0,
+          0.5
+        ],
+        "z": 0.0
+      },
+      "dir": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "plates": [],
+  "piles": [],
+  "tunnels": [],
+  "drains": [],
+  "pools": [],
+  "open_sides": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "initial": {
+    "method": "k0",
+    "head": -20.0,
+    "from_boreholes": false,
+    "layers_on": [
+      true
+    ],
+    "volumes_on": [
+      true,
+      true
+    ],
+    "seepage": false,
+    "pools": []
+  },
+  "phases": [
+    {
+      "name": "V150_H16.5_nu049",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        true
+      ],
+      "volumes_on": [
+        true,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -150.0
+        ],
+        [
+          true,
+          16.5
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -20.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "SRM",
+      "calc": "safety",
+      "start_from": 0,
+      "layers_on": [
+        true
+      ],
+      "volumes_on": [
+        true,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -150.0
+        ],
+        [
+          true,
+          16.5
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -20.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    }
+  ],
+  "element_size": 0.4,
+  "refine": [],
+  "pore_profile": [],
+  "free_water": null,
+  "signals": [],
+  "monitors": [],
+  "sides": {
+    "x_min": "normal",
+    "x_max": "normal",
+    "y_min": "normal",
+    "y_max": "normal",
+    "bottom": "fixed"
+  }
+}

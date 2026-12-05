@@ -1,0 +1,7 @@
+{
+  "task": "infinite-slope-dry",
+  "software": "Tellus3D 0.1.1",
+  "quantities": {
+    "factor_of_safety": 1.35
+  }
+}

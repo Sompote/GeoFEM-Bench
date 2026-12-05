@@ -1,0 +1,9 @@
+{
+ "task": "column-natural-frequencies",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "f1": 2.0833333333333335,
+  "f2": 6.25,
+  "f3": 10.416666666666666
+ }
+}

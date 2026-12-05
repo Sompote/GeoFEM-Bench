@@ -1,0 +1,7 @@
+{
+ "task": "spherical-cavity-elastic",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "u_wall": 3.25
+ }
+}

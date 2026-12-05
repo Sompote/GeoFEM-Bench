@@ -1,0 +1,7 @@
+{
+  "task": "triaxial-mohr-coulomb",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "q_failure": 234.6
+  }
+}

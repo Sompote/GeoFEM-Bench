@@ -1,0 +1,8 @@
+{
+ "task": "radial-consolidation-smear",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "U_5d": 0.1763361969924463,
+  "U_20d": 0.539743507983153
+ }
+}

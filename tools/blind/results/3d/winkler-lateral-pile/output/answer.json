@@ -1,0 +1,8 @@
+{
+  "task": "winkler-lateral-pile",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "head_deflection": 3.978,
+    "moment_max": 81.06
+  }
+}

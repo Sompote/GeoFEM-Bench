@@ -1,0 +1,989 @@
+{
+  "format": "tellus3d-project",
+  "version": 1,
+  "extent": [
+    0.0,
+    0.0,
+    0.5,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "Overburden",
+      "colour": [
+        200,
+        200,
+        200
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 200.0,
+      "gamma_sat": 200.0,
+      "e": 1000000.0,
+      "nu": 0.2,
+      "c": 0.0,
+      "phi": 30.0,
+      "psi": 0.0,
+      "k0": 1.0,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "MCC_clay",
+      "colour": [
+        150,
+        170,
+        210
+      ],
+      "model": "soft_soil",
+      "gamma_unsat": 0.0,
+      "gamma_sat": 0.0,
+      "e": 100000.0,
+      "nu": 0.2,
+      "c": 0.0,
+      "phi": 25.376933525,
+      "psi": 0.0,
+      "k0": 1.0,
+      "hs": null,
+      "ssc": {
+        "lambda_s": 0.1,
+        "kappa_s": 0.02,
+        "mu_s": 0.004,
+        "nu_ur": 0.2,
+        "k0_nc": 0.7169291,
+        "ocr": 1.0,
+        "pop": 0.0
+      },
+      "drainage": "undrained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "layers": [
+    0,
+    1
+  ],
+  "boreholes": [
+    {
+      "name": "BH",
+      "x": 0.25,
+      "y": 0.25,
+      "top": 0.0,
+      "thicknesses": [
+        1.0,
+        4.0
+      ],
+      "water": null
+    }
+  ],
+  "volumes": [],
+  "loads": [
+    {
+      "name": "Axial",
+      "geom": {
+        "kind": "surface",
+        "rect": [
+          0.0,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "z": -1.0
+      },
+      "dir": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "CellX",
+      "geom": {
+        "kind": "side",
+        "axis": 0,
+        "at": 0.5,
+        "span": [
+          0.0,
+          0.5
+        ],
+        "zs": [
+          -5.0,
+          -1.0
+        ]
+      },
+      "dir": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "CellY",
+      "geom": {
+        "kind": "side",
+        "axis": 1,
+        "at": 0.5,
+        "span": [
+          0.0,
+          0.5
+        ],
+        "zs": [
+          -5.0,
+          -1.0
+        ]
+      },
+      "dir": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "plates": [],
+  "piles": [],
+  "tunnels": [],
+  "drains": [],
+  "pools": [],
+  "open_sides": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "initial": {
+    "method": "k0",
+    "head": -100.0,
+    "from_boreholes": false,
+    "layers_on": [
+      true,
+      true
+    ],
+    "volumes_on": [],
+    "seepage": false,
+    "pools": []
+  },
+  "phases": [
+    {
+      "name": "Cell_pressure",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q20",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -220.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q40",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -240.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q60",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -260.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q80",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -280.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q100",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -300.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q110",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -310.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q111",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -311.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q112",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -312.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q112.5",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -312.5
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q113",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -313.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q113.5",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -313.5
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q114",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -314.0
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Shear_q114.5",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        false,
+        true
+      ],
+      "volumes_on": [],
+      "loads": [
+        [
+          true,
+          -314.5
+        ],
+        [
+          true,
+          -200.0
+        ],
+        [
+          true,
+          -200.0
+        ]
+      ],
+      "plates_on": [],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    }
+  ],
+  "element_size": 0.25,
+  "refine": [],
+  "pore_profile": [],
+  "free_water": null,
+  "signals": [],
+  "monitors": [],
+  "sides": {
+    "x_min": "normal",
+    "x_max": "free",
+    "y_min": "normal",
+    "y_max": "free",
+    "bottom": "normal"
+  }
+}

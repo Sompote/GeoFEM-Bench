@@ -1,0 +1,7 @@
+{
+  "task": "infinite-slope-seepage",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "factor_of_safety": 1.266
+  }
+}

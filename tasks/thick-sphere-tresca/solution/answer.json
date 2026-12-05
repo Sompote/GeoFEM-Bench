@@ -1,0 +1,7 @@
+{
+ "task": "thick-sphere-tresca",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "p_collapse": 138.62943611198907
+ }
+}

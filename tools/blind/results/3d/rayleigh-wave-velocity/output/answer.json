@@ -1,0 +1,7 @@
+{
+  "task": "rayleigh-wave-velocity",
+  "software": "Tellus3D (MCP server tellus3d, project format version 1)",
+  "quantities": {
+    "rayleigh_velocity": 182.1
+  }
+}

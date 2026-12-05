@@ -1,0 +1,7 @@
+{
+  "task": "prandtl-strip-footing",
+  "software": "Tellus3D 0.1.1",
+  "quantities": {
+    "ultimate_bearing_pressure": 259.8
+  }
+}

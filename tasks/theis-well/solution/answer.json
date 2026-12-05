@@ -1,0 +1,8 @@
+{
+ "task": "theis-well",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "drawdown_20m_1h": 2.1134440402524506,
+  "drawdown_20m_1d": 3.3768930563732282
+ }
+}

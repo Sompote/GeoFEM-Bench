@@ -1,0 +1,7 @@
+{
+ "task": "rayleigh-wave-velocity",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "rayleigh_velocity": 183.8803373523932
+ }
+}

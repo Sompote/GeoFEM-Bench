@@ -1,0 +1,8 @@
+{
+ "task": "circular-load-settlement",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "settlement_centre": 9.1,
+  "settlement_edge": 5.79323992854499
+ }
+}

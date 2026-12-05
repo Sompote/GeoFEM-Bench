@@ -1,0 +1,8 @@
+{
+  "task": "radial-consolidation-ideal-drain",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "settlement_10d": 0.0551,
+    "settlement_40d": 0.1521
+  }
+}

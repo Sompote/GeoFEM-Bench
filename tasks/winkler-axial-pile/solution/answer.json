@@ -1,0 +1,8 @@
+{
+ "task": "winkler-axial-pile",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "head_settlement": 1.7869203531550688,
+  "base_load": 206.45390599567452
+ }
+}

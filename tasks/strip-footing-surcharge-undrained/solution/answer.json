@@ -1,0 +1,7 @@
+{
+ "task": "strip-footing-surcharge-undrained",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "q_ult": 174.2477796076938
+ }
+}

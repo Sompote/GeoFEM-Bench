@@ -1,0 +1,8 @@
+{
+ "task": "thick-cylinder-tresca",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "p_first_yield": 37.5,
+  "p_collapse": 69.31471805599453
+ }
+}

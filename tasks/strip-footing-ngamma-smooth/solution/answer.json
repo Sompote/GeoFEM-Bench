@@ -1,0 +1,7 @@
+{
+ "task": "strip-footing-ngamma-smooth",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "q_ult": 316.3878
+ }
+}

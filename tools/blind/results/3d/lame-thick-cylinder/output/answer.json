@@ -1,0 +1,8 @@
+{
+  "task": "lame-thick-cylinder",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "u_inner": 7.638,
+    "hoop_stress_inner": 125.0
+  }
+}

@@ -1,0 +1,16 @@
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt, numpy as np
+# FE nodal values from Tellus3D get_results (phase "Gravity", node x=y=1)
+z_u=np.array([0,-5,-10,-15,-20]); uz=np.array([0.267431,0.250717,0.200574,0.117003,0.0000027])
+z_s=np.array([-0.5,-5,-10,-15,-19.5]); sh=np.array([3.857,38.571,77.143,115.714,150.429])
+H,g,E,nu=20,18,1e4,0.3; M=E*(1-nu)/((1+nu)*(1-2*nu)); K0=nu/(1-nu)
+z=np.linspace(-20,0,101); d=-z
+fig,ax=plt.subplots(1,2,figsize=(8,4.5),sharey=True)
+ax[0].plot(g*(H**2-(H-d)**2)/(2*M),z,color="#4a6fa5",label="closed form")
+ax[0].plot(uz,z_u,"o",color="#c4572a",label="Tellus3D")
+ax[0].set_xlabel("settlement (m)"); ax[0].set_ylabel("z (m)"); ax[0].legend(frameon=False)
+ax[1].plot(K0*g*d,z,color="#4a6fa5",label="closed form")
+ax[1].plot(sh,z_s,"o",color="#c4572a",label="Tellus3D")
+ax[1].set_xlabel("horizontal stress (kPa, compression +)"); ax[1].legend(frameon=False)
+for a in ax: a.grid(alpha=.3); a.spines[['top','right']].set_visible(False)
+plt.tight_layout(); plt.savefig("profiles.png",dpi=130)

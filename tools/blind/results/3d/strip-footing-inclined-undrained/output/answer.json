@@ -1,0 +1,7 @@
+{
+  "task": "strip-footing-inclined-undrained",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "V_ult": 462.0
+  }
+}

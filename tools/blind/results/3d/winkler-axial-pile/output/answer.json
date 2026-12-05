@@ -1,0 +1,8 @@
+{
+  "task": "winkler-axial-pile",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "head_settlement": 1.790,
+    "base_load": 207.0
+  }
+}

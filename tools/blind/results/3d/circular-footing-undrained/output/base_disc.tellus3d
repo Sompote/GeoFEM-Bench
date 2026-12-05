@@ -1,0 +1,486 @@
+{
+  "format": "tellus3d-project",
+  "version": 1,
+  "extent": [
+    0.0,
+    0.0,
+    8.0,
+    8.0
+  ],
+  "materials": [
+    {
+      "name": "Clay_Tresca",
+      "colour": [
+        230,
+        200,
+        120
+      ],
+      "model": "mohr_coulomb",
+      "gamma_unsat": 0.0,
+      "gamma_sat": 0.0,
+      "e": 10000.0,
+      "nu": 0.49,
+      "c": 40.0,
+      "phi": 0.0,
+      "psi": 0.0,
+      "k0": 1.0,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Footing",
+      "colour": [
+        150,
+        170,
+        210
+      ],
+      "model": "linear_elastic",
+      "gamma_unsat": 0.0,
+      "gamma_sat": 0.0,
+      "e": 10000000.0,
+      "nu": 0.2,
+      "c": 1000.0,
+      "phi": 0.0,
+      "psi": 0.0,
+      "k0": null,
+      "hs": null,
+      "ssc": null,
+      "drainage": "drained",
+      "k_h": 1.0,
+      "k_v": 1.0,
+      "rayleigh": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "layers": [
+    0
+  ],
+  "boreholes": [
+    {
+      "name": "BH",
+      "x": 4.0,
+      "y": 4.0,
+      "top": 0.0,
+      "thicknesses": [
+        6.0
+      ],
+      "water": null
+    }
+  ],
+  "volumes": [
+    {
+      "name": "Footing",
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        1.0,
+        1.0,
+        0.3
+      ],
+      "material": 1,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.99786,
+          0.0654
+        ],
+        [
+          0.99144,
+          0.13053
+        ],
+        [
+          0.98079,
+          0.19509
+        ],
+        [
+          0.96593,
+          0.25882
+        ],
+        [
+          0.94693,
+          0.32144
+        ],
+        [
+          0.92388,
+          0.38268
+        ],
+        [
+          0.89687,
+          0.44229
+        ],
+        [
+          0.86603,
+          0.5
+        ],
+        [
+          0.83147,
+          0.55557
+        ],
+        [
+          0.79335,
+          0.60876
+        ],
+        [
+          0.75184,
+          0.65935
+        ],
+        [
+          0.70711,
+          0.70711
+        ],
+        [
+          0.65935,
+          0.75184
+        ],
+        [
+          0.60876,
+          0.79335
+        ],
+        [
+          0.55557,
+          0.83147
+        ],
+        [
+          0.5,
+          0.86603
+        ],
+        [
+          0.44229,
+          0.89687
+        ],
+        [
+          0.38268,
+          0.92388
+        ],
+        [
+          0.32144,
+          0.94693
+        ],
+        [
+          0.25882,
+          0.96593
+        ],
+        [
+          0.19509,
+          0.98079
+        ],
+        [
+          0.13053,
+          0.99144
+        ],
+        [
+          0.0654,
+          0.99786
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "top": 0.3,
+      "bottom": 0.0,
+      "size": 0.12
+    },
+    {
+      "name": "Refine",
+      "min": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "max": [
+        2.6,
+        2.6,
+        0.0
+      ],
+      "material": 0,
+      "plan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.6,
+          0.0
+        ],
+        [
+          2.6,
+          2.6
+        ],
+        [
+          0.0,
+          2.6
+        ]
+      ],
+      "top": 0.0,
+      "bottom": -2.0,
+      "size": 0.2
+    }
+  ],
+  "loads": [
+    {
+      "name": "P",
+      "geom": {
+        "kind": "point",
+        "at": [
+          0.0,
+          0.0,
+          0.3
+        ]
+      },
+      "dir": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "plates": [
+    {
+      "name": "RoughMembrane",
+      "axis": "z",
+      "at": 0.0,
+      "lo": [
+        0.0,
+        0.0
+      ],
+      "hi": [
+        1.4,
+        1.4
+      ],
+      "d": 0.01,
+      "e": 100.0,
+      "nu": 0.2,
+      "w": 0.0,
+      "interface": {
+        "r_inter": null,
+        "g": 3356.0,
+        "nu": null,
+        "thickness": 0.01,
+        "k_n": 10000000.0,
+        "k_s": 10000000.0,
+        "c": 40.0,
+        "phi": 0.0,
+        "tension": 1000000.0
+      }
+    }
+  ],
+  "piles": [],
+  "tunnels": [],
+  "drains": [],
+  "pools": [],
+  "open_sides": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "initial": {
+    "method": "k0",
+    "head": -100.0,
+    "from_boreholes": false,
+    "layers_on": [
+      true
+    ],
+    "volumes_on": [
+      false,
+      true
+    ],
+    "seepage": false,
+    "pools": []
+  },
+  "phases": [
+    {
+      "name": "Footing_on",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        true
+      ],
+      "volumes_on": [
+        true,
+        true
+      ],
+      "loads": [
+        [
+          false,
+          0.0
+        ]
+      ],
+      "plates_on": [
+        true
+      ],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "qW",
+      "calc": "plastic",
+      "start_from": null,
+      "layers_on": [
+        true
+      ],
+      "volumes_on": [
+        true,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -188.36
+        ]
+      ],
+      "plates_on": [
+        true
+      ],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    },
+    {
+      "name": "Safety",
+      "calc": "safety",
+      "start_from": null,
+      "layers_on": [
+        true
+      ],
+      "volumes_on": [
+        true,
+        true
+      ],
+      "loads": [
+        [
+          true,
+          -172.66
+        ]
+      ],
+      "plates_on": [
+        true
+      ],
+      "piles_on": [],
+      "tunnels": [],
+      "drains": [],
+      "head": -100.0,
+      "from_boreholes": false,
+      "time": 0.0,
+      "seepage": false,
+      "pools": [],
+      "calculate": true,
+      "dynamic": {
+        "time": 1.0,
+        "dt": null,
+        "newmark": [
+          0.25,
+          0.5
+        ],
+        "x_min": "viscous",
+        "x_max": "viscous",
+        "y_min": "viscous",
+        "y_max": "viscous",
+        "base": "viscous",
+        "relaxation": [
+          1.0,
+          1.0
+        ],
+        "base_x": null,
+        "base_y": null,
+        "base_z": null,
+        "base_scale": 9.81,
+        "loads": [],
+        "bedrock": null
+      }
+    }
+  ],
+  "element_size": 0.8,
+  "refine": [],
+  "pore_profile": [],
+  "free_water": null,
+  "signals": [],
+  "monitors": [],
+  "sides": {
+    "x_min": "normal",
+    "x_max": "normal",
+    "y_min": "normal",
+    "y_max": "normal",
+    "bottom": "fixed"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "task": "triaxial-mcc-undrained",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "q_failure": 114.85,
+    "excess_pore_pressure_failure": 123.36
+  }
+}

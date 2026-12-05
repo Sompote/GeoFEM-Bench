@@ -1,0 +1,7834 @@
+{
+ "format": "tellus3d-project",
+ "version": 1,
+ "extent": [
+  0,
+  0,
+  1.5,
+  1.5
+ ],
+ "materials": [
+  {
+   "name": "Clay_Tresca",
+   "colour": [
+    230,
+    200,
+    120
+   ],
+   "model": "mohr_coulomb",
+   "gamma_unsat": 0.0,
+   "gamma_sat": 0.0,
+   "e": 14900.0,
+   "nu": 0.49,
+   "c": 50.0,
+   "phi": 0.0,
+   "psi": 0.0,
+   "k0": 1.0,
+   "hs": null,
+   "ssc": null,
+   "drainage": "drained",
+   "k_h": 1.0,
+   "k_v": 1.0,
+   "rayleigh": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Clay",
+   "colour": [
+    150,
+    170,
+    210
+   ],
+   "model": "mohr_coulomb",
+   "gamma_unsat": 16.0,
+   "gamma_sat": 18.0,
+   "e": 10000.0,
+   "nu": 0.3,
+   "c": 5.0,
+   "phi": 25.0,
+   "psi": 0.0,
+   "k0": null,
+   "hs": null,
+   "ssc": null,
+   "drainage": "drained",
+   "k_h": 1.0,
+   "k_v": 1.0,
+   "rayleigh": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "layers": [
+  0
+ ],
+ "boreholes": [
+  {
+   "name": "BH1",
+   "thicknesses": [
+    3.0
+   ],
+   "top": 0,
+   "water": null,
+   "x": 0.75,
+   "y": 0.75
+  }
+ ],
+ "volumes": [
+  {
+   "material": 0,
+   "min": [
+    0,
+    0,
+    -1.9
+   ],
+   "max": [
+    0.4,
+    0.4,
+    -1.1
+   ],
+   "name": "refA",
+   "coarseness": 0.3
+  },
+  {
+   "material": 0,
+   "min": [
+    0,
+    0,
+    -1.65
+   ],
+   "max": [
+    0.15,
+    0.15,
+    -1.35
+   ],
+   "name": "refB",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.0,
+    0.0,
+    -1.55
+   ],
+   "max": [
+    0.01,
+    0.01,
+    -1.45
+   ],
+   "name": "cav_0_0",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.0,
+    0.01,
+    -1.55
+   ],
+   "max": [
+    0.01,
+    0.02,
+    -1.45
+   ],
+   "name": "cav_0_1",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.0,
+    0.02,
+    -1.54
+   ],
+   "max": [
+    0.01,
+    0.03,
+    -1.46
+   ],
+   "name": "cav_0_2",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.0,
+    0.03,
+    -1.54
+   ],
+   "max": [
+    0.01,
+    0.04,
+    -1.46
+   ],
+   "name": "cav_0_3",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.0,
+    0.04,
+    -1.52
+   ],
+   "max": [
+    0.01,
+    0.05,
+    -1.48
+   ],
+   "name": "cav_0_4",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.01,
+    0.0,
+    -1.55
+   ],
+   "max": [
+    0.02,
+    0.01,
+    -1.45
+   ],
+   "name": "cav_1_0",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.01,
+    0.01,
+    -1.55
+   ],
+   "max": [
+    0.02,
+    0.02,
+    -1.45
+   ],
+   "name": "cav_1_1",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.01,
+    0.02,
+    -1.54
+   ],
+   "max": [
+    0.02,
+    0.03,
+    -1.46
+   ],
+   "name": "cav_1_2",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.01,
+    0.03,
+    -1.53
+   ],
+   "max": [
+    0.02,
+    0.04,
+    -1.47
+   ],
+   "name": "cav_1_3",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.01,
+    0.04,
+    -1.52
+   ],
+   "max": [
+    0.02,
+    0.05,
+    -1.48
+   ],
+   "name": "cav_1_4",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.02,
+    0.0,
+    -1.54
+   ],
+   "max": [
+    0.03,
+    0.01,
+    -1.46
+   ],
+   "name": "cav_2_0",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.02,
+    0.01,
+    -1.54
+   ],
+   "max": [
+    0.03,
+    0.02,
+    -1.46
+   ],
+   "name": "cav_2_1",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.02,
+    0.02,
+    -1.54
+   ],
+   "max": [
+    0.03,
+    0.03,
+    -1.46
+   ],
+   "name": "cav_2_2",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.02,
+    0.03,
+    -1.53
+   ],
+   "max": [
+    0.03,
+    0.04,
+    -1.47
+   ],
+   "name": "cav_2_3",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.03,
+    0.0,
+    -1.54
+   ],
+   "max": [
+    0.04,
+    0.01,
+    -1.46
+   ],
+   "name": "cav_3_0",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.03,
+    0.01,
+    -1.53
+   ],
+   "max": [
+    0.04,
+    0.02,
+    -1.47
+   ],
+   "name": "cav_3_1",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.03,
+    0.02,
+    -1.53
+   ],
+   "max": [
+    0.04,
+    0.03,
+    -1.47
+   ],
+   "name": "cav_3_2",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.03,
+    0.03,
+    -1.51
+   ],
+   "max": [
+    0.04,
+    0.04,
+    -1.49
+   ],
+   "name": "cav_3_3",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.04,
+    0.0,
+    -1.52
+   ],
+   "max": [
+    0.05,
+    0.01,
+    -1.48
+   ],
+   "name": "cav_4_0",
+   "coarseness": 0.1
+  },
+  {
+   "material": 0,
+   "min": [
+    0.04,
+    0.01,
+    -1.52
+   ],
+   "max": [
+    0.05,
+    0.02,
+    -1.48
+   ],
+   "name": "cav_4_1",
+   "coarseness": 0.1
+  }
+ ],
+ "loads": [
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0,
+     0,
+     1.5,
+     1.5
+    ],
+    "z": 0
+   },
+   "name": "top"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 1.5,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0,
+     1.5
+    ],
+    "zs": [
+     -3.0,
+     0
+    ]
+   },
+   "name": "xmax"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 1.5,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0,
+     1.5
+    ],
+    "zs": [
+     -3.0,
+     0
+    ]
+   },
+   "name": "ymax"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.0,
+     0.01,
+     0.01
+    ],
+    "z": -1.45
+   },
+   "name": "roof_0_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.0,
+     0.01,
+     0.01
+    ],
+    "z": -1.55
+   },
+   "name": "floor_0_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.01,
+     0.01,
+     0.02
+    ],
+    "z": -1.45
+   },
+   "name": "roof_0_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.01,
+     0.01,
+     0.02
+    ],
+    "z": -1.55
+   },
+   "name": "floor_0_1"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.46,
+     -1.45
+    ]
+   },
+   "name": "s1u_0_1"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.55,
+     -1.54
+    ]
+   },
+   "name": "s1l_0_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.02,
+     0.01,
+     0.03
+    ],
+    "z": -1.46
+   },
+   "name": "roof_0_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.02,
+     0.01,
+     0.03
+    ],
+    "z": -1.54
+   },
+   "name": "floor_0_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.03,
+     0.01,
+     0.04
+    ],
+    "z": -1.46
+   },
+   "name": "roof_0_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.03,
+     0.01,
+     0.04
+    ],
+    "z": -1.54
+   },
+   "name": "floor_0_3"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.01,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.47,
+     -1.46
+    ]
+   },
+   "name": "s0u_0_3"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.01,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.54,
+     -1.53
+    ]
+   },
+   "name": "s0l_0_3"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.48,
+     -1.46
+    ]
+   },
+   "name": "s1u_0_3"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.54,
+     -1.52
+    ]
+   },
+   "name": "s1l_0_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.04,
+     0.01,
+     0.05
+    ],
+    "z": -1.48
+   },
+   "name": "roof_0_4"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.0,
+     0.04,
+     0.01,
+     0.05
+    ],
+    "z": -1.52
+   },
+   "name": "floor_0_4"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.05,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.52,
+     -1.48
+    ]
+   },
+   "name": "s1_0_4"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.0,
+     0.02,
+     0.01
+    ],
+    "z": -1.45
+   },
+   "name": "roof_1_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.0,
+     0.02,
+     0.01
+    ],
+    "z": -1.55
+   },
+   "name": "floor_1_0"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.46,
+     -1.45
+    ]
+   },
+   "name": "s0u_1_0"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.55,
+     -1.54
+    ]
+   },
+   "name": "s0l_1_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.01,
+     0.02,
+     0.02
+    ],
+    "z": -1.45
+   },
+   "name": "roof_1_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.01,
+     0.02,
+     0.02
+    ],
+    "z": -1.55
+   },
+   "name": "floor_1_1"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.46,
+     -1.45
+    ]
+   },
+   "name": "s0u_1_1"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.55,
+     -1.54
+    ]
+   },
+   "name": "s0l_1_1"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.46,
+     -1.45
+    ]
+   },
+   "name": "s1u_1_1"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.55,
+     -1.54
+    ]
+   },
+   "name": "s1l_1_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.02,
+     0.02,
+     0.03
+    ],
+    "z": -1.46
+   },
+   "name": "roof_1_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.02,
+     0.02,
+     0.03
+    ],
+    "z": -1.54
+   },
+   "name": "floor_1_2"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.47,
+     -1.46
+    ]
+   },
+   "name": "s1u_1_2"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.54,
+     -1.53
+    ]
+   },
+   "name": "s1l_1_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.03,
+     0.02,
+     0.04
+    ],
+    "z": -1.47
+   },
+   "name": "roof_1_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.03,
+     0.02,
+     0.04
+    ],
+    "z": -1.53
+   },
+   "name": "floor_1_3"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.48,
+     -1.47
+    ]
+   },
+   "name": "s1u_1_3"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.53,
+     -1.52
+    ]
+   },
+   "name": "s1l_1_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.04,
+     0.02,
+     0.05
+    ],
+    "z": -1.48
+   },
+   "name": "roof_1_4"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.01,
+     0.04,
+     0.02,
+     0.05
+    ],
+    "z": -1.52
+   },
+   "name": "floor_1_4"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.04,
+     0.05
+    ],
+    "zs": [
+     -1.52,
+     -1.48
+    ]
+   },
+   "name": "s0_1_4"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.05,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.52,
+     -1.48
+    ]
+   },
+   "name": "s1_1_4"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.0,
+     0.03,
+     0.01
+    ],
+    "z": -1.46
+   },
+   "name": "roof_2_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.0,
+     0.03,
+     0.01
+    ],
+    "z": -1.54
+   },
+   "name": "floor_2_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.01,
+     0.03,
+     0.02
+    ],
+    "z": -1.46
+   },
+   "name": "roof_2_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.01,
+     0.03,
+     0.02
+    ],
+    "z": -1.54
+   },
+   "name": "floor_2_1"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.47,
+     -1.46
+    ]
+   },
+   "name": "s0u_2_1"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.54,
+     -1.53
+    ]
+   },
+   "name": "s0l_2_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.02,
+     0.03,
+     0.03
+    ],
+    "z": -1.46
+   },
+   "name": "roof_2_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.02,
+     0.03,
+     0.03
+    ],
+    "z": -1.54
+   },
+   "name": "floor_2_2"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.02,
+     0.03
+    ],
+    "zs": [
+     -1.47,
+     -1.46
+    ]
+   },
+   "name": "s0u_2_2"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.02,
+     0.03
+    ],
+    "zs": [
+     -1.54,
+     -1.53
+    ]
+   },
+   "name": "s0l_2_2"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.02,
+     0.03
+    ],
+    "zs": [
+     -1.47,
+     -1.46
+    ]
+   },
+   "name": "s1u_2_2"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.02,
+     0.03
+    ],
+    "zs": [
+     -1.54,
+     -1.53
+    ]
+   },
+   "name": "s1l_2_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.03,
+     0.03,
+     0.04
+    ],
+    "z": -1.47
+   },
+   "name": "roof_2_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.02,
+     0.03,
+     0.03,
+     0.04
+    ],
+    "z": -1.53
+   },
+   "name": "floor_2_3"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.49,
+     -1.47
+    ]
+   },
+   "name": "s0u_2_3"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.53,
+     -1.51
+    ]
+   },
+   "name": "s0l_2_3"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.02,
+     0.03
+    ],
+    "zs": [
+     -1.53,
+     -1.47
+    ]
+   },
+   "name": "s1_2_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.0,
+     0.04,
+     0.01
+    ],
+    "z": -1.46
+   },
+   "name": "roof_3_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.0,
+     0.04,
+     0.01
+    ],
+    "z": -1.54
+   },
+   "name": "floor_3_0"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.48,
+     -1.46
+    ]
+   },
+   "name": "s0u_3_0"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.54,
+     -1.52
+    ]
+   },
+   "name": "s0l_3_0"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.01,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.47,
+     -1.46
+    ]
+   },
+   "name": "s1u_3_0"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.01,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.54,
+     -1.53
+    ]
+   },
+   "name": "s1l_3_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.01,
+     0.04,
+     0.02
+    ],
+    "z": -1.47
+   },
+   "name": "roof_3_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.01,
+     0.04,
+     0.02
+    ],
+    "z": -1.53
+   },
+   "name": "floor_3_1"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.48,
+     -1.47
+    ]
+   },
+   "name": "s0u_3_1"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.53,
+     -1.52
+    ]
+   },
+   "name": "s0l_3_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.02,
+     0.04,
+     0.03
+    ],
+    "z": -1.47
+   },
+   "name": "roof_3_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.02,
+     0.04,
+     0.03
+    ],
+    "z": -1.53
+   },
+   "name": "floor_3_2"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.02,
+     0.03
+    ],
+    "zs": [
+     -1.53,
+     -1.47
+    ]
+   },
+   "name": "s0_3_2"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.49,
+     -1.47
+    ]
+   },
+   "name": "s1u_3_2"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.03,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.53,
+     -1.51
+    ]
+   },
+   "name": "s1l_3_2"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.03,
+     0.04,
+     0.04
+    ],
+    "z": -1.49
+   },
+   "name": "roof_3_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.03,
+     0.03,
+     0.04,
+     0.04
+    ],
+    "z": -1.51
+   },
+   "name": "floor_3_3"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.51,
+     -1.49
+    ]
+   },
+   "name": "s0_3_3"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.04,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.03,
+     0.04
+    ],
+    "zs": [
+     -1.51,
+     -1.49
+    ]
+   },
+   "name": "s1_3_3"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.04,
+     0.0,
+     0.05,
+     0.01
+    ],
+    "z": -1.48
+   },
+   "name": "roof_4_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.04,
+     0.0,
+     0.05,
+     0.01
+    ],
+    "z": -1.52
+   },
+   "name": "floor_4_0"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.05,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.0,
+     0.01
+    ],
+    "zs": [
+     -1.52,
+     -1.48
+    ]
+   },
+   "name": "s0_4_0"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.04,
+     0.01,
+     0.05,
+     0.02
+    ],
+    "z": -1.48
+   },
+   "name": "roof_4_1"
+  },
+  {
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "geom": {
+    "kind": "surface",
+    "rect": [
+     0.04,
+     0.01,
+     0.05,
+     0.02
+    ],
+    "z": -1.52
+   },
+   "name": "floor_4_1"
+  },
+  {
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "geom": {
+    "at": 0.05,
+    "axis": 0,
+    "kind": "side",
+    "span": [
+     0.01,
+     0.02
+    ],
+    "zs": [
+     -1.52,
+     -1.48
+    ]
+   },
+   "name": "s0_4_1"
+  },
+  {
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "geom": {
+    "at": 0.02,
+    "axis": 1,
+    "kind": "side",
+    "span": [
+     0.04,
+     0.05
+    ],
+    "zs": [
+     -1.52,
+     -1.48
+    ]
+   },
+   "name": "s1_4_1"
+  }
+ ],
+ "plates": [],
+ "piles": [],
+ "tunnels": [],
+ "drains": [],
+ "pools": [],
+ "open_sides": [
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "initial": {
+  "from_boreholes": false,
+  "head": -100,
+  "layers_on": [
+   true
+  ],
+  "method": "k0",
+  "pools": [],
+  "seepage": false,
+  "volumes_on": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "phases": [
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ],
+    [
+     false,
+     0
+    ]
+   ],
+   "name": "P1_isotropic_200",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ],
+    [
+     true,
+     200
+    ]
+   ],
+   "name": "P2_cavity_open_200",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ],
+    [
+     true,
+     250.0
+    ]
+   ],
+   "name": "p_250",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ],
+    [
+     true,
+     300.0
+    ]
+   ],
+   "name": "p_300",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ],
+    [
+     true,
+     350.0
+    ]
+   ],
+   "name": "p_350",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ],
+    [
+     true,
+     400.0
+    ]
+   ],
+   "name": "p_400",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ],
+    [
+     true,
+     450.0
+    ]
+   ],
+   "name": "p_450",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ],
+    [
+     true,
+     500.0
+    ]
+   ],
+   "name": "p_500",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ],
+    [
+     true,
+     530.0
+    ]
+   ],
+   "name": "p_530",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ],
+    [
+     true,
+     560.0
+    ]
+   ],
+   "name": "p_560",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ],
+    [
+     true,
+     580.0
+    ]
+   ],
+   "name": "p_580",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ],
+    [
+     true,
+     600.0
+    ]
+   ],
+   "name": "p_600",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ],
+    [
+     true,
+     630.0
+    ]
+   ],
+   "name": "p_630",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  },
+  {
+   "calc": "plastic",
+   "calculate": true,
+   "drains": [],
+   "from_boreholes": false,
+   "head": -100,
+   "layers_on": [
+    true
+   ],
+   "loads": [
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     -200
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ],
+    [
+     true,
+     660.0
+    ]
+   ],
+   "name": "p_660",
+   "piles_on": [],
+   "plates_on": [],
+   "pools": [],
+   "seepage": false,
+   "start_from": null,
+   "time": 0,
+   "tunnels": [],
+   "volumes_on": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dynamic": {
+    "time": 1.0,
+    "dt": null,
+    "newmark": [
+     0.25,
+     0.5
+    ],
+    "x_min": "viscous",
+    "x_max": "viscous",
+    "y_min": "viscous",
+    "y_max": "viscous",
+    "base": "viscous",
+    "relaxation": [
+     1.0,
+     1.0
+    ],
+    "base_x": null,
+    "base_y": null,
+    "base_z": null,
+    "base_scale": 9.81,
+    "loads": [],
+    "bedrock": null
+   }
+  }
+ ],
+ "element_size": 0.25,
+ "refine": [],
+ "pore_profile": [],
+ "free_water": null,
+ "signals": [],
+ "monitors": [],
+ "sides": {
+  "x_min": "normal",
+  "x_max": "free",
+  "y_min": "normal",
+  "y_max": "free",
+  "bottom": "fixed"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "task": "excavation-sukhumvit",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "wall_max_deflection_final": 36.0,
+    "depth_of_max_deflection_final": 18.0
+  }
+}

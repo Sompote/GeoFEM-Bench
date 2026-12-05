@@ -1,0 +1,7 @@
+{
+ "task": "spherical-cavity-expansion",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "p_limit": 573.6780123992061
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "task": "infinite-slope-seepage",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "factor_of_safety": 1.3932915633210925
+ }
+}

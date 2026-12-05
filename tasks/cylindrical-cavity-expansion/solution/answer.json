@@ -1,0 +1,7 @@
+{
+ "task": "cylindrical-cavity-expansion",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "p_limit": 480.2585092994046
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "task": "triaxial-mohr-coulomb",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "q_failure": 234.64101615137753
+ }
+}

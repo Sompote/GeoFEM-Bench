@@ -1,0 +1,9 @@
+{
+  "task": "column-natural-frequencies",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "f1": 2.083,
+    "f2": 6.249,
+    "f3": 10.411
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "task": "circular-load-settlement",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "settlement_centre": 9.10,
+    "settlement_edge": 5.82
+  }
+}

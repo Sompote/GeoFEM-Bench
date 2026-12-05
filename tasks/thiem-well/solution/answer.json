@@ -1,0 +1,8 @@
+{
+ "task": "thiem-well",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "drawdown_well": 6.777766988412648,
+  "drawdown_10m": 3.1130889940155093
+ }
+}

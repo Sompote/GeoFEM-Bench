@@ -1,0 +1,8 @@
+{
+  "task": "winkler-beam-point-load",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "deflection_max": 11.82,
+    "moment_max": 263.3
+  }
+}

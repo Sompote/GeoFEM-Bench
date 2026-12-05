@@ -1,0 +1,7 @@
+{
+  "task": "dam-free-surface-seepage",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "discharge": 3.00e-6
+  }
+}

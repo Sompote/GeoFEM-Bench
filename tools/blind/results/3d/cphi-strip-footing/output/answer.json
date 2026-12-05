@@ -1,0 +1,7 @@
+{
+  "task": "cphi-strip-footing",
+  "software": "Tellus3D 0.1.0",
+  "quantities": {
+    "q_ult": 213.1
+  }
+}

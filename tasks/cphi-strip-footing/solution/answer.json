@@ -1,0 +1,7 @@
+{
+ "task": "cphi-strip-footing",
+ "software": "oracle (reference values)",
+ "quantities": {
+  "q_ult": 212.34105299016414
+ }
+}
