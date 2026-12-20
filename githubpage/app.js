@@ -33,7 +33,7 @@
     var el = document.getElementById("chart");
     var cw = el.clientWidth || 1000, narrow = cw < 640;
     // wide: labels left of the bars, drawn at 1000 units and scaled; narrow: labels above the bars, drawn at true width
-    var W = narrow ? cw : 1000, rowH = narrow ? 62 : 56, top = 8, labelW = narrow ? 0 : 260, right = narrow ? 52 : 70, axisH = 30;
+    var W = narrow ? cw : 1000, rowH = narrow ? 62 : 70, top = 8, labelW = narrow ? 0 : 260, right = narrow ? 52 : 70, axisH = 30;
     var H = top + es.length * rowH + axisH, x0 = labelW, x1 = W - right;
     var X = function (v) { return x0 + v * (x1 - x0); };
     var s = '<svg viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">';
@@ -46,10 +46,11 @@
       s += '<g class="row" tabindex="0" data-id="' + e.id + '">';
       var agent = esc(e.agent.replace(/ \(.*\)$/, ""));
       if (narrow) {
-        s += '<text class="lbl" x="0" y="' + (cy - 16) + '">' + esc(e.model) + ' <tspan class="sub">' + agent + "</tspan></text>";
+        s += '<text class="lbl" x="0" y="' + (cy - 16) + '">' + esc(e.model) + ' <tspan class="sub">' + esc(e.software) + "</tspan></text>";
       } else {
-        s += '<text class="lbl" x="0" y="' + (cy - 3) + '">' + esc(e.model) + "</text>";
-        s += '<text class="sub" x="0" y="' + (cy + 14) + '">' + agent + "</text>";
+        s += '<text class="lbl" x="0" y="' + (cy - 10) + '">' + esc(e.model) + "</text>";
+        s += '<text class="sub" x="0" y="' + (cy + 7) + '">' + agent + "</text>";
+        s += '<text class="sub" x="0" y="' + (cy + 23) + '">' + esc(e.software) + "</text>";
       }
       // bar with 4px rounded data end, square at the baseline
       var r = Math.min(4, w), y = cy - bh / 2;
@@ -70,7 +71,7 @@
     }).join("; "));
     el.querySelectorAll(".row").forEach(function (g) {
       var e = state.data.entries.find(function (x) { return x.id === g.dataset.id; });
-      var html = "<b>" + esc(e.model) + "</b>Score " + fmt3(e.score) + "<br>95 % interval " + fmt3(e.ci95[0]) + " to " + fmt3(e.ci95[1]) +
+      var html = "<b>" + esc(e.model) + "</b>" + esc(e.agent) + "<br>" + esc(e.software) + "<br>Score " + fmt3(e.score) + "<br>95 % interval " + fmt3(e.ci95[0]) + " to " + fmt3(e.ci95[1]) +
         "<br>Tier A " + fmt2(e.tiers.A) + " · B " + fmt2(e.tiers.B) + " · C " + fmt2(e.tiers.C);
       g.addEventListener("mousemove", function (ev) { showTip(html, ev); });
       g.addEventListener("mouseleave", hideTip);
@@ -168,7 +169,7 @@
     var cols = t1.concat([null], t2);
     var head = '<tr><th class="track-h" scope="col"></th><th class="track-h" colspan="' + t1.length + '" scope="colgroup">Track 1 · FE package</th>' +
       '<th class="gap"></th><th class="track-h" colspan="' + t2.length + '" scope="colgroup">Track 2 · own code</th></tr><tr><th class="task-h" scope="col">Task</th>' +
-      cols.map(function (e) { return e ? '<th scope="col">' + esc(e.model) + "</th>" : '<th class="gap"></th>'; }).join("") + "</tr>";
+      cols.map(function (e) { return e ? '<th scope="col">' + esc(e.model) + '<span class="th-sub">' + esc(e.software.replace(/ \(.*\)$/, "")) + "</span></th>" : '<th class="gap"></th>'; }).join("") + "</tr>";
     document.querySelector("#heat thead").innerHTML = head;
     var tasks = state.data.tasks.filter(function (t) { return state.tier === "all" || t.tier === state.tier; })
       .sort(function (a, b) { return a.tier.localeCompare(b.tier) || a.id.localeCompare(b.id); });
