@@ -29,3 +29,30 @@ jobs:
           path: githubpage
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Copy the same folder to the organization site, https://geofem-bench.github.io/.
+  # Needs the secret SITE_DEPLOY_KEY: the private half of a deploy key with write access on
+  # geofem-bench/geofem-bench.github.io. Without it the job logs a notice and does nothing.
+  site:
+    runs-on: ubuntu-latest
+    env:
+      SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Push githubpage/ to geofem-bench/geofem-bench.github.io
+        run: |
+          if [ -z "$SITE_DEPLOY_KEY" ]; then echo "::notice::SITE_DEPLOY_KEY not set, organization site not updated"; exit 0; fi
+          mkdir -p ~/.ssh && printf '%s\n' "$SITE_DEPLOY_KEY" > ~/.ssh/id_site && chmod 600 ~/.ssh/id_site
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/id_site -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:geofem-bench/geofem-bench.github.io.git site
+          find site -mindepth 1 -maxdepth 1 ! -name .git ! -name README.md -exec rm -rf {} +
+          cp -R githubpage/. site/ && rm -f site/build_data.py site/README.md.bak && touch site/.nojekyll
+          git -C site show HEAD:README.md > site/README.md
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Deploy from Sompote/GeoFEM-Bench@${GITHUB_SHA::7}"
+          git push origin main
