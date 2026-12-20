@@ -203,7 +203,9 @@
   new MutationObserver(drawHeat).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawHeat);
 
-  fetch("data/leaderboard.json").then(function (r) { return r.json(); }).then(function (d) {
+  // data/leaderboard.js sets window.LEADERBOARD (works from file://); fall back to fetching the JSON
+  (window.LEADERBOARD ? Promise.resolve(window.LEADERBOARD)
+    : fetch("data/leaderboard.json").then(function (r) { return r.json(); })).then(function (d) {
     state.data = d;
     document.getElementById("version").textContent = "v" + d.version;
     var up = document.getElementById("updated"); up.textContent = d.updated; up.setAttribute("datetime", d.updated);
