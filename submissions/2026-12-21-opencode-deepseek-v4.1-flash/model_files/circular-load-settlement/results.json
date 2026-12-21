@@ -1,0 +1,76 @@
+{
+  "parameters": {
+    "E_kPa": 20000.0,
+    "nu": 0.3,
+    "q_kPa": 100.0,
+    "radius_m": 1.0
+  },
+  "domain_convergence_nf80_ng400": [
+    {
+      "R_D_m": 250.0,
+      "nf": 80,
+      "ng": 400,
+      "settlement_centre_mm": 9.074329,
+      "settlement_edge_mm": 5.766936
+    },
+    {
+      "R_D_m": 500.0,
+      "nf": 80,
+      "ng": 400,
+      "settlement_centre_mm": 9.087261,
+      "settlement_edge_mm": 5.779868
+    },
+    {
+      "R_D_m": 1000.0,
+      "nf": 80,
+      "ng": 400,
+      "settlement_centre_mm": 9.093715,
+      "settlement_edge_mm": 5.786322
+    },
+    {
+      "R_D_m": 2000.0,
+      "nf": 80,
+      "ng": 400,
+      "settlement_centre_mm": 9.096928,
+      "settlement_edge_mm": 5.789536
+    }
+  ],
+  "grading_convergence_R500": [
+    {
+      "ng": 100,
+      "settlement_centre_mm": 9.09154,
+      "settlement_edge_mm": 5.784177
+    },
+    {
+      "ng": 200,
+      "settlement_centre_mm": 9.093324,
+      "settlement_edge_mm": 5.785937
+    },
+    {
+      "ng": 300,
+      "settlement_centre_mm": 9.093618,
+      "settlement_edge_mm": 5.786226
+    },
+    {
+      "ng": 400,
+      "settlement_centre_mm": 9.093715,
+      "settlement_edge_mm": 5.786322
+    }
+  ],
+  "nearfield_convergence_R2000_ng200": [
+    {
+      "nf": 80,
+      "settlement_centre_mm": 9.096464,
+      "settlement_edge_mm": 5.789078
+    },
+    {
+      "nf": 160,
+      "settlement_centre_mm": 9.096177,
+      "settlement_edge_mm": 5.789247
+    }
+  ],
+  "extrapolated": {
+    "settlement_centre_mm": 9.1002,
+    "settlement_edge_mm": 5.7928
+  }
+}

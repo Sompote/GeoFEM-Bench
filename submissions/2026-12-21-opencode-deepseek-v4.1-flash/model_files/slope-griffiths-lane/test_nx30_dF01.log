@@ -1,0 +1,117 @@
+Mesh: nx=30 ny=15 elems=450 nodes=1891 dofs=3782 Lb=40.0
+Gravity elastic done, max |u|=7.5441e-03 m, time=0.0s
+--- F = 1.2500  c=8.000 phi=16.234 ---
+    it  1  |R|/fref = 1.113e-01
+    it  2  |R|/fref = 1.103e-01
+    it  3  |R|/fref = 9.217e-02
+    it  4  |R|/fref = 1.564e-01
+    it  5  |R|/fref = 1.336e-01
+    it  6  |R|/fref = 1.996e-01
+    it  7  |R|/fref = 4.460e-02
+    it  8  |R|/fref = 4.719e-02
+    it  9  |R|/fref = 2.943e-02
+    it 10  |R|/fref = 2.430e-02
+    it 11  |R|/fref = 2.346e-02
+    it 12  |R|/fref = 1.865e-02
+    it 13  |R|/fref = 1.596e-02
+    it 14  |R|/fref = 1.926e-02
+    it 15  |R|/fref = 1.100e-02
+    it 16  |R|/fref = 6.730e-03
+    it 17  |R|/fref = 4.834e-03
+    it 18  |R|/fref = 5.954e-03
+    it 19  |R|/fref = 3.836e-03
+    it 20  |R|/fref = 2.010e-03
+    it 21  |R|/fref = 2.907e-03
+    it 22  |R|/fref = 2.957e-03
+    it 23  |R|/fref = 3.498e-03
+    it 24  |R|/fref = 1.962e-03
+    it 25  |R|/fref = 2.055e-03
+    it 26  |R|/fref = 9.560e-04
+    it 27  |R|/fref = 1.691e-03
+    it 28  |R|/fref = 2.259e-03
+    it 29  |R|/fref = 3.274e-03
+    it 30  |R|/fref = 5.195e-03
+    it 31  |R|/fref = 4.816e-03
+    it 32  |R|/fref = 4.596e-03
+    it 33  |R|/fref = 3.512e-03
+    it 34  |R|/fref = 2.371e-03
+    it 35  |R|/fref = 5.076e-04
+    it 36  |R|/fref = 6.469e-05
+    it 37  |R|/fref = 9.756e-07
+    ok=True it=37 rel=9.76e-07 max|u|=9.0738e-03 max|du|=1.7478e-03 t=0.8s
+--- F = 1.2600  c=7.937 phi=16.112 ---
+    it  1  |R|/fref = 7.717e-03
+    it  2  |R|/fref = 7.343e-03
+    line search used best alpha=0.00195312 rn=7.439e-03
+    it  3  |R|/fref = 7.439e-03
+    it  4  |R|/fref = 2.397e-03
+    it  5  |R|/fref = 1.087e-03
+    it  6  |R|/fref = 1.817e-03
+    it  7  |R|/fref = 7.280e-04
+    it  8  |R|/fref = 6.680e-05
+    it  9  |R|/fref = 5.767e-07
+    ok=True it=9 rel=5.77e-07 max|u|=9.1067e-03 max|du|=3.5898e-05 t=1.0s
+--- F = 1.2700  c=7.874 phi=15.992 ---
+    it  1  |R|/fref = 8.241e-03
+    it  2  |R|/fref = 8.163e-03
+    it  3  |R|/fref = 7.166e-03
+    it  4  |R|/fref = 5.038e-03
+    it  5  |R|/fref = 3.360e-03
+    it  6  |R|/fref = 1.812e-03
+    it  7  |R|/fref = 7.204e-04
+    it  8  |R|/fref = 3.632e-04
+    it  9  |R|/fref = 5.914e-04
+    it 10  |R|/fref = 8.793e-04
+    it 11  |R|/fref = 2.911e-04
+    it 12  |R|/fref = 2.767e-04
+    it 13  |R|/fref = 9.273e-05
+    it 14  |R|/fref = 8.704e-05
+    it 15  |R|/fref = 8.232e-05
+    it 16  |R|/fref = 7.931e-05
+    it 17  |R|/fref = 1.058e-04
+    it 18  |R|/fref = 8.823e-05
+    it 19  |R|/fref = 8.396e-05
+    it 20  |R|/fref = 8.094e-05
+    it 21  |R|/fref = 6.307e-05
+    it 22  |R|/fref = 5.650e-05
+    it 23  |R|/fref = 7.454e-05
+    it 24  |R|/fref = 6.733e-05
+    it 25  |R|/fref = 9.366e-05
+    it 26  |R|/fref = 9.297e-05
+    it 27  |R|/fref = 6.334e-05
+    it 28  |R|/fref = 5.541e-05
+    it 29  |R|/fref = 5.435e-05
+    it 30  |R|/fref = 4.703e-05
+    it 31  |R|/fref = 6.333e-05
+    it 32  |R|/fref = 5.541e-05
+    it 33  |R|/fref = 5.438e-05
+    it 34  |R|/fref = 4.708e-05
+    it 35  |R|/fref = 6.345e-05
+    it 36  |R|/fref = 5.557e-05
+    it 37  |R|/fref = 5.492e-05
+    it 38  |R|/fref = 4.783e-05
+    it 39  |R|/fref = 6.527e-05
+    it 40  |R|/fref = 5.786e-05
+    it 41  |R|/fref = 6.608e-05
+    it 42  |R|/fref = 5.741e-05
+    it 43  |R|/fref = 6.332e-05
+    it 44  |R|/fref = 5.541e-05
+    it 45  |R|/fref = 5.435e-05
+    it 46  |R|/fref = 4.702e-05
+    it 47  |R|/fref = 6.332e-05
+    it 48  |R|/fref = 5.540e-05
+    it 49  |R|/fref = 5.435e-05
+    it 50  |R|/fref = 4.702e-05
+    it 51  |R|/fref = 6.332e-05
+    it 52  |R|/fref = 5.540e-05
+    it 53  |R|/fref = 5.435e-05
+    it 54  |R|/fref = 4.702e-05
+    it 55  |R|/fref = 6.332e-05
+    it 56  |R|/fref = 5.540e-05
+    it 57  |R|/fref = 5.435e-05
+    it 58  |R|/fref = 4.702e-05
+    it 59  |R|/fref = 6.332e-05
+    it 60  |R|/fref = 5.540e-05
+    ok=False it=60 rel=5.54e-05 max|u|=9.1528e-03 max|du|=6.1021e-05 t=2.4s
+*** Failure/non-convergence at F=1.2700
+Done: last_good_F=1.2600 fail_F=1.27 time=2.4s

@@ -1,0 +1,23 @@
+mesh: 5670 nodes, 2900 elems built in 0.0s
+shape functions in 0.0s
+matrices in 0.0s
+restored H5 plastic set 0.744550464355415
+ndt 4 ok True set 0.7747373562555887 time 78.81307601928711
+  setup nfree=11538 (9018u+2520p) R0=1.230e-01 eval=0.16s setup=0.00s
+    it  0 a=0.0312 |R|=3.204e+00 Ru=3.20e+00 Rp=1.19e-01 dxu=2.90e-03 dxp=2.10e+01 solve=1.52s
+    it  1 a=0.0625 |R|=2.884e+00 Ru=2.88e+00 Rp=1.12e-01 dxu=6.11e-03 dxp=1.91e+01 solve=1.52s
+    it  2 a=0.0312 |R|=2.835e+00 Ru=2.83e+00 Rp=1.08e-01 dxu=7.75e-03 dxp=1.74e+01 solve=1.51s
+    it  3 a=0.0625 |R|=2.825e+00 Ru=2.82e+00 Rp=1.01e-01 dxu=8.15e-03 dxp=1.66e+01 solve=1.51s
+    it  4 a=0.0625 |R|=2.777e+00 Ru=2.77e+00 Rp=9.51e-02 dxu=8.83e-03 dxp=1.55e+01 solve=1.51s
+    it  5 a=0.0625 |R|=2.689e+00 Ru=2.69e+00 Rp=8.92e-02 dxu=8.91e-03 dxp=1.44e+01 solve=1.51s
+    it  6 a=0.0625 |R|=2.600e+00 Ru=2.60e+00 Rp=8.36e-02 dxu=8.71e-03 dxp=1.34e+01 solve=1.52s
+    it  7 a=0.125 |R|=2.552e+00 Ru=2.55e+00 Rp=7.32e-02 dxu=8.54e-03 dxp=1.25e+01 solve=1.53s
+    it  8 a=0.125 |R|=2.437e+00 Ru=2.44e+00 Rp=6.40e-02 dxu=7.74e-03 dxp=1.08e+01 solve=1.54s
+    it  9 a=0.125 |R|=2.281e+00 Ru=2.28e+00 Rp=5.60e-02 dxu=7.37e-03 dxp=9.45e+00 solve=1.52s
+    it 10 a=0.25 |R|=2.201e+00 Ru=2.20e+00 Rp=4.20e-02 dxu=6.63e-03 dxp=8.29e+00 solve=1.52s
+    it 11 a=0.25 |R|=1.934e+00 Ru=1.93e+00 Rp=3.15e-02 dxu=5.22e-03 dxp=6.16e+00 solve=1.53s
+    it 12 a=0.5 |R|=1.668e+00 Ru=1.67e+00 Rp=1.58e-02 dxu=4.00e-03 dxp=4.58e+00 solve=1.53s
+    it 13 a=1 |R|=7.611e-01 Ru=7.61e-01 Rp=9.25e-13 dxu=2.07e-03 dxp=2.26e+00 solve=1.53s
+    it 14 a=1 |R|=2.463e-03 Ru=2.46e-03 Rp=1.09e-14 dxu=2.63e-05 dxp=2.00e-02 solve=1.53s
+ndt 8 ok True set 0.7756349811824278 time 132.55929899215698
+ndt 16 ok True set 0.7761266075929225 time 229.83557200431824

@@ -1,0 +1,166 @@
+mesh: 8816 nodes, 4966 elems built in 0.0s
+shape functions in 0.0s
+matrices in 0.1s
+center node 0 [0. 0. 0.]
+fill elems per lift {1: 150, 2: 135, 3: 126, 4: 112, 5: 104, 6: 91, 7: 91, 8: 72}
+=== Lift 1 plastic H=0.5 m ===
+  setup nfree=16545 (12289u+4256p) R0=2.531e+02 eval=0.19s setup=0.00s
+    it  0 a=1 |R|=1.941e+02 Ru=1.94e+02 Rp=5.19e-11 dxu=1.49e-02 dxp=1.09e+01 solve=4.63s
+    it  1 a=1 |R|=4.934e-01 Ru=4.93e-01 Rp=2.28e-12 dxu=5.12e-04 dxp=1.84e+00 solve=4.65s
+    it  2 a=1 |R|=6.493e-05 Ru=6.49e-05 Rp=3.63e-15 dxu=7.98e-06 dxp=4.07e-02 solve=4.62s
+  setup nfree=16545 (12289u+4256p) R0=2.531e+02 eval=0.18s setup=0.00s
+    it  0 a=1 |R|=9.425e+00 Ru=9.42e+00 Rp=4.84e-11 dxu=1.49e-02 dxp=1.09e+01 solve=4.62s
+    it  1 a=1 |R|=7.508e-02 Ru=7.51e-02 Rp=6.88e-13 dxu=1.98e-04 dxp=4.51e-01 solve=4.62s
+    it  2 a=1 |R|=2.093e-07 Ru=2.09e-07 Rp=9.96e-16 dxu=1.52e-06 dxp=1.03e-02 solve=4.63s
+=== Lift 1 consolidation H=0.5 m ===
+  setup nfree=16545 (12289u+4256p) R0=7.148e-01 eval=0.19s setup=0.00s
+    it  0 a=0.0312 |R|=1.498e+00 Ru=1.33e+00 Rp=6.92e-01 dxu=5.07e-03 dxp=1.12e+01 solve=4.60s
+    it  1 a=0.5 |R|=8.374e-01 Ru=7.62e-01 Rp=3.46e-01 dxu=4.94e-03 dxp=1.11e+01 solve=4.59s
+    it  2 a=1 |R|=5.483e-01 Ru=5.48e-01 Rp=3.73e-11 dxu=2.47e-03 dxp=5.57e+00 solve=4.60s
+    it  3 a=1 |R|=1.734e-04 Ru=1.73e-04 Rp=6.52e-15 dxu=1.45e-05 dxp=2.28e-02 solve=4.61s
+=== Lift 2 plastic H=1.0 m ===
+  setup nfree=16999 (12743u+4256p) R0=2.394e+02 eval=0.18s setup=0.00s
+    it  0 a=1 |R|=1.497e+02 Ru=1.50e+02 Rp=4.05e-11 dxu=1.45e-02 dxp=1.40e+01 solve=4.47s
+    it  1 a=1 |R|=1.135e+00 Ru=1.14e+00 Rp=2.53e-12 dxu=8.46e-04 dxp=5.75e+00 solve=4.45s
+    it  2 a=1 |R|=6.881e-03 Ru=6.88e-03 Rp=8.64e-15 dxu=6.39e-06 dxp=5.76e-02 solve=4.44s
+    it  3 a=1 |R|=2.272e-09 Ru=2.27e-09 Rp=3.70e-16 dxu=1.37e-07 dxp=1.08e-03 solve=4.45s
+  setup nfree=16999 (12743u+4256p) R0=2.394e+02 eval=0.19s setup=0.00s
+    it  0 a=1 |R|=1.101e+01 Ru=1.10e+01 Rp=4.20e-11 dxu=1.46e-02 dxp=1.04e+01 solve=4.45s
+    it  1 a=1 |R|=5.611e-02 Ru=5.61e-02 Rp=7.42e-13 dxu=2.65e-04 dxp=4.30e-01 solve=4.42s
+    it  2 a=1 |R|=4.672e-08 Ru=4.67e-08 Rp=9.30e-16 dxu=3.86e-07 dxp=4.21e-03 solve=4.44s
+=== Lift 2 consolidation H=1.0 m ===
+  setup nfree=16999 (12743u+4256p) R0=7.716e-01 eval=0.19s setup=0.00s
+    it  0 a=0.0312 |R|=2.493e+00 Ru=2.38e+00 Rp=7.47e-01 dxu=6.39e-03 dxp=1.15e+01 solve=4.42s
+    it  1 a=1 |R|=1.844e+00 Ru=1.84e+00 Rp=2.29e-11 dxu=6.28e-03 dxp=1.17e+01 solve=4.43s
+    it  2 a=1 |R|=5.100e-02 Ru=5.10e-02 Rp=3.95e-14 dxu=4.23e-05 dxp=6.48e-02 solve=4.44s
+    it  3 a=1 |R|=2.140e-05 Ru=2.14e-05 Rp=4.94e-16 dxu=2.30e-06 dxp=3.20e-03 solve=4.44s
+=== Lift 3 plastic H=1.5 m ===
+  setup nfree=17424 (13168u+4256p) R0=2.329e+02 eval=0.18s setup=0.00s
+    it  0 a=1 |R|=1.719e+02 Ru=1.72e+02 Rp=1.51e-10 dxu=1.47e-02 dxp=1.46e+01 solve=4.67s
+    it  1 a=1 |R|=1.988e+00 Ru=1.99e+00 Rp=1.54e-11 dxu=2.66e-03 dxp=5.53e+00 solve=4.68s
+    it  2 a=1 |R|=4.593e-03 Ru=4.59e-03 Rp=2.08e-13 dxu=4.86e-05 dxp=1.39e-01 solve=4.67s
+    it  3 a=1 |R|=4.808e-09 Ru=4.81e-09 Rp=3.89e-16 dxu=5.21e-07 dxp=1.28e-03 solve=4.67s
+  setup nfree=17424 (13168u+4256p) R0=2.329e+02 eval=0.19s setup=0.00s
+    it  0 a=1 |R|=6.463e+01 Ru=6.46e+01 Rp=1.58e-10 dxu=2.00e-02 dxp=1.18e+01 solve=4.67s
+    it  1 a=1 |R|=1.121e+00 Ru=1.12e+00 Rp=2.16e-11 dxu=2.52e-03 dxp=2.39e+00 solve=4.67s
+    it  2 a=1 |R|=8.649e-03 Ru=8.65e-03 Rp=3.66e-13 dxu=4.87e-05 dxp=1.31e-01 solve=4.68s
+    it  3 a=1 |R|=1.554e-06 Ru=1.55e-06 Rp=6.33e-16 dxu=5.59e-07 dxp=1.80e-03 solve=4.65s
+=== Lift 3 consolidation H=1.5 m ===
+  setup nfree=17424 (13168u+4256p) R0=7.320e-01 eval=0.18s setup=0.00s
+    it  0 a=0.0312 |R|=4.354e+00 Ru=4.30e+00 Rp=7.09e-01 dxu=6.38e-03 dxp=1.30e+01 solve=4.64s
+    it  1 a=1 |R|=1.307e+00 Ru=1.31e+00 Rp=3.58e-11 dxu=6.79e-03 dxp=1.30e+01 solve=4.61s
+    it  2 a=1 |R|=5.686e-02 Ru=5.69e-02 Rp=7.67e-14 dxu=2.04e-05 dxp=2.06e-02 solve=4.62s
+    it  3 a=1 |R|=8.689e-07 Ru=8.69e-07 Rp=2.48e-16 dxu=4.92e-07 dxp=2.07e-03 solve=4.63s
+=== Lift 4 plastic H=2.0 m ===
+  setup nfree=17805 (13549u+4256p) R0=2.188e+02 eval=0.19s setup=0.00s
+    it  0 a=0.5 |R|=1.393e+02 Ru=1.39e+02 Rp=2.16e-11 dxu=1.87e-02 dxp=2.01e+01 solve=4.54s
+    it  1 a=1 |R|=2.311e+01 Ru=2.31e+01 Rp=4.01e-11 dxu=1.35e-02 dxp=6.15e+00 solve=4.51s
+    it  2 a=1 |R|=3.401e-01 Ru=3.40e-01 Rp=1.15e-12 dxu=5.86e-04 dxp=1.34e+00 solve=4.51s
+    it  3 a=1 |R|=1.637e-05 Ru=1.64e-05 Rp=7.51e-15 dxu=1.57e-05 dxp=3.59e-02 solve=4.50s
+  setup nfree=17805 (13549u+4256p) R0=2.188e+02 eval=0.18s setup=0.00s
+    it  0 a=1 |R|=3.714e+01 Ru=3.71e+01 Rp=5.84e-11 dxu=2.44e-02 dxp=1.16e+01 solve=4.50s
+    it  1 a=1 |R|=7.966e-01 Ru=7.97e-01 Rp=3.17e-12 dxu=1.52e-03 dxp=1.55e+00 solve=4.51s
+    it  2 a=1 |R|=7.398e-05 Ru=7.40e-05 Rp=2.19e-14 dxu=3.41e-05 dxp=1.04e-01 solve=4.46s
+=== Lift 4 consolidation H=2.0 m ===
+  setup nfree=17805 (13549u+4256p) R0=6.039e-01 eval=0.19s setup=0.00s
+    it  0 a=0.0312 |R|=5.334e+00 Ru=5.30e+00 Rp=5.85e-01 dxu=5.97e-03 dxp=1.43e+01 solve=4.44s
+    it  1 a=1 |R|=2.474e+00 Ru=2.47e+00 Rp=1.70e-11 dxu=6.69e-03 dxp=1.39e+01 solve=4.47s
+    it  2 a=1 |R|=5.037e-03 Ru=5.04e-03 Rp=3.00e-14 dxu=2.87e-05 dxp=7.79e-02 solve=4.46s
+    it  3 a=1 |R|=4.814e-07 Ru=4.81e-07 Rp=2.13e-16 dxu=2.06e-07 dxp=2.64e-04 solve=4.48s
+=== Lift 5 plastic H=2.5 m ===
+  setup nfree=18160 (13904u+4256p) R0=2.105e+02 eval=0.19s setup=0.00s
+    it  0 a=0.5 |R|=1.520e+02 Ru=1.52e+02 Rp=5.89e-11 dxu=1.96e-02 dxp=2.09e+01 solve=4.88s
+    it  1 a=1 |R|=1.776e+01 Ru=1.78e+01 Rp=1.08e-10 dxu=1.51e-02 dxp=5.45e+00 solve=4.87s
+    it  2 a=1 |R|=4.381e-02 Ru=4.38e-02 Rp=3.35e-12 dxu=5.83e-04 dxp=1.26e+00 solve=4.88s
+    it  3 a=1 |R|=3.540e-07 Ru=3.54e-07 Rp=5.13e-15 dxu=2.20e-06 dxp=4.27e-03 solve=4.92s
+  setup nfree=18160 (13904u+4256p) R0=2.105e+02 eval=0.19s setup=0.00s
+    it  0 a=1 |R|=2.590e+01 Ru=2.59e+01 Rp=3.27e-10 dxu=2.69e-02 dxp=9.94e+00 solve=4.92s
+    it  1 a=1 |R|=5.487e-01 Ru=5.49e-01 Rp=1.35e-11 dxu=1.73e-03 dxp=1.13e+00 solve=4.94s
+    it  2 a=1 |R|=3.367e-04 Ru=3.37e-04 Rp=7.86e-14 dxu=3.42e-05 dxp=5.12e-02 solve=4.91s
+=== Lift 5 consolidation H=2.5 m ===
+  setup nfree=18160 (13904u+4256p) R0=4.954e-01 eval=0.20s setup=0.00s
+    it  0 a=0.0312 |R|=5.439e+00 Ru=5.42e+00 Rp=4.80e-01 dxu=6.01e-03 dxp=1.48e+01 solve=4.94s
+    it  1 a=0.125 |R|=4.917e+00 Ru=4.90e+00 Rp=4.20e-01 dxu=6.90e-03 dxp=1.44e+01 solve=4.90s
+    it  2 a=0.25 |R|=4.500e+00 Ru=4.49e+00 Rp=3.15e-01 dxu=6.12e-03 dxp=1.26e+01 solve=4.89s
+    it  3 a=0.25 |R|=4.332e+00 Ru=4.33e+00 Rp=2.36e-01 dxu=4.66e-03 dxp=9.45e+00 solve=4.90s
+    it  4 a=0.25 |R|=3.824e+00 Ru=3.82e+00 Rp=1.77e-01 dxu=3.55e-03 dxp=7.08e+00 solve=4.87s
+    it  5 a=0.25 |R|=3.334e+00 Ru=3.33e+00 Rp=1.33e-01 dxu=2.68e-03 dxp=5.31e+00 solve=4.89s
+    it  6 a=0.5 |R|=3.280e+00 Ru=3.28e+00 Rp=6.64e-02 dxu=2.02e-03 dxp=4.00e+00 solve=4.93s
+    it  7 a=1 |R|=7.911e-01 Ru=7.91e-01 Rp=9.21e-12 dxu=1.02e-03 dxp=1.94e+00 solve=4.90s
+    it  8 a=1 |R|=3.238e-04 Ru=3.24e-04 Rp=2.75e-14 dxu=6.34e-05 dxp=4.86e-02 solve=4.89s
+=== Lift 6 plastic H=3.0 m ===
+  setup nfree=18474 (14218u+4256p) R0=1.960e+02 eval=0.19s setup=0.00s
+    it  0 a=0.5 |R|=1.585e+02 Ru=1.59e+02 Rp=1.12e-11 dxu=2.21e-02 dxp=2.28e+01 solve=4.76s
+    it  1 a=1 |R|=2.023e+01 Ru=2.02e+01 Rp=2.09e-11 dxu=1.90e-02 dxp=6.52e+00 solve=4.73s
+    it  2 a=1 |R|=1.116e-01 Ru=1.12e-01 Rp=1.02e-12 dxu=9.38e-04 dxp=1.17e+00 solve=4.70s
+    it  3 a=1 |R|=1.531e-04 Ru=1.53e-04 Rp=3.24e-15 dxu=3.68e-06 dxp=1.01e-02 solve=4.70s
+  setup nfree=18474 (14218u+4256p) R0=1.960e+02 eval=0.19s setup=0.00s
+    it  0 a=1 |R|=2.942e+01 Ru=2.94e+01 Rp=3.17e-11 dxu=3.27e-02 dxp=1.04e+01 solve=4.69s
+    it  1 a=1 |R|=3.568e-01 Ru=3.57e-01 Rp=2.74e-12 dxu=2.68e-03 dxp=1.37e+00 solve=4.71s
+    it  2 a=1 |R|=4.543e-05 Ru=4.54e-05 Rp=2.16e-14 dxu=2.06e-05 dxp=2.01e-02 solve=4.73s
+=== Lift 6 consolidation H=3.0 m ===
+  setup nfree=18474 (14218u+4256p) R0=5.134e-01 eval=0.19s setup=0.00s
+    it  0 a=0.0312 |R|=6.055e+00 Ru=6.03e+00 Rp=4.97e-01 dxu=6.80e-03 dxp=1.59e+01 solve=4.74s
+    it  1 a=0.25 |R|=5.707e+00 Ru=5.69e+00 Rp=3.73e-01 dxu=7.51e-03 dxp=1.53e+01 solve=4.68s
+    it  2 a=0.25 |R|=5.533e+00 Ru=5.53e+00 Rp=2.80e-01 dxu=5.76e-03 dxp=1.13e+01 solve=4.72s
+    it  3 a=0.25 |R|=4.980e+00 Ru=4.98e+00 Rp=2.10e-01 dxu=4.38e-03 dxp=8.41e+00 solve=4.72s
+    it  4 a=0.5 |R|=4.548e+00 Ru=4.55e+00 Rp=1.05e-01 dxu=3.32e-03 dxp=6.25e+00 solve=4.66s
+    it  5 a=1 |R|=2.224e+00 Ru=2.22e+00 Rp=1.02e-12 dxu=1.69e-03 dxp=3.08e+00 solve=4.64s
+    it  6 a=1 |R|=5.933e-04 Ru=5.93e-04 Rp=6.05e-15 dxu=1.17e-05 dxp=1.76e-02 solve=4.63s
+=== Lift 7 plastic H=3.5 m ===
+  setup nfree=18788 (14532u+4256p) R0=1.960e+02 eval=0.19s setup=0.00s
+    it  0 a=0.5 |R|=1.765e+02 Ru=1.77e+02 Rp=1.64e-11 dxu=2.43e-02 dxp=2.54e+01 solve=5.28s
+    it  1 a=1 |R|=3.752e+01 Ru=3.75e+01 Rp=2.60e-11 dxu=2.45e-02 dxp=7.76e+00 solve=5.26s
+    it  2 a=1 |R|=1.939e-01 Ru=1.94e-01 Rp=1.45e-12 dxu=1.49e-03 dxp=1.78e+00 solve=5.26s
+    it  3 a=1 |R|=6.133e-06 Ru=6.13e-06 Rp=7.94e-15 dxu=6.66e-06 dxp=1.37e-02 solve=5.25s
+  setup nfree=18788 (14532u+4256p) R0=1.960e+02 eval=0.19s setup=0.00s
+    it  0 a=1 |R|=3.640e+01 Ru=3.64e+01 Rp=4.26e-11 dxu=4.06e-02 dxp=1.11e+01 solve=5.30s
+    it  1 a=1 |R|=8.156e-01 Ru=8.16e-01 Rp=3.44e-12 dxu=3.81e-03 dxp=1.72e+00 solve=5.32s
+    it  2 a=1 |R|=3.002e-04 Ru=3.00e-04 Rp=3.97e-14 dxu=4.36e-05 dxp=2.44e-02 solve=5.31s
+=== Lift 7 consolidation H=3.5 m ===
+  setup nfree=18788 (14532u+4256p) R0=5.394e-01 eval=0.19s setup=0.00s
+    it  0 a=0.0312 |R|=6.778e+00 Ru=6.76e+00 Rp=5.23e-01 dxu=7.25e-03 dxp=1.77e+01 solve=5.29s
+    it  1 a=0.125 |R|=6.048e+00 Ru=6.03e+00 Rp=4.57e-01 dxu=8.24e-03 dxp=1.71e+01 solve=5.28s
+    it  2 a=0.125 |R|=5.511e+00 Ru=5.50e+00 Rp=4.00e-01 dxu=7.30e-03 dxp=1.48e+01 solve=5.28s
+    it  3 a=0.25 |R|=5.451e+00 Ru=5.44e+00 Rp=3.00e-01 dxu=6.45e-03 dxp=1.29e+01 solve=5.23s
+    it  4 a=0.25 |R|=5.099e+00 Ru=5.09e+00 Rp=2.25e-01 dxu=4.91e-03 dxp=9.55e+00 solve=5.22s
+    it  5 a=0.25 |R|=4.432e+00 Ru=4.43e+00 Rp=1.69e-01 dxu=3.72e-03 dxp=7.09e+00 solve=5.24s
+    it  6 a=0.5 |R|=3.633e+00 Ru=3.63e+00 Rp=8.44e-02 dxu=2.81e-03 dxp=5.28e+00 solve=5.30s
+    it  7 a=1 |R|=1.482e+00 Ru=1.48e+00 Rp=1.39e-12 dxu=1.43e-03 dxp=2.61e+00 solve=5.30s
+    it  8 a=1 |R|=2.786e-04 Ru=2.79e-04 Rp=8.13e-15 dxu=1.37e-05 dxp=1.25e-02 solve=5.30s
+=== Lift 8 plastic H=4.0 m ===
+  setup nfree=19041 (14785u+4256p) R0=1.729e+02 eval=0.19s setup=0.00s
+    it  0 a=0.5 |R|=1.598e+02 Ru=1.60e+02 Rp=1.09e-11 dxu=2.76e-02 dxp=2.36e+01 solve=5.19s
+    it  1 a=1 |R|=7.368e+01 Ru=7.37e+01 Rp=2.49e-11 dxu=2.89e-02 dxp=8.36e+00 solve=5.17s
+    it  2 a=1 |R|=1.043e+00 Ru=1.04e+00 Rp=2.36e-12 dxu=2.26e-03 dxp=2.66e+00 solve=5.16s
+    it  3 a=1 |R|=1.609e-04 Ru=1.61e-04 Rp=1.87e-14 dxu=2.35e-05 dxp=5.15e-02 solve=5.15s
+  setup nfree=19041 (14785u+4256p) R0=1.729e+02 eval=0.19s setup=0.00s
+    it  0 a=1 |R|=4.495e+01 Ru=4.49e+01 Rp=6.13e-11 dxu=4.81e-02 dxp=1.13e+01 solve=5.16s
+    it  1 a=1 |R|=9.823e-01 Ru=9.82e-01 Rp=4.78e-12 dxu=5.08e-03 dxp=2.49e+00 solve=5.14s
+    it  2 a=1 |R|=5.761e-04 Ru=5.76e-04 Rp=5.28e-14 dxu=7.65e-05 dxp=2.02e-02 solve=5.15s
+=== Lift 8 consolidation H=4.0 m ===
+  setup nfree=19041 (14785u+4256p) R0=5.063e-01 eval=0.20s setup=0.00s
+    it  0 a=0.0312 |R|=6.928e+00 Ru=6.91e+00 Rp=4.90e-01 dxu=7.57e-03 dxp=1.82e+01 solve=5.15s
+    it  1 a=0.25 |R|=6.658e+00 Ru=6.65e+00 Rp=3.68e-01 dxu=8.91e-03 dxp=1.76e+01 solve=5.17s
+    it  2 a=0.25 |R|=6.425e+00 Ru=6.42e+00 Rp=2.76e-01 dxu=6.86e-03 dxp=1.28e+01 solve=5.11s
+    it  3 a=0.25 |R|=5.709e+00 Ru=5.70e+00 Rp=2.07e-01 dxu=5.22e-03 dxp=9.50e+00 solve=5.11s
+    it  4 a=0.5 |R|=4.912e+00 Ru=4.91e+00 Rp=1.03e-01 dxu=3.96e-03 dxp=7.05e+00 solve=5.11s
+    it  5 a=1 |R|=2.131e+00 Ru=2.13e+00 Rp=9.45e-13 dxu=2.03e-03 dxp=3.46e+00 solve=5.14s
+    it  6 a=1 |R|=7.404e-04 Ru=7.40e-04 Rp=3.74e-15 dxu=2.22e-05 dxp=3.34e-02 solve=5.14s
+TOTAL 524.5026240348816 failed None
+plastic 1    H=0.5 set=0.01614 pnorm=569 t=29.0
+consol 1     H=0.5 set=0.02076 pnorm=405 t=48.3
+plastic 2    H=1.0 set=0.03897 pnorm=874 t=80.8
+consol 2     H=1.0 set=0.04504 pnorm=777 t=99.4
+plastic 3    H=1.5 set=0.06348 pnorm=1.22e+03 t=138.5
+consol 3     H=1.5 set=0.06968 pnorm=1.14e+03 t=157.8
+plastic 4    H=2.0 set=0.09033 pnorm=1.55e+03 t=190.9
+consol 4     H=2.0 set=0.09653 pnorm=1.49e+03 t=209.6
+plastic 5    H=2.5 set=0.12373 pnorm=1.89e+03 t=245.5
+consol 5     H=2.5 set=0.12977 pnorm=1.85e+03 t=291.8
+plastic 6    H=3.0 set=0.16963 pnorm=2.23e+03 t=326.4
+consol 6     H=3.0 set=0.17688 pnorm=2.19e+03 t=360.9
+plastic 7    H=3.5 set=0.22856 pnorm=2.59e+03 t=399.4
+consol 7     H=3.5 set=0.23659 pnorm=2.55e+03 t=449.1
+plastic 8    H=4.0 set=0.30984 pnorm=2.9e+03 t=486.8
+consol 8     H=4.0 set=0.31864 pnorm=2.87e+03 t=524.5

@@ -1,0 +1,133 @@
+{
+  "factor_of_safety_analytic": 1.3932915633210925,
+  "factor_of_safety_fe": 1.257720947265625,
+  "bracket": [
+    1.2576904296875,
+    1.25775146484375
+  ],
+  "sigma_n_base_kPa": 26.99398931307358,
+  "tau_base_kPa": 19.28362829059618,
+  "seepage_max_pressure_error_kPa": 9.023892744153272e-13,
+  "bisection_history": [
+    {
+      "F": 1.25,
+      "converged": true,
+      "umax": 0.008920696153507887,
+      "reason": "ok"
+    },
+    {
+      "F": 1.375,
+      "converged": false,
+      "umax": 931923895.2053994,
+      "reason": "step_failed"
+    },
+    {
+      "F": 1.3125,
+      "converged": false,
+      "umax": 811307975.1338848,
+      "reason": "step_failed"
+    },
+    {
+      "F": 1.28125,
+      "converged": false,
+      "umax": 1021414503.2043064,
+      "reason": "step_failed"
+    },
+    {
+      "F": 1.265625,
+      "converged": false,
+      "umax": 846528218.0613847,
+      "reason": "step_failed"
+    },
+    {
+      "F": 1.2578125,
+      "converged": false,
+      "umax": 51430299.98027592,
+      "reason": "step_failed"
+    },
+    {
+      "F": 1.25390625,
+      "converged": true,
+      "umax": 0.009927248208335557,
+      "reason": "ok"
+    },
+    {
+      "F": 1.255859375,
+      "converged": true,
+      "umax": 0.01151916627511923,
+      "reason": "ok"
+    },
+    {
+      "F": 1.2568359375,
+      "converged": true,
+      "umax": 0.014799990551161168,
+      "reason": "ok"
+    },
+    {
+      "F": 1.25732421875,
+      "converged": true,
+      "umax": 0.02362954520245753,
+      "reason": "ok"
+    },
+    {
+      "F": 1.257568359375,
+      "converged": true,
+      "umax": 0.07073951885089687,
+      "reason": "ok"
+    },
+    {
+      "F": 1.2576904296875,
+      "converged": true,
+      "umax": 15938357.008750511,
+      "reason": "ok"
+    },
+    {
+      "F": 1.25775146484375,
+      "converged": false,
+      "umax": 19281347.38160389,
+      "reason": "step_failed"
+    }
+  ],
+  "mesh_results": [
+    {
+      "nx": 2,
+      "ny": 8,
+      "F_lo": 1.3732915633210925,
+      "conv_lo": false,
+      "umax_lo": 67320526589.102165,
+      "F_hi": 1.4132915633210925,
+      "conv_hi": false,
+      "umax_hi": 513637248052.7378
+    },
+    {
+      "nx": 2,
+      "ny": 16,
+      "F_lo": 1.3732915633210925,
+      "conv_lo": false,
+      "umax_lo": 59859150185.055954,
+      "F_hi": 1.4132915633210925,
+      "conv_hi": false,
+      "umax_hi": 303144911235912.6
+    },
+    {
+      "nx": 4,
+      "ny": 24,
+      "F_lo": 1.3732915633210925,
+      "conv_lo": false,
+      "umax_lo": 203121855.49447328,
+      "F_hi": 1.4132915633210925,
+      "conv_hi": false,
+      "umax_hi": 1805900836.0511377
+    },
+    {
+      "nx": 4,
+      "ny": 32,
+      "F_lo": 1.3732915633210925,
+      "conv_lo": false,
+      "umax_lo": 28590560472.685036,
+      "F_hi": 1.4132915633210925,
+      "conv_hi": false,
+      "umax_hi": 4738198522165.474
+    }
+  ]
+}

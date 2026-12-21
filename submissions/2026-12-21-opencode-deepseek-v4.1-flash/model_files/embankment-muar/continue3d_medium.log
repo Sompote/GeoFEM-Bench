@@ -1,0 +1,29 @@
+mesh: 8816 nodes, 4966 elems built in 0.0s
+shape functions in 0.0s
+matrices in 0.1s
+restored H4 set 0.3186384668870271
+=== Lift 9 plastic H=4.5 ===
+  plastic done set=0.4208 t=50
+=== Lift 9 consolidation H=4.5 ===
+  consol done set=0.4310 t=111
+=== Lift 10 plastic H=5.0 ===
+  plastic done set=0.5745 t=166
+=== Lift 10 consolidation H=5.0 ===
+  consol done set=0.5867 t=226
+=== Lift 11 plastic H=5.5 ===
+  plastic done set=0.8035 t=266
+=== Lift 11 consolidation H=5.5 ===
+  consol done set=0.8194 t=312
+=== Lift 12 plastic H=6.0 ===
+  plastic done set=1.0945 t=366
+=== Lift 12 consolidation H=6.0 ===
+  consol done set=1.1134 t=425
+=== Lift 13 plastic H=6.5 ===
+  plastic done set=1.4580 t=485
+=== Lift 13 consolidation H=6.5 ===
+  consol done set=1.4801 t=551
+=== Lift 14 plastic H=7.0 ===
+  plastic done set=1.7814 t=606
+=== Lift 14 consolidation H=7.0 ===
+  consol done set=1.8037 t=671
+DONE failed None

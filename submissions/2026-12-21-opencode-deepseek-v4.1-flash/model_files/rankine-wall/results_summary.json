@@ -1,0 +1,146 @@
+{
+  "analytical_c0": {
+    "Ka": 0.3333333333333333,
+    "Kp": 3.0,
+    "thrust_active": 75.0,
+    "thrust_passive": 675.0
+  },
+  "runs": [
+    {
+      "cohesion_kPa": 0.0,
+      "nx": 10,
+      "ny": 5,
+      "element_size_m": [
+        2.0,
+        1.0
+      ],
+      "thrust_active_kN_per_m": 74.99999935051198,
+      "active_displacement_at_min_m": -0.0134,
+      "thrust_passive_kN_per_m": 675.0000009200278,
+      "passive_displacement_at_max_m": 0.38,
+      "runtime_s": {
+        "active": 0.3309957981109619,
+        "passive": 0.18098688125610352
+      }
+    },
+    {
+      "cohesion_kPa": 0.0,
+      "nx": 20,
+      "ny": 10,
+      "element_size_m": [
+        1.0,
+        0.5
+      ],
+      "thrust_active_kN_per_m": 74.99999986494065,
+      "active_displacement_at_min_m": -0.013800000000000002,
+      "thrust_passive_kN_per_m": 675.0000006753557,
+      "passive_displacement_at_max_m": 0.2,
+      "runtime_s": {
+        "active": 1.07051682472229,
+        "passive": 0.5546748638153076
+      }
+    },
+    {
+      "cohesion_kPa": 0.0,
+      "nx": 30,
+      "ny": 15,
+      "element_size_m": [
+        0.6666666666666666,
+        0.3333333333333333
+      ],
+      "thrust_active_kN_per_m": 75.00000014505586,
+      "active_displacement_at_min_m": -0.013600000000000001,
+      "thrust_passive_kN_per_m": 675.0000111746695,
+      "passive_displacement_at_max_m": 0.2,
+      "runtime_s": {
+        "active": 2.4595911502838135,
+        "passive": 1.3192169666290283
+      }
+    },
+    {
+      "cohesion_kPa": 0.0,
+      "nx": 40,
+      "ny": 20,
+      "element_size_m": [
+        0.5,
+        0.25
+      ],
+      "thrust_active_kN_per_m": 74.99999928002237,
+      "active_displacement_at_min_m": -0.0135,
+      "thrust_passive_kN_per_m": 675.00000234822,
+      "passive_displacement_at_max_m": 0.2,
+      "runtime_s": {
+        "active": 10.06432318687439,
+        "passive": 2.62758207321167
+      }
+    },
+    {
+      "cohesion_kPa": 0.1,
+      "nx": 10,
+      "ny": 5,
+      "element_size_m": [
+        2.0,
+        1.0
+      ],
+      "thrust_active_kN_per_m": 74.42264911082182,
+      "active_displacement_at_min_m": -0.02,
+      "thrust_passive_kN_per_m": 676.7320516872154,
+      "passive_displacement_at_max_m": 0.38,
+      "runtime_s": {
+        "active": 0.3501009941101074,
+        "passive": 0.18125295639038086
+      }
+    },
+    {
+      "cohesion_kPa": 0.1,
+      "nx": 20,
+      "ny": 10,
+      "element_size_m": [
+        1.0,
+        0.5
+      ],
+      "thrust_active_kN_per_m": 74.42264835937067,
+      "active_displacement_at_min_m": -0.013800000000000002,
+      "thrust_passive_kN_per_m": 676.7320513926547,
+      "passive_displacement_at_max_m": 0.2,
+      "runtime_s": {
+        "active": 0.9118871688842773,
+        "passive": 0.5764021873474121
+      }
+    },
+    {
+      "cohesion_kPa": 0.1,
+      "nx": 30,
+      "ny": 15,
+      "element_size_m": [
+        0.6666666666666666,
+        0.3333333333333333
+      ],
+      "thrust_active_kN_per_m": 74.42264977664132,
+      "active_displacement_at_min_m": -0.013600000000000001,
+      "thrust_passive_kN_per_m": 676.7320585110363,
+      "passive_displacement_at_max_m": 0.2,
+      "runtime_s": {
+        "active": 2.4961001873016357,
+        "passive": 1.2983617782592773
+      }
+    },
+    {
+      "cohesion_kPa": 0.1,
+      "nx": 40,
+      "ny": 20,
+      "element_size_m": [
+        0.5,
+        0.25
+      ],
+      "thrust_active_kN_per_m": 74.42264985972727,
+      "active_displacement_at_min_m": -0.0137,
+      "thrust_passive_kN_per_m": 676.7320564298761,
+      "passive_displacement_at_max_m": 0.21,
+      "runtime_s": {
+        "active": 9.428280115127563,
+        "passive": 2.49456787109375
+      }
+    }
+  ]
+}

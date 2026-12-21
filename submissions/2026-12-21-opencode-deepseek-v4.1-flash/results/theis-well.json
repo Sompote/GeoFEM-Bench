@@ -1,0 +1,8 @@
+{
+  "task": "theis-well",
+  "software": "scikit-fem 12.0.2",
+  "quantities": {
+    "drawdown_20m_1h": 2.113445,
+    "drawdown_20m_1d": 3.376893
+  }
+}

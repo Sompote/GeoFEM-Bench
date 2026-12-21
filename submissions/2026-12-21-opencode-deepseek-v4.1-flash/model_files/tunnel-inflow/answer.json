@@ -1,0 +1,7 @@
+{
+  "task": "tunnel-inflow",
+  "software": "Python 3.11 custom P1 FEM, Gmsh 5.0.0, NumPy 2.4.6, SciPy 1.17.1",
+  "quantities": {
+    "inflow": 4.8620286655e-05
+  }
+}

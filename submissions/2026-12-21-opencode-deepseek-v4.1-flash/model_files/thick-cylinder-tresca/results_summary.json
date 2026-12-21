@@ -1,0 +1,106 @@
+{
+  "elastic_convergence": [
+    {
+      "ne": 10,
+      "nodes": 21,
+      "p_first_yield": 37.58603351345288,
+      "p_unit": 7512.992772225494,
+      "max_tr_per_U": 19988.78857365044
+    },
+    {
+      "ne": 20,
+      "nodes": 41,
+      "p_first_yield": 37.52122619236606,
+      "p_unit": 7512.7855905226625,
+      "max_tr_per_U": 20022.76138846227
+    },
+    {
+      "ne": 40,
+      "nodes": 81,
+      "p_first_yield": 37.50528881411958,
+      "p_unit": 7512.772580795731,
+      "max_tr_per_U": 20031.23510934651
+    },
+    {
+      "ne": 80,
+      "nodes": 161,
+      "p_first_yield": 37.501321098006144,
+      "p_unit": 7512.7717672443105,
+      "max_tr_per_U": 20033.352285404544
+    },
+    {
+      "ne": 160,
+      "nodes": 321,
+      "p_first_yield": 37.50033017850991,
+      "p_unit": 7512.7717101742855,
+      "max_tr_per_U": 20033.88150027432
+    }
+  ],
+  "nonlinear_convergence": [
+    {
+      "ne": 10,
+      "ngp": 30,
+      "p_collapse": 69.35854518127212,
+      "p_at_all_yielded": 69.31914345457217,
+      "U_at_all_yielded": 0.02
+    },
+    {
+      "ne": 20,
+      "ngp": 60,
+      "p_collapse": 69.31746962179405,
+      "p_at_all_yielded": 69.31499589079354,
+      "U_at_all_yielded": 0.02
+    },
+    {
+      "ne": 40,
+      "ngp": 120,
+      "p_collapse": 69.31489022394138,
+      "p_at_all_yielded": 69.3147375902105,
+      "U_at_all_yielded": 0.0225
+    },
+    {
+      "ne": 80,
+      "ngp": 240,
+      "p_collapse": 69.3147288012763,
+      "p_at_all_yielded": 69.31471926961757,
+      "U_at_all_yielded": 0.0225
+    }
+  ],
+  "step_convergence": [
+    {
+      "n_steps": 25,
+      "n_early": 10,
+      "n_mid": 15,
+      "p_collapse": 69.3147287745827,
+      "p_all_yielded": 69.31471941420531
+    },
+    {
+      "n_steps": 50,
+      "n_early": 20,
+      "n_mid": 30,
+      "p_collapse": 69.3147288012763,
+      "p_all_yielded": 69.31471926961757
+    },
+    {
+      "n_steps": 100,
+      "n_early": 40,
+      "n_mid": 60,
+      "p_collapse": 69.31472879547545,
+      "p_all_yielded": 69.31471921810197
+    }
+  ],
+  "first_yield_nonlinear_step": {
+    "U": 0.005,
+    "p": 37.56378566478139,
+    "yielded": 7,
+    "ngp": 240,
+    "maxf": 0.170093727321472
+  },
+  "baseline": {
+    "ne": 80,
+    "n_gp": 240,
+    "p_collapse": 69.3147288012763,
+    "U_max": 0.2,
+    "p_at_all_yielded": 69.31471926961757
+  }
+}

@@ -1,0 +1,65 @@
+Mesh: 2688 elements, 8277 nodes, 16490 reduced dofs, footing nodes=33
+Stage1 V only converged: True time 0.44414210319519043
+  V reaction = 9.999999999992383  Ux= -1.636654299860268e-16  Uy= -0.0005872217237580931
+Stage1 H=  5.00: conv=True, it_tot=4, Ux=0.00046, Uy=-0.00059, Vreact=10.000
+Stage1 H= 10.00: conv=True, it_tot=6, Ux=0.00093, Uy=-0.00059, Vreact=10.000
+Stage1 H= 15.00: conv=True, it_tot=8, Ux=0.00139, Uy=-0.00059, Vreact=10.000
+Stage1 H= 20.00: conv=True, it_tot=10, Ux=0.00186, Uy=-0.00059, Vreact=10.000
+Stage1 H= 25.00: conv=True, it_tot=12, Ux=0.00232, Uy=-0.00059, Vreact=10.000
+Stage1 H= 30.00: conv=True, it_tot=14, Ux=0.00279, Uy=-0.00059, Vreact=10.000
+Stage1 H= 35.00: conv=True, it_tot=18, Ux=0.00325, Uy=-0.00059, Vreact=10.000
+Stage1 H= 40.00: conv=True, it_tot=22, Ux=0.00372, Uy=-0.00059, Vreact=10.000
+Stage1 H= 45.00: conv=True, it_tot=26, Ux=0.00419, Uy=-0.00059, Vreact=10.000
+Stage1 H= 50.00: conv=True, it_tot=30, Ux=0.00466, Uy=-0.00059, Vreact=10.000
+End stage 1: H=50, V=10.000, Uy=-0.000588, Ux=0.004660
+step    1: Uy=-0.00259, V=  43.978, Ux= 0.00467, Hreact= 50.000, it=36, nit=6, t= 10.0s
+step    2: Uy=-0.00539, V=  91.354, Ux= 0.00471, Hreact= 50.000, it=42, nit=6, t= 12.0s
+step    3: Uy=-0.00931, V= 156.661, Ux= 0.00483, Hreact= 50.000, it=49, nit=7, t= 14.3s
+step    4: Uy=-0.01323, V= 219.768, Ux= 0.00504, Hreact= 50.000, it=60, nit=11, t= 18.2s
+step    5: Uy=-0.01715, V= 278.676, Ux= 0.00542, Hreact= 50.000, it=67, nit=7, t= 20.5s
+step    6: Uy=-0.02107, V= 328.967, Ux= 0.00612, Hreact= 50.000, it=74, nit=7, t= 22.9s
+step    7: Uy=-0.02499, V= 360.551, Ux= 0.00714, Hreact= 50.000, it=84, nit=10, t= 26.6s
+step    8: Uy=-0.02891, V= 382.271, Ux= 0.00833, Hreact= 50.000, it=94, nit=10, t= 30.2s
+step    9: Uy=-0.03283, V= 399.554, Ux= 0.00965, Hreact= 50.000, it=106, nit=12, t= 34.7s
+step   10: Uy=-0.03557, V= 409.838, Ux= 0.01064, Hreact= 50.000, it=114, nit=8, t= 37.5s
+step   11: Uy=-0.03832, V= 418.973, Ux= 0.01169, Hreact= 50.000, it=123, nit=9, t= 40.6s
+step   12: Uy=-0.04106, V= 427.172, Ux= 0.01280, Hreact= 50.000, it=131, nit=8, t= 43.3s
+step   13: Uy=-0.04380, V= 434.582, Ux= 0.01395, Hreact= 50.000, it=139, nit=8, t= 46.1s
+step   14: Uy=-0.04655, V= 441.317, Ux= 0.01517, Hreact= 50.000, it=146, nit=7, t= 48.4s
+step   15: Uy=-0.04929, V= 447.463, Ux= 0.01644, Hreact= 50.000, it=154, nit=8, t= 51.2s
+step   16: Uy=-0.05204, V= 453.091, Ux= 0.01778, Hreact= 50.000, it=162, nit=8, t= 54.1s
+step   17: Uy=-0.05478, V= 458.265, Ux= 0.01916, Hreact= 50.000, it=170, nit=8, t= 56.7s
+step   18: Uy=-0.05752, V= 463.032, Ux= 0.02061, Hreact= 50.000, it=178, nit=8, t= 59.5s
+step   19: Uy=-0.06027, V= 467.425, Ux= 0.02212, Hreact= 50.000, it=186, nit=8, t= 62.4s
+step   20: Uy=-0.06301, V= 471.466, Ux= 0.02369, Hreact= 50.000, it=194, nit=8, t= 65.2s
+step   21: Uy=-0.06576, V= 475.151, Ux= 0.02535, Hreact= 50.000, it=202, nit=8, t= 68.0s
+step   22: Uy=-0.06850, V= 477.643, Ux= 0.02753, Hreact= 50.000, it=210, nit=8, t= 70.8s
+step   23: Uy=-0.07124, V= 478.979, Ux= 0.03035, Hreact= 50.000, it=220, nit=10, t= 74.5s
+step   24: Uy=-0.07399, V= 479.722, Ux= 0.03362, Hreact= 50.000, it=229, nit=9, t= 77.8s
+step   25: Uy=-0.07673, V= 480.183, Ux= 0.03714, Hreact= 50.000, it=238, nit=9, t= 81.1s
+step   26: Uy=-0.07948, V= 480.494, Ux= 0.04082, Hreact= 50.000, it=246, nit=8, t= 84.0s
+step   27: Uy=-0.08222, V= 480.734, Ux= 0.04459, Hreact= 50.000, it=255, nit=9, t= 87.2s
+step   28: Uy=-0.08496, V= 480.926, Ux= 0.04843, Hreact= 50.000, it=264, nit=9, t= 90.5s
+step   29: Uy=-0.08771, V= 481.078, Ux= 0.05231, Hreact= 50.000, it=272, nit=8, t= 93.4s
+step   30: Uy=-0.09045, V= 481.203, Ux= 0.05624, Hreact= 50.000, it=281, nit=9, t= 96.6s
+step   31: Uy=-0.09320, V= 481.311, Ux= 0.06019, Hreact= 50.000, it=290, nit=9, t=100.0s
+step   32: Uy=-0.09594, V= 481.406, Ux= 0.06416, Hreact= 50.000, it=299, nit=9, t=103.3s
+step   33: Uy=-0.09868, V= 481.490, Ux= 0.06816, Hreact= 50.000, it=308, nit=9, t=106.5s
+step   34: Uy=-0.10143, V= 481.566, Ux= 0.07216, Hreact= 50.000, it=317, nit=9, t=109.9s
+step   35: Uy=-0.10417, V= 481.635, Ux= 0.07618, Hreact= 50.000, it=326, nit=9, t=113.2s
+step   36: Uy=-0.10692, V= 481.699, Ux= 0.08020, Hreact= 50.000, it=335, nit=9, t=116.4s
+step   37: Uy=-0.10966, V= 481.758, Ux= 0.08424, Hreact= 50.000, it=344, nit=9, t=119.8s
+step   38: Uy=-0.11240, V= 481.813, Ux= 0.08828, Hreact= 50.000, it=353, nit=9, t=123.1s
+step   39: Uy=-0.11515, V= 481.864, Ux= 0.09232, Hreact= 50.000, it=363, nit=10, t=126.8s
+step   40: Uy=-0.11789, V= 481.913, Ux= 0.09636, Hreact= 50.000, it=373, nit=10, t=130.6s
+step   41: Uy=-0.12064, V= 481.959, Ux= 0.10041, Hreact= 50.000, it=383, nit=10, t=134.4s
+step   42: Uy=-0.12338, V= 482.002, Ux= 0.10446, Hreact= 50.000, it=392, nit=9, t=137.7s
+step   43: Uy=-0.12612, V= 482.044, Ux= 0.10851, Hreact= 50.000, it=402, nit=10, t=141.5s
+step   44: Uy=-0.12887, V= 482.083, Ux= 0.11257, Hreact= 50.000, it=412, nit=10, t=145.2s
+step   45: Uy=-0.13161, V= 482.119, Ux= 0.11662, Hreact= 50.000, it=423, nit=11, t=149.4s
+step   46: Uy=-0.13436, V= 482.154, Ux= 0.12068, Hreact= 50.000, it=433, nit=10, t=153.0s
+step   47: Uy=-0.13710, V= 482.188, Ux= 0.12474, Hreact= 50.000, it=443, nit=10, t=156.6s
+step   48: Uy=-0.13984, V= 482.220, Ux= 0.12879, Hreact= 50.000, it=452, nit=9, t=159.9s
+step   49: Uy=-0.14059, V= 482.228, Ux= 0.12989, Hreact= 50.000, it=461, nit=9, t=163.1s
+Done. Max V=482.228 kN/m at Uy=-0.14059. Total time 163.1s, newton its=461
+elapsed 163.09106183052063

@@ -1,0 +1,83 @@
+mesh x:51 y:51 z:78  elems:192500  nodes:202878  dofs:608634
+loaded top facets: 1024, total applied force -100.000000 kN (expected -100)
+constrained dofs: 18513, free: 590121
+CG info 0
+stiffness assembly done before solve; solve 108.09s total 128.75s
+{
+  "sigma_z_1m": 69.95992517960414,
+  "sigma_z_1m_vol": 69.95992517960416,
+  "node_1": 52020,
+  "displacement_z_1m": -0.0065604084866989695,
+  "sigma_z_2m": 33.50931676314653,
+  "sigma_z_2m_vol": 33.50931676314652,
+  "node_2": 104040,
+  "displacement_z_2m": -0.004158805353499182
+}
+axis stress profile z<=4:
+  z=  0.000  sigma_zz=  102.3629
+  z=  0.050  sigma_zz=   99.9611
+  z=  0.100  sigma_zz=   99.8651
+  z=  0.150  sigma_zz=   99.6642
+  z=  0.200  sigma_zz=   99.3143
+  z=  0.250  sigma_zz=   98.7801
+  z=  0.300  sigma_zz=   98.0362
+  z=  0.350  sigma_zz=   97.0676
+  z=  0.400  sigma_zz=   95.8699
+  z=  0.450  sigma_zz=   94.4480
+  z=  0.500  sigma_zz=   92.8143
+  z=  0.550  sigma_zz=   90.9876
+  z=  0.600  sigma_zz=   88.9909
+  z=  0.650  sigma_zz=   86.8500
+  z=  0.700  sigma_zz=   84.5917
+  z=  0.750  sigma_zz=   82.2425
+  z=  0.800  sigma_zz=   79.8281
+  z=  0.850  sigma_zz=   77.3723
+  z=  0.900  sigma_zz=   74.8967
+  z=  0.950  sigma_zz=   72.4204
+  z=  1.000  sigma_zz=   69.9599
+  z=  1.050  sigma_zz=   67.5294
+  z=  1.100  sigma_zz=   65.1405
+  z=  1.150  sigma_zz=   62.8027
+  z=  1.200  sigma_zz=   60.5234
+  z=  1.250  sigma_zz=   58.3084
+  z=  1.300  sigma_zz=   56.1619
+  z=  1.350  sigma_zz=   54.0867
+  z=  1.400  sigma_zz=   52.0845
+  z=  1.450  sigma_zz=   50.1562
+  z=  1.500  sigma_zz=   48.3018
+  z=  1.550  sigma_zz=   46.5206
+  z=  1.600  sigma_zz=   44.8116
+  z=  1.650  sigma_zz=   43.1732
+  z=  1.700  sigma_zz=   41.6037
+  z=  1.750  sigma_zz=   40.1009
+  z=  1.800  sigma_zz=   38.6628
+  z=  1.850  sigma_zz=   37.2870
+  z=  1.900  sigma_zz=   35.9710
+  z=  1.950  sigma_zz=   34.7126
+  z=  2.000  sigma_zz=   33.5093
+  z=  2.050  sigma_zz=   32.3587
+  z=  2.100  sigma_zz=   31.2586
+  z=  2.150  sigma_zz=   30.2065
+  z=  2.200  sigma_zz=   29.2003
+  z=  2.250  sigma_zz=   28.2378
+  z=  2.300  sigma_zz=   27.3170
+  z=  2.350  sigma_zz=   26.4358
+  z=  2.400  sigma_zz=   25.5924
+  z=  2.450  sigma_zz=   24.7849
+  z=  2.500  sigma_zz=   24.0115
+  z=  2.550  sigma_zz=   23.2706
+  z=  2.600  sigma_zz=   22.5607
+  z=  2.650  sigma_zz=   21.8801
+  z=  2.700  sigma_zz=   21.2274
+  z=  2.750  sigma_zz=   20.6014
+  z=  2.800  sigma_zz=   20.0006
+  z=  2.850  sigma_zz=   19.4239
+  z=  2.900  sigma_zz=   18.8700
+  z=  2.950  sigma_zz=   18.3379
+  z=  3.000  sigma_zz=   17.8265
+  z=  3.050  sigma_zz=   17.2641
+  z=  3.122  sigma_zz=   16.5646
+  z=  3.228  sigma_zz=   15.6235
+  z=  3.380  sigma_zz=   14.3956
+  z=  3.601  sigma_zz=   12.8582
+  z=  3.922  sigma_zz=   11.0340

@@ -1,0 +1,355 @@
+mesh: nr=32 nz=24 nnode=2417 ndof=4834
+ step 1: delta=0.0150
+    newton 0: |R|=1.3546e+05
+    newton 1: |R|=1.8461e+02 alpha=1
+    newton 2: |R|=1.5846e+02 alpha=0.5
+    line search failed
+   reducing step from 0.0150
+ step 1: delta=0.0075
+    newton 0: |R|=6.7807e+04
+    newton 1: |R|=1.8113e+02 alpha=1
+    newton 2: |R|=1.0159e+02 alpha=1
+    newton 3: |R|=1.0106e+02 alpha=0.03125
+    newton 4: |R|=1.0005e+02 alpha=0.0625
+    newton 5: |R|=9.8719e+01 alpha=0.25
+    newton 6: |R|=8.8525e+01 alpha=0.5
+    newton 7: |R|=8.8930e+01 alpha=0.0625
+    newton 8: |R|=8.8635e+01 alpha=0.5
+    newton 9: |R|=8.1532e+01 alpha=0.125
+    newton 10: |R|=7.4168e+01 alpha=1
+    newton 11: |R|=7.2165e+01 alpha=0.03125
+    newton 12: |R|=6.8322e+01 alpha=0.125
+    newton 13: |R|=5.7666e+01 alpha=0.5
+    newton 14: |R|=4.8260e+01 alpha=0.125
+    newton 15: |R|=4.3321e+01 alpha=0.5
+    newton 16: |R|=2.5428e+00 alpha=1
+    newton 17: |R|=1.2649e-01 alpha=1
+   -> q=67.1830 kPa, time=2.16s
+ step 2: delta=0.0150
+    newton 0: |R|=6.7812e+04
+    newton 1: |R|=1.8182e+02 alpha=1
+    newton 2: |R|=1.6069e+02 alpha=1
+    newton 3: |R|=1.5740e+02 alpha=0.03125
+    newton 4: |R|=1.5343e+02 alpha=0.0625
+    newton 5: |R|=1.4461e+02 alpha=0.125
+    newton 6: |R|=1.0430e+02 alpha=0.5
+    newton 7: |R|=8.8593e+01 alpha=0.25
+    newton 8: |R|=6.7098e+01 alpha=0.125
+    newton 9: |R|=1.4807e+01 alpha=1
+    newton 10: |R|=3.5179e+00 alpha=1
+    newton 11: |R|=4.2635e-01 alpha=1
+   -> q=125.9342 kPa, time=1.25s
+ step 3: delta=0.0225
+    newton 0: |R|=6.7808e+04
+    newton 1: |R|=1.8070e+02 alpha=1
+    newton 2: |R|=1.3961e+02 alpha=1
+    newton 3: |R|=1.3833e+02 alpha=0.0625
+    newton 4: |R|=1.1215e+02 alpha=0.5
+    newton 5: |R|=1.1012e+02 alpha=0.0625
+    newton 6: |R|=8.8561e+01 alpha=1
+    newton 7: |R|=7.6094e+01 alpha=0.25
+    newton 8: |R|=6.0167e+01 alpha=0.5
+    newton 9: |R|=5.6124e+01 alpha=0.125
+    newton 10: |R|=5.3693e+01 alpha=0.5
+    newton 11: |R|=5.1274e+01 alpha=0.25
+    newton 12: |R|=4.6191e+01 alpha=0.25
+    newton 13: |R|=3.9185e+01 alpha=1
+    newton 14: |R|=3.9948e+01 alpha=0.5
+    newton 15: |R|=3.9019e+01 alpha=1
+    newton 16: |R|=3.9112e+01 alpha=0.5
+    newton 17: |R|=3.8712e+01 alpha=1
+    newton 18: |R|=3.9301e+01 alpha=0.5
+    newton 19: |R|=3.8989e+01 alpha=1
+    newton 20: |R|=3.9300e+01 alpha=0.5
+    newton 21: |R|=3.8791e+01 alpha=1
+    newton 22: |R|=3.9249e+01 alpha=0.5
+    newton 23: |R|=3.8925e+01 alpha=1
+    newton 24: |R|=3.9338e+01 alpha=0.5
+    newton 25: |R|=3.8838e+01 alpha=1
+    NOT converged: 3.8838e+01 > 7.9439e-01
+   reducing step from 0.0075
+ step 3: delta=0.0187
+    newton 0: |R|=3.3944e+04
+    newton 1: |R|=8.2203e+01 alpha=1
+    newton 2: |R|=6.7584e+01 alpha=0.25
+    newton 3: |R|=4.8796e+00 alpha=1
+    newton 4: |R|=1.1738e+00 alpha=1
+    newton 5: |R|=3.8065e-02 alpha=1
+   -> q=148.7885 kPa, time=0.47s
+ step 4: delta=0.0244
+    newton 0: |R|=5.0876e+04
+    newton 1: |R|=9.2373e+01 alpha=1
+    newton 2: |R|=7.9027e+01 alpha=0.25
+    newton 3: |R|=3.0113e+01 alpha=1
+    newton 4: |R|=1.8838e+01 alpha=0.5
+    newton 5: |R|=1.5167e+01 alpha=1
+    newton 6: |R|=4.3042e+00 alpha=1
+    newton 7: |R|=5.0401e-01 alpha=1
+   -> q=173.0026 kPa, time=0.65s
+ step 5: delta=0.0300
+    newton 0: |R|=5.0864e+04
+    newton 1: |R|=7.2855e+01 alpha=1
+    newton 2: |R|=7.3532e+01 alpha=0.25
+    newton 3: |R|=3.9969e+01 alpha=1
+    newton 4: |R|=3.0332e+01 alpha=0.25
+    newton 5: |R|=9.1420e+00 alpha=1
+    newton 6: |R|=3.4196e+00 alpha=1
+    newton 7: |R|=3.2727e-01 alpha=1
+   -> q=188.0366 kPa, time=0.69s
+ step 6: delta=0.0356
+    newton 0: |R|=5.0856e+04
+    newton 1: |R|=6.6759e+01 alpha=1
+    newton 2: |R|=5.8675e+01 alpha=0.125
+    newton 3: |R|=5.0604e+01 alpha=0.5
+    newton 4: |R|=3.5043e+01 alpha=0.25
+    newton 5: |R|=1.1511e+01 alpha=1
+    newton 6: |R|=5.3697e+00 alpha=1
+    newton 7: |R|=2.2602e+00 alpha=1
+    newton 8: |R|=1.3426e-01 alpha=1
+   -> q=199.1292 kPa, time=0.92s
+ step 7: delta=0.0441
+    newton 0: |R|=7.6261e+04
+    newton 1: |R|=1.5362e+02 alpha=1
+    newton 2: |R|=1.2766e+02 alpha=0.5
+    newton 3: |R|=1.0850e+02 alpha=0.5
+    newton 4: |R|=7.9282e+01 alpha=0.5
+    newton 5: |R|=6.3017e+01 alpha=0.25
+    newton 6: |R|=1.6038e+01 alpha=1
+    newton 7: |R|=7.5926e+00 alpha=1
+    newton 8: |R|=6.0430e+00 alpha=0.5
+    newton 9: |R|=4.0550e-01 alpha=1
+   -> q=211.2587 kPa, time=1.16s
+ step 8: delta=0.0525
+    newton 0: |R|=7.6258e+04
+    newton 1: |R|=1.1436e+02 alpha=1
+    newton 2: |R|=1.1275e+02 alpha=0.5
+    newton 3: |R|=8.5770e+01 alpha=0.5
+    newton 4: |R|=8.5736e+01 alpha=0.5
+    newton 5: |R|=7.0867e+01 alpha=0.25
+    newton 6: |R|=5.9735e+01 alpha=0.125
+    newton 7: |R|=2.1885e+01 alpha=1
+    newton 8: |R|=1.0924e+01 alpha=1
+    newton 9: |R|=3.9848e+00 alpha=1
+    newton 10: |R|=6.3664e-01 alpha=1
+   -> q=219.9959 kPa, time=1.20s
+ step 9: delta=0.0609
+    newton 0: |R|=7.6254e+04
+    newton 1: |R|=1.0218e+02 alpha=1
+    newton 2: |R|=1.0158e+02 alpha=0.5
+    newton 3: |R|=9.9658e+01 alpha=0.5
+    newton 4: |R|=9.9948e+01 alpha=0.5
+    newton 5: |R|=1.0067e+02 alpha=0.25
+    newton 6: |R|=9.2634e+01 alpha=0.5
+    newton 7: |R|=9.2735e+01 alpha=0.03125
+    newton 8: |R|=7.9932e+01 alpha=0.5
+    newton 9: |R|=5.8420e+01 alpha=0.25
+    newton 10: |R|=5.7987e+01 alpha=1
+    line search failed
+   reducing step from 0.0084
+ step 9: delta=0.0567
+    newton 0: |R|=3.8133e+04
+    newton 1: |R|=6.3660e+01 alpha=1
+    newton 2: |R|=5.6337e+01 alpha=0.125
+    newton 3: |R|=5.1038e+01 alpha=0.5
+    newton 4: |R|=4.2772e+01 alpha=0.25
+    newton 5: |R|=3.2758e+01 alpha=0.25
+    newton 6: |R|=1.3683e+01 alpha=1
+    newton 7: |R|=8.5424e+00 alpha=1
+    newton 8: |R|=4.4869e+00 alpha=1
+    newton 9: |R|=9.4799e-02 alpha=1
+   -> q=223.4285 kPa, time=1.05s
+ step 10: delta=0.0630
+    newton 0: |R|=5.7192e+04
+    newton 1: |R|=7.6980e+01 alpha=1
+    newton 2: |R|=6.6245e+01 alpha=0.125
+    newton 3: |R|=5.6171e+01 alpha=1
+    newton 4: |R|=4.6175e+01 alpha=0.125
+    newton 5: |R|=3.3908e+01 alpha=1
+    newton 6: |R|=3.0374e+01 alpha=1
+    newton 7: |R|=2.9820e+01 alpha=1
+    newton 8: |R|=1.1478e+01 alpha=0.5
+    newton 9: |R|=8.6275e+00 alpha=1
+    newton 10: |R|=1.8237e+00 alpha=1
+    newton 11: |R|=1.7832e-01 alpha=1
+   -> q=227.4294 kPa, time=1.18s
+ step 11: delta=0.0694
+    newton 0: |R|=5.7192e+04
+    newton 1: |R|=7.9636e+01 alpha=1
+    newton 2: |R|=7.5636e+01 alpha=0.25
+    newton 3: |R|=2.7025e+01 alpha=1
+    newton 4: |R|=1.4682e+01 alpha=1
+    newton 5: |R|=3.0130e+00 alpha=1
+    newton 6: |R|=9.4570e-01 alpha=1
+    newton 7: |R|=2.4550e-01 alpha=1
+   -> q=230.2879 kPa, time=0.73s
+ step 12: delta=0.0757
+    newton 0: |R|=5.7192e+04
+    newton 1: |R|=8.2221e+01 alpha=1
+    newton 2: |R|=7.5228e+01 alpha=0.25
+    newton 3: |R|=2.8218e+01 alpha=1
+    newton 4: |R|=1.3994e+01 alpha=1
+    newton 5: |R|=4.8215e+00 alpha=1
+    newton 6: |R|=1.3297e+00 alpha=1
+    newton 7: |R|=1.3720e-01 alpha=1
+   -> q=232.2440 kPa, time=0.73s
+ step 13: delta=0.0852
+    newton 0: |R|=8.5777e+04
+    newton 1: |R|=2.0944e+02 alpha=1
+    newton 2: |R|=1.3699e+02 alpha=0.5
+    newton 3: |R|=1.3471e+02 alpha=1
+    newton 4: |R|=1.3233e+02 alpha=0.0625
+    newton 5: |R|=8.6297e+01 alpha=1
+    newton 6: |R|=7.4929e+01 alpha=0.25
+    newton 7: |R|=7.3780e+01 alpha=0.5
+    newton 8: |R|=7.4094e+01 alpha=0.5
+    newton 9: |R|=6.9379e+01 alpha=0.0625
+    newton 10: |R|=6.3847e+01 alpha=0.25
+    newton 11: |R|=5.3249e+01 alpha=0.125
+    newton 12: |R|=1.9309e+01 alpha=1
+    newton 13: |R|=1.2441e+01 alpha=0.5
+    newton 14: |R|=1.1497e+01 alpha=1
+    newton 15: |R|=1.2898e+00 alpha=1
+    newton 16: |R|=3.1194e-01 alpha=1
+   -> q=233.7158 kPa, time=1.88s
+ step 14: delta=0.0947
+    newton 0: |R|=8.5777e+04
+    newton 1: |R|=2.1056e+02 alpha=1
+    newton 2: |R|=1.3547e+02 alpha=0.5
+    newton 3: |R|=1.3007e+02 alpha=1
+    newton 4: |R|=1.2694e+02 alpha=0.0625
+    newton 5: |R|=8.1453e+01 alpha=1
+    newton 6: |R|=8.3080e+01 alpha=1
+    newton 7: |R|=6.9468e+01 alpha=0.125
+    newton 8: |R|=5.7356e+01 alpha=1
+    newton 9: |R|=5.8444e+01 alpha=0.5
+    newton 10: |R|=4.7465e+01 alpha=0.5
+    newton 11: |R|=3.1584e+01 alpha=0.5
+    newton 12: |R|=6.0329e+00 alpha=1
+    newton 13: |R|=2.9517e+00 alpha=1
+    newton 14: |R|=5.5147e-01 alpha=1
+   -> q=234.1112 kPa, time=1.55s
+ step 15: delta=0.1042
+    newton 0: |R|=8.5777e+04
+    newton 1: |R|=2.1110e+02 alpha=1
+    newton 2: |R|=1.3638e+02 alpha=0.5
+    newton 3: |R|=1.3050e+02 alpha=1
+    newton 4: |R|=1.2738e+02 alpha=0.0625
+    newton 5: |R|=8.5180e+01 alpha=1
+    newton 6: |R|=6.9771e+01 alpha=0.25
+    newton 7: |R|=6.5754e+01 alpha=1
+    newton 8: |R|=5.9431e+01 alpha=0.125
+    newton 9: |R|=3.8103e+01 alpha=1
+    newton 10: |R|=2.0420e+01 alpha=1
+    newton 11: |R|=1.6851e+01 alpha=1
+    newton 12: |R|=3.3887e+00 alpha=1
+    newton 13: |R|=1.4836e+00 alpha=1
+    newton 14: |R|=1.3824e-01 alpha=1
+   -> q=234.2351 kPa, time=1.47s
+ step 16: delta=0.1184
+    newton 0: |R|=1.2859e+05
+    newton 1: |R|=2.4125e+02 alpha=1
+    newton 2: |R|=1.9997e+02 alpha=1
+    newton 3: |R|=1.9662e+02 alpha=0.5
+    newton 4: |R|=1.9265e+02 alpha=0.125
+    newton 5: |R|=1.7240e+02 alpha=0.25
+    line search failed
+   reducing step from 0.0142
+ step 16: delta=0.1113
+    newton 0: |R|=6.4340e+04
+    newton 1: |R|=9.1408e+01 alpha=1
+    newton 2: |R|=7.8346e+01 alpha=0.25
+    newton 3: |R|=6.2196e+01 alpha=0.5
+    newton 4: |R|=2.9616e+01 alpha=1
+    newton 5: |R|=1.3967e+01 alpha=1
+    newton 6: |R|=3.7595e+00 alpha=1
+    newton 7: |R|=4.9405e-01 alpha=1
+   -> q=234.2808 kPa, time=0.82s
+ step 17: delta=0.1184
+    newton 0: |R|=6.4340e+04
+    newton 1: |R|=9.7049e+01 alpha=1
+    newton 2: |R|=8.1684e+01 alpha=0.25
+    newton 3: |R|=6.2571e+01 alpha=0.5
+    newton 4: |R|=3.0246e+01 alpha=1
+    newton 5: |R|=2.3505e+01 alpha=1
+    newton 6: |R|=4.1920e+00 alpha=1
+    newton 7: |R|=5.8043e-01 alpha=1
+   -> q=234.3228 kPa, time=0.81s
+ step 18: delta=0.1255
+    newton 0: |R|=6.4340e+04
+    newton 1: |R|=9.3561e+01 alpha=1
+    newton 2: |R|=7.8619e+01 alpha=0.25
+    newton 3: |R|=3.4512e+01 alpha=1
+    newton 4: |R|=2.5177e+01 alpha=1
+    newton 5: |R|=8.8993e+00 alpha=1
+    newton 6: |R|=1.7243e+00 alpha=1
+    newton 7: |R|=2.3747e-01 alpha=1
+   -> q=234.3863 kPa, time=0.76s
+ step 19: delta=0.1362
+    newton 0: |R|=9.6481e+04
+    newton 1: |R|=2.2129e+02 alpha=1
+    newton 2: |R|=1.5877e+02 alpha=1
+    newton 3: |R|=1.5815e+02 alpha=0.5
+    newton 4: |R|=1.6050e+02 alpha=0.125
+    newton 5: |R|=1.5891e+02 alpha=0.25
+    newton 6: |R|=1.4894e+02 alpha=0.0625
+    newton 7: |R|=1.1045e+02 alpha=0.5
+    line search failed
+   reducing step from 0.0107
+ step 19: delta=0.1309
+    newton 0: |R|=4.8257e+04
+    newton 1: |R|=7.9780e+01 alpha=1
+    newton 2: |R|=7.0247e+01 alpha=0.25
+    newton 3: |R|=3.2464e+01 alpha=1
+    newton 4: |R|=2.1131e+01 alpha=0.5
+    newton 5: |R|=1.2709e+01 alpha=0.5
+    newton 6: |R|=1.1623e+01 alpha=1
+    newton 7: |R|=4.4334e+00 alpha=1
+    newton 8: |R|=9.3694e-01 alpha=1
+    newton 9: |R|=2.0413e-01 alpha=1
+   -> q=234.4155 kPa, time=0.90s
+ step 20: delta=0.1362
+    newton 0: |R|=4.8257e+04
+    newton 1: |R|=7.9045e+01 alpha=1
+    newton 2: |R|=6.9593e+01 alpha=0.25
+    newton 3: |R|=3.7173e+01 alpha=1
+    newton 4: |R|=3.4605e+01 alpha=1
+    newton 5: |R|=2.5882e+01 alpha=1
+    newton 6: |R|=1.6678e+01 alpha=1
+    newton 7: |R|=4.6883e+00 alpha=1
+    newton 8: |R|=2.6187e+00 alpha=0.5
+    newton 9: |R|=2.3768e+00 alpha=0.125
+    newton 10: |R|=6.5749e-01 alpha=1
+    newton 11: |R|=9.2736e-02 alpha=1
+   -> q=234.4606 kPa, time=1.09s
+ step 21: delta=0.1416
+    newton 0: |R|=4.8257e+04
+    newton 1: |R|=8.0955e+01 alpha=1
+    newton 2: |R|=7.0672e+01 alpha=0.25
+    newton 3: |R|=3.4751e+01 alpha=1
+    newton 4: |R|=2.3325e+01 alpha=0.5
+    newton 5: |R|=2.3099e+01 alpha=1
+    newton 6: |R|=1.4688e+01 alpha=1
+    newton 7: |R|=1.0485e+00 alpha=1
+    newton 8: |R|=1.5355e-01 alpha=1
+   -> q=234.4768 kPa, time=0.90s
+ step 22: delta=0.1496
+    newton 0: |R|=7.2381e+04
+    newton 1: |R|=1.0374e+02 alpha=1
+    newton 2: |R|=8.9353e+01 alpha=0.25
+    newton 3: |R|=5.9616e+01 alpha=1
+    newton 4: |R|=4.2792e+01 alpha=1
+    newton 5: |R|=9.1000e+00 alpha=1
+    newton 6: |R|=1.7951e+00 alpha=1
+    newton 7: |R|=2.8498e-01 alpha=1
+   -> q=234.5064 kPa, time=0.76s
+ step 23: delta=0.1500
+    newton 0: |R|=3.9409e+03
+    newton 1: |R|=6.2597e+00 alpha=1
+    newton 2: |R|=5.7835e+00 alpha=1
+    newton 3: |R|=2.2422e+00 alpha=1
+    newton 4: |R|=4.7765e-01 alpha=1
+    newton 5: |R|=8.1819e-02 alpha=1
+    newton 6: |R|=3.8562e-03 alpha=1
+   -> q=234.5195 kPa, time=0.61s
+FINAL smooth: q at last=234.520 kPa, max=234.520
+total time 30.1s

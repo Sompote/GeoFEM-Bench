@@ -1,0 +1,47 @@
+mesh: 5670 nodes, 2900 elems built in 0.0s
+shape functions in 0.0s
+matrices in 0.0s
+center node 0 [0. 0. 0.]
+fill elems per lift {1: 88, 2: 77, 3: 77, 4: 70, 5: 60, 6: 60, 7: 50, 8: 45, 9: 45, 10: 36, 11: 36, 12: 24, 13: 24, 14: 24}
+=== Lift 1 plastic H=0.5 m ===
+=== Lift 1 consolidation H=0.5 m ===
+=== Lift 2 plastic H=1.0 m ===
+=== Lift 2 consolidation H=1.0 m ===
+=== Lift 3 plastic H=1.5 m ===
+=== Lift 3 consolidation H=1.5 m ===
+=== Lift 4 plastic H=2.0 m ===
+=== Lift 4 consolidation H=2.0 m ===
+=== Lift 5 plastic H=2.5 m ===
+=== Lift 5 consolidation H=2.5 m ===
+=== Lift 6 plastic H=3.0 m ===
+=== Lift 6 consolidation H=3.0 m ===
+=== Lift 7 plastic H=3.5 m ===
+=== Lift 7 consolidation H=3.5 m ===
+=== Lift 8 plastic H=4.0 m ===
+=== Lift 8 consolidation H=4.0 m ===
+=== Lift 9 plastic H=4.5 m ===
+=== Lift 9 consolidation H=4.5 m ===
+=== Lift 10 plastic H=5.0 m ===
+=== Lift 10 consolidation H=5.0 m ===
+Lift 10 consolidation FAILED at time substep 1
+TOTAL 306.9773461818695 failed (10, 5.0, 'consolidation')
+plastic 1    H=0.5 set=0.01622 t=11.2
+consol 1     H=0.5 set=0.01963 t=19.3
+plastic 2    H=1.0 set=0.03836 t=26.7
+consol 2     H=1.0 set=0.04328 t=31.7
+plastic 3    H=1.5 set=0.06209 t=43.2
+consol 3     H=1.5 set=0.06765 t=49.8
+plastic 4    H=2.0 set=0.08717 t=61.5
+consol 4     H=2.0 set=0.09293 t=68.2
+plastic 5    H=2.5 set=0.12318 t=81.5
+consol 5     H=2.5 set=0.12890 t=98.3
+plastic 6    H=3.0 set=0.16799 t=111.6
+consol 6     H=3.0 set=0.17478 t=133.6
+plastic 7    H=3.5 set=0.23353 t=145.5
+consol 7     H=3.5 set=0.24158 t=165.6
+plastic 8    H=4.0 set=0.32372 t=179.1
+consol 8     H=4.0 set=0.33336 t=206.7
+plastic 9    H=4.5 set=0.47277 t=220.1
+consol 9     H=4.5 set=0.48598 t=243.5
+plastic 10   H=5.0 set=0.74455 t=262.5
+saved

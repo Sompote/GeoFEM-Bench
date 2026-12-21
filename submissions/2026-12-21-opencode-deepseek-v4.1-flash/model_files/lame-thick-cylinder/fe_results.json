@@ -1,0 +1,125 @@
+{
+  "exact": {
+    "u_inner_mm": 7.637500000000001,
+    "hoop_stress_inner_kPa": 125.0,
+    "A_kPa": 12.5,
+    "B_kPa_m2": 112.5
+  },
+  "convergence": [
+    {
+      "nr": 2,
+      "nz": 1,
+      "n_nodes": 15,
+      "n_elem": 2,
+      "u_inner_m": 0.007581980586063896,
+      "u_inner_mm": 7.581980586063896,
+      "hoop_stress_inner_kPa": 138.71963724194515,
+      "radial_stress_inner_kPa": -65.14036366950725,
+      "max_abs_uz": 0.0016846715835433811,
+      "u_err_pct": -0.7269317700308381,
+      "s_err_pct": 10.975709793556122
+    },
+    {
+      "nr": 4,
+      "nz": 1,
+      "n_nodes": 27,
+      "n_elem": 4,
+      "u_inner_m": 0.0076317764523446,
+      "u_inner_mm": 7.6317764523446,
+      "hoop_stress_inner_kPa": 130.72275064685266,
+      "radial_stress_inner_kPa": -86.35339989296432,
+      "max_abs_uz": 8.310353986978003e-05,
+      "u_err_pct": -0.0749400675011552,
+      "s_err_pct": 4.578200517482128
+    },
+    {
+      "nr": 8,
+      "nz": 1,
+      "n_nodes": 51,
+      "n_elem": 8,
+      "u_inner_m": 0.007637067168352196,
+      "u_inner_mm": 7.637067168352196,
+      "hoop_stress_inner_kPa": 126.90717597932931,
+      "radial_stress_inner_kPa": -95.5277262201391,
+      "max_abs_uz": 9.184581492387239e-05,
+      "u_err_pct": -0.0056671901512907645,
+      "s_err_pct": 1.5257407834634478
+    },
+    {
+      "nr": 16,
+      "nz": 1,
+      "n_nodes": 99,
+      "n_elem": 16,
+      "u_inner_m": 0.007637471344962179,
+      "u_inner_mm": 7.637471344962179,
+      "hoop_stress_inner_kPa": 125.55733162770258,
+      "radial_stress_inner_kPa": -98.69809004624165,
+      "max_abs_uz": 0.00015900623727320627,
+      "u_err_pct": -0.00037518871124947656,
+      "s_err_pct": 0.4458653021620648
+    },
+    {
+      "nr": 32,
+      "nz": 1,
+      "n_nodes": 195,
+      "n_elem": 32,
+      "u_inner_m": 0.007637498181395086,
+      "u_inner_mm": 7.637498181395086,
+      "hoop_stress_inner_kPa": 125.15127276236916,
+      "radial_stress_inner_kPa": -99.64693695934817,
+      "max_abs_uz": 2.9629312516871767e-05,
+      "u_err_pct": -2.3811520977553933e-05,
+      "s_err_pct": 0.12101820989532826
+    },
+    {
+      "nr": 64,
+      "nz": 1,
+      "n_nodes": 387,
+      "n_elem": 64,
+      "u_inner_m": 0.007637499885891678,
+      "u_inner_mm": 7.637499885891677,
+      "hoop_stress_inner_kPa": 125.03945419456409,
+      "radial_stress_inner_kPa": -99.90793436097495,
+      "max_abs_uz": 1.2551841625173901e-05,
+      "u_err_pct": -1.494053337857455e-06,
+      "s_err_pct": 0.03156335565126937
+    },
+    {
+      "nr": 128,
+      "nz": 1,
+      "n_nodes": 771,
+      "n_elem": 128,
+      "u_inner_m": 0.007637499992869153,
+      "u_inner_mm": 7.637499992869153,
+      "hoop_stress_inner_kPa": 125.01007805621406,
+      "radial_stress_inner_kPa": -99.97648416981608,
+      "max_abs_uz": 1.0923566088787612e-06,
+      "u_err_pct": -9.336625744224207e-08,
+      "s_err_pct": 0.008062444971244531
+    },
+    {
+      "nr": 256,
+      "nz": 1,
+      "n_nodes": 1539,
+      "n_elem": 256,
+      "u_inner_m": 0.007637499999484137,
+      "u_inner_mm": 7.637499999484136,
+      "hoop_stress_inner_kPa": 125.00254698777567,
+      "radial_stress_inner_kPa": -99.99405700206891,
+      "max_abs_uz": 3.982724649242269e-07,
+      "u_err_pct": -6.754365751919726e-09,
+      "s_err_pct": 0.002037590220538732
+    }
+  ],
+  "fine": {
+    "nr": 64,
+    "nz": 1,
+    "n_nodes": 387,
+    "n_elem": 64,
+    "u_inner_m": 0.007637499885891678,
+    "u_inner_mm": 7.637499885891677,
+    "hoop_stress_inner_kPa": 125.03945419456409,
+    "radial_stress_inner_kPa": -99.90793436097495,
+    "max_abs_uz": 1.2551841625173901e-05
+  }
+}

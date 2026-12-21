@@ -1,0 +1,562 @@
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.121600483742868e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.493293624153531e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.92557245704658e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.2017751337349816e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.159180365528372e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.350987200690942e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.045583636178751e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.688418346484782e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.120686203016012e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.2861746163459015e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.4143748813370156e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.449433476151927e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.700868976786057e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.633795855056046e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.584801417964191e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.5513278331333626e-16.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.499403365571263e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.091604966891675e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.037404701077552e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.760072378811906e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.713665799766315e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.296643472129663e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.4304796751696123e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.050493324395587e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.180561569157693e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.769981056462579e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.2440804246993816e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.476673199845138e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.723974479071013e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.7373839280208374e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.268023656955684e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.3144684014389646e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.5537947426211425e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.298920283446263e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.752943895876208e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.536341104156428e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.722282346332853e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.370859910565626e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.3236519720175275e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.715433681503482e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.4580053835940695e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.633799872779045e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.3902932864569066e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.502758174705634e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.748133986471362e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.908671146232101e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.308308688093996e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.106465002218813e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.8583954282139774e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.336796155929331e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.0075982993507976e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.810289497809508e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.856277432929428e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.336577557051452e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.48778250010454e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.24073988923882e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.831555041184126e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.8805475458050162e-16.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.86426508238233e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.108103606105301e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.154218379914839e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.617853442630273e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.91497655654869e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.0349002216460945e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.11736146667079e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.2269164161511846e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.1952819481884583e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.470144118631047e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.983904418892216e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.585325327769156e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.856515184117112e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.364383028881158e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.480723885867773e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.975650202316745e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.1263367763671775e-16.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.740119160140624e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.818303192373493e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.63771017262633e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.481296505186954e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.9260556967862944e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.646888017574458e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.462580347083981e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.9923749705728254e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.509978957030827e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.429452920056842e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.823456248283464e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.3604540372810098e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.824590828878326e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.303793374303928e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.3589115289242574e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.3588277698717472e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.116540916942489e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.543047853641804e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.474616616657532e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.737848613483405e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.356598341996721e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.3237503639499493e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.098001690885564e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.9368459482487997e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.43549407540326e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.0253393886772276e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.5654697475160524e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.416199472045153e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.708347532031738e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.770596039550251e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.971835506648551e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.9752126179195195e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.752314566221031e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 8.818739072362019e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.391479479776193e-20.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.3987496027565057e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.950979079612321e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.75464649415527e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.0587693446269002e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.3871386162985126e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.864299579601928e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.492307108469374e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.750203070749997e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.1751307383339514e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.2732547835074e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.578551838404779e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.0735440738765133e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.0746346785265343e-16.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.5042265307726075e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.4406255651989035e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.6175736319650165e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.8328250537033786e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.8904464023808256e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.1454032242722094e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.518625737623406e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.4266059143363838e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.6758818194187243e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.858110415782265e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.543332281034395e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.199660220433728e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.584282662464618e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.214481587193224e-20.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.693171634794194e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.077656442542101e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 8.488302944196891e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.440724559144785e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.7051469718954095e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.718964846915338e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.330210763653672e-23.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 8.874987603788192e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.035829575006869e-23.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.866025094685156e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.387474139685756e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.805953407063067e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.247105160452279e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.292302103578155e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.664029846628609e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.54417898627915e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.856746283777078e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.4768735991769445e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.826921918985681e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.947235949021815e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.871464218335975e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.824226464032437e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.005210440511916e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.8619183854423494e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.7016267401624255e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.954526494104616e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.721703563522447e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.688266455612626e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 8.998784259415884e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.035722834539991e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.676909337417071e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.729773550717978e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.168771576394987e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.332901397057756e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.671031203822931e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.288055764072532e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.965808329785918e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.235352529950037e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.629978055195075e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.926444625751945e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.240104620399549e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.758795481763385e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.897682995102005e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.6476741598685025e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.5505107701453315e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.954554668607622e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.486489261096187e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.4408470901708364e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.0609111256684453e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.604871948174262e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.3771040909887006e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 7.349345687209515e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.488865388811562e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.8610588808000585e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.04304331323759e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.442933846504879e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.48863277975841e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.810542582421784e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 7.699952134934448e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.985276372550754e-19.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.0168526514970515e-20.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.838518082817819e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.2055467910555408e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.539916689909193e-20.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.1452035099373583e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 8.799765906967354e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.4608914330615606e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.346780128082196e-22.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.240030196605283e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 7.535155937727444e-22.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.920083224765121e-21.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.5397310532278973e-20.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 8.77717305429546e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.2328946794962567e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.217515131459869e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.513986532791226e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.360074197559951e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.9372380953269935e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.0357357752309328e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.131618392087156e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.750792527304906e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.245347872585657e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.06471153185408e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.516454010285232e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.767421163739338e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.8477367582879485e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.112946112741098e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 2.2579528206860476e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.0918566440318536e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.069368669759139e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.604978910591223e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.930523407185882e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.942059223042743e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.8288152338050916e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.591750922179855e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.707310435623404e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.937436580317309e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.378045549836213e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.730733696732375e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.93703589207299e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.4831462136927675e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.2307454371285665e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.53115165620982e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.368034590127626e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.5923430117697975e-16.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.337533580942132e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.801227348536418e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.933957489111489e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 6.752849135659418e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.040805071494637e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.858341996403645e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.992405530327795e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.992234301648047e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.759450799508892e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.1781545913382146e-17.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.689131917976362e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.8721339967976985e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.260677559310281e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.3124869822747826e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.5849943854848706e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.6309764250139956e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.097147777937823e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.4031611088256194e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.7696551079547464e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.6519217146525955e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+/Users/coala/Documents/geofem-runs2/workspaces/infinite-slope-seepage/output/fem_ssr.py:348: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.685733054516108e-18.
+  du = solve(Kff, res[self.free], assume_a="gen")
+Analytic infinite-slope FS = 1.393292
+  sigma'_n(base) = 26.9940 kPa, tau(base) = 19.2836 kPa
+Seepage max nodal pressure error = 9.024e-13 kPa
+Seepage max GP pressure error = 8.384e-13 kPa
+Elastic check converged=True it=2 res=5.88e-14
+  elastic sig_xx range -11.328..-0.241
+  elastic sig_yy range -26.432..-0.562
+  elastic tau_xy range 0.402..18.882
+  expected base sig_yy ~ -26.994, tau ~ 19.284
+
+Quick trial F=1.0
+   {'converged': True, 'umax': np.float64(0.003880812566881658), 'reason': 'ok', 'step': 14}
+Quick trial F=1.5
+   {'converged': False, 'umax': np.float64(10153529295.452377), 'reason': 'step_failed', 'step': 3}
+bisect  0: F=1.250000 conv=True umax=0.008921 reason=ok step=18
+bisect  1: F=1.375000 conv=False umax=9.319e+08 reason=step_failed step=6
+bisect  2: F=1.312500 conv=False umax=8.113e+08 reason=step_failed step=12
+bisect  3: F=1.281250 conv=False umax=1.021e+09 reason=step_failed step=16
+bisect  4: F=1.265625 conv=False umax=8.465e+08 reason=step_failed step=18
+bisect  5: F=1.257812 conv=False umax=5.143e+07 reason=step_failed step=18
+bisect  6: F=1.253906 conv=True umax=0.009927 reason=ok step=18
+bisect  7: F=1.255859 conv=True umax=0.01152 reason=ok step=18
+bisect  8: F=1.256836 conv=True umax=0.0148 reason=ok step=18
+bisect  9: F=1.257324 conv=True umax=0.02363 reason=ok step=18
+bisect 10: F=1.257568 conv=True umax=0.07074 reason=ok step=18
+bisect 11: F=1.257690 conv=True umax=1.594e+07 reason=ok step=18
+bisect 12: F=1.257751 conv=False umax=1.928e+07 reason=step_failed step=18
+
+FE SSR FS in [1.257690, 1.257751], midpoint 1.257721
+Analytic FS = 1.393292, diff = -0.135571
+mesh 2x8: F-=1.3733 conv=False umax=6.73e+10; F+=1.4133 conv=False
+mesh 2x16: F-=1.3733 conv=False umax=5.99e+10; F+=1.4133 conv=False
+mesh 4x24: F-=1.3733 conv=False umax=2.03e+08; F+=1.4133 conv=False
+mesh 4x32: F-=1.3733 conv=False umax=2.86e+10; F+=1.4133 conv=False
+
+Saved results.json and seepage_and_ssr.png
