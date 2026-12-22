@@ -1,0 +1,21 @@
+nodes 4416 elems 3731 soil 3003 fill 728
+center node 0 [0. 0.]
+=== Lift 1 plastic H=0.5 m (4 load substeps) ===
+=== Lift 1 consolidation H=0.5 m (4 time substeps) ===
+=== Lift 2 plastic H=1.0 m (4 load substeps) ===
+=== Lift 2 consolidation H=1.0 m (4 time substeps) ===
+=== Lift 3 plastic H=1.5 m (4 load substeps) ===
+=== Lift 3 consolidation H=1.5 m (4 time substeps) ===
+=== Lift 4 plastic H=2.0 m (4 load substeps) ===
+=== Lift 4 consolidation H=2.0 m (4 time substeps) ===
+=== Lift 5 plastic H=2.5 m (4 load substeps) ===
+=== Lift 5 consolidation H=2.5 m (4 time substeps) ===
+=== Lift 6 plastic H=3.0 m (4 load substeps) ===
+=== Lift 6 consolidation H=3.0 m (4 time substeps) ===
+=== Lift 7 plastic H=3.5 m (4 load substeps) ===
+=== Lift 7 consolidation H=3.5 m (4 time substeps) ===
+=== Lift 8 plastic H=4.0 m (4 load substeps) ===
+=== Lift 8 consolidation H=4.0 m (4 time substeps) ===
+time 51.4 failed None
+H4 plastic [np.float64(0.29695515612420115)]
+H4 consol [np.float64(0.3056246334319572)]

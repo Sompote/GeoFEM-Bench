@@ -1,0 +1,70 @@
+mesh x:42 y:42 z:65  elems:107584  nodes:114660  dofs:343980
+loaded top facets: 576, total applied force -100.000000 kN (expected -100)
+constrained dofs: 12684, free: 331296
+CG info 0
+stiffness assembly done before solve; solve 50.59s total 62.33s
+{
+  "sigma_z_1m": 69.94546951719464,
+  "sigma_z_1m_vol": 69.94546951719464,
+  "node_1": 28224,
+  "displacement_z_1m": -0.006558989728933749,
+  "sigma_z_2m": 33.508898505174514,
+  "sigma_z_2m_vol": 33.50889850517451,
+  "node_2": 56448,
+  "displacement_z_2m": -0.004157755976563131
+}
+axis stress profile z<=4:
+  z=  0.000  sigma_zz=  102.9507
+  z=  0.062  sigma_zz=   99.9239
+  z=  0.125  sigma_zz=   99.7399
+  z=  0.188  sigma_zz=   99.3602
+  z=  0.250  sigma_zz=   98.7104
+  z=  0.312  sigma_zz=   97.7388
+  z=  0.375  sigma_zz=   96.4187
+  z=  0.438  sigma_zz=   94.7475
+  z=  0.500  sigma_zz=   92.7430
+  z=  0.562  sigma_zz=   90.4394
+  z=  0.625  sigma_zz=   87.8813
+  z=  0.688  sigma_zz=   85.1188
+  z=  0.750  sigma_zz=   82.2037
+  z=  0.812  sigma_zz=   79.1859
+  z=  0.875  sigma_zz=   76.1111
+  z=  0.938  sigma_zz=   73.0195
+  z=  1.000  sigma_zz=   69.9455
+  z=  1.062  sigma_zz=   66.9171
+  z=  1.125  sigma_zz=   63.9569
+  z=  1.188  sigma_zz=   61.0818
+  z=  1.250  sigma_zz=   58.3045
+  z=  1.312  sigma_zz=   55.6337
+  z=  1.375  sigma_zz=   53.0747
+  z=  1.438  sigma_zz=   50.6302
+  z=  1.500  sigma_zz=   48.3011
+  z=  1.562  sigma_zz=   46.0862
+  z=  1.625  sigma_zz=   43.9834
+  z=  1.688  sigma_zz=   41.9895
+  z=  1.750  sigma_zz=   40.1007
+  z=  1.812  sigma_zz=   38.3129
+  z=  1.875  sigma_zz=   36.6214
+  z=  1.938  sigma_zz=   35.0216
+  z=  2.000  sigma_zz=   33.5089
+  z=  2.062  sigma_zz=   32.0786
+  z=  2.125  sigma_zz=   30.7261
+  z=  2.188  sigma_zz=   29.4470
+  z=  2.250  sigma_zz=   28.2371
+  z=  2.312  sigma_zz=   27.0923
+  z=  2.375  sigma_zz=   26.0087
+  z=  2.438  sigma_zz=   24.9827
+  z=  2.500  sigma_zz=   24.0107
+  z=  2.562  sigma_zz=   23.0894
+  z=  2.625  sigma_zz=   22.2159
+  z=  2.688  sigma_zz=   21.3872
+  z=  2.750  sigma_zz=   20.6005
+  z=  2.812  sigma_zz=   19.8533
+  z=  2.875  sigma_zz=   19.1432
+  z=  2.938  sigma_zz=   18.4680
+  z=  3.000  sigma_zz=   17.8255
+  z=  3.062  sigma_zz=   17.1271
+  z=  3.153  sigma_zz=   16.2706
+  z=  3.285  sigma_zz=   15.1386
+  z=  3.475  sigma_zz=   13.6967
+  z=  3.751  sigma_zz=   11.9475

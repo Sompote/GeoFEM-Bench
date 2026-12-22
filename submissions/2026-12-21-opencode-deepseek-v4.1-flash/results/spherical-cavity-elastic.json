@@ -1,0 +1,7 @@
+{
+  "task": "spherical-cavity-elastic",
+  "software": "scikit-fem 12.0.2",
+  "quantities": {
+    "u_wall": 3.24977
+  }
+}

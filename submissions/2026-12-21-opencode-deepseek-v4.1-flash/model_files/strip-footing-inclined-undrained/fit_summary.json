@@ -1,0 +1,34 @@
+{
+  "V_extrap": 444.99376928732346,
+  "fit_q": 0.8156604213500556,
+  "fit_rms": 0.07721648508800837,
+  "fit_A": 15.954717624410138,
+  "fit_B": 1044.3690608590507,
+  "fit_C": 515.4151361719053,
+  "main": [
+    {
+      "file": "res_coarse_combined_new.npz",
+      "ni": 10,
+      "ns": 16,
+      "ny": 28,
+      "label": "coarse",
+      "v": 502.80811355083915
+    },
+    {
+      "file": "res_fine_combined_new.npz",
+      "ni": 16,
+      "ns": 24,
+      "ny": 42,
+      "label": "fine",
+      "v": 481.526839680255
+    },
+    {
+      "file": "res_finer_combined.npz",
+      "ni": 20,
+      "ns": 30,
+      "ny": 54,
+      "label": "finer",
+      "v": 473.281125267584
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+Mesh: nx=50 ny=25 elems=1250 nodes=5151 dofs=10302 Lb=40.0
+Gravity elastic done, max |u|=7.5442e-03 m, time=0.1s
+--- F = 1.0000  c=10.000 phi=20.000 ---
+    it  1  |R|/fref = 2.024e-02
+    it  2  |R|/fref = 1.910e-02
+    it  3  |R|/fref = 1.691e-02
+    it  4  |R|/fref = 7.889e-03
+    it  5  |R|/fref = 6.178e-04
+    it  6  |R|/fref = 3.809e-05
+    ok=True it=6 rel=3.81e-05 max|u|=7.5825e-03 max|du|=1.7910e-04 t=0.6s
+--- F = 1.0100  c=9.901 phi=19.817 ---
+    it  1  |R|/fref = 7.108e-03
+    it  2  |R|/fref = 1.048e-02
+    it  3  |R|/fref = 4.550e-04
+    it  4  |R|/fref = 4.328e-04
+    it  5  |R|/fref = 6.012e-05
+    ok=True it=5 rel=6.01e-05 max|u|=7.6020e-03 max|du|=4.1565e-05 t=1.0s
+--- F = 1.0200  c=9.804 phi=19.638 ---
+    it  1  |R|/fref = 6.530e-03
+    it  2  |R|/fref = 5.223e-03
+    it  3  |R|/fref = 1.376e-03
+    it  4  |R|/fref = 2.346e-04
+    it  5  |R|/fref = 3.262e-04
+    it  6  |R|/fref = 3.025e-05
+    ok=True it=6 rel=3.02e-05 max|u|=7.6267e-03 max|du|=4.3672e-05 t=1.5s
+--- F = 1.0300  c=9.709 phi=19.462 ---
+    it  1  |R|/fref = 1.353e-02
+    it  2  |R|/fref = 1.239e-02
+    it  3  |R|/fref = 2.998e-03
+    it  4  |R|/fref = 1.757e-04
+    ok=True it=4 rel=1.76e-04 max|u|=7.6567e-03 max|du|=4.5176e-05 t=1.8s
+--- F = 1.0400  c=9.615 phi=19.289 ---
+    it  1  |R|/fref = 1.503e-02
+    it  2  |R|/fref = 2.606e-02
+    it  3  |R|/fref = 1.629e-03
+    it  4  |R|/fref = 6.525e-04
+    it  5  |R|/fref = 3.446e-04
+    it  6  |R|/fref = 2.347e-04
+    it  7  |R|/fref = 4.122e-04
+    it  8  |R|/fref = 4.065e-04
+    it  9  |R|/fref = 4.379e-04
+    it 10  |R|/fref = 7.059e-05
+    ok=True it=10 rel=7.06e-05 max|u|=7.6910e-03 max|du|=4.6707e-05 t=2.7s
+--- F = 1.0500  c=9.524 phi=19.118 ---
+    it  1  |R|/fref = 1.433e-02
+    it  2  |R|/fref = 1.498e-02
+    it  3  |R|/fref = 1.109e-03
+    it  4  |R|/fref = 7.298e-04
+    it  5  |R|/fref = 7.284e-04
+    it  6  |R|/fref = 4.594e-04
+    it  7  |R|/fref = 4.537e-04
+    it  8  |R|/fref = 4.530e-04
+    line search used best alpha=0.00195312 rn=4.553e-04
+    it  9  |R|/fref = 4.553e-04
+    it 10  |R|/fref = 4.051e-04
+    it 11  |R|/fref = 3.976e-04
+    it 12  |R|/fref = 3.960e-04
+    it 13  |R|/fref = 3.946e-04
+    it 14  |R|/fref = 3.940e-04
+    line search used best alpha=0.00195312 rn=3.970e-04
+    it 15  |R|/fref = 3.970e-04
+    it 16  |R|/fref = 3.964e-04
+    it 17  |R|/fref = 3.947e-04
+    it 18  |R|/fref = 3.945e-04
+    it 19  |R|/fref = 3.938e-04
+    line search used best alpha=0.00195312 rn=3.993e-04
+    it 20  |R|/fref = 3.993e-04
+    it 21  |R|/fref = 3.975e-04
+    it 22  |R|/fref = 3.947e-04
+    it 23  |R|/fref = 3.940e-04
+    line search used best alpha=0.00195312 rn=3.950e-04
+    it 24  |R|/fref = 3.950e-04
+    it 25  |R|/fref = 3.946e-04
+    it 26  |R|/fref = 3.939e-04
+    line search used best alpha=0.00195312 rn=4.036e-04
+    it 27  |R|/fref = 4.036e-04
+    it 28  |R|/fref = 7.485e-04
+    it 29  |R|/fref = 1.049e-03
+    it 30  |R|/fref = 4.866e-04
+    it 31  |R|/fref = 8.043e-04
+    it 32  |R|/fref = 5.568e-04
+    it 33  |R|/fref = 4.666e-04
+    it 34  |R|/fref = 6.567e-04
+    it 35  |R|/fref = 6.419e-04
+    it 36  |R|/fref = 6.924e-04
+    it 37  |R|/fref = 4.316e-04
+    it 38  |R|/fref = 4.300e-04
+    it 39  |R|/fref = 2.504e-04
+    it 40  |R|/fref = 3.097e-04
+    it 41  |R|/fref = 1.921e-04
+    ok=True it=41 rel=1.92e-04 max|u|=7.7297e-03 max|du|=4.7640e-05 t=7.0s
+--- F = 1.0600  c=9.434 phi=18.951 ---
+    it  1  |R|/fref = 1.387e-02
+    it  2  |R|/fref = 1.298e-02
+    it  3  |R|/fref = 1.182e-02
+    it  4  |R|/fref = 1.302e-03
+    it  5  |R|/fref = 1.147e-03
+    it  6  |R|/fref = 9.628e-04
+    it  7  |R|/fref = 9.024e-04
+    it  8  |R|/fref = 4.886e-04
+    it  9  |R|/fref = 4.760e-04
+    it 10  |R|/fref = 4.578e-04
+    it 11  |R|/fref = 4.320e-04
+    it 12  |R|/fref = 4.289e-04
+    it 13  |R|/fref = 4.258e-04
+    line search used best alpha=0.00195312 rn=4.304e-04
+    it 14  |R|/fref = 4.304e-04
+    line search used best alpha=0.00195312 rn=4.711e-04
+    it 15  |R|/fref = 4.711e-04
+    line search used best alpha=0.00195312 rn=4.730e-04
+    it 16  |R|/fref = 4.730e-04
+    it 17  |R|/fref = 4.426e-04
+    it 18  |R|/fref = 4.397e-04
+    it 19  |R|/fref = 4.383e-04
+    it 20  |R|/fref = 4.376e-04
+    line search used best alpha=0.03125 rn=4.835e-04
+    it 21  |R|/fref = 4.835e-04
+    it 22  |R|/fref = 4.819e-04
+    it 23  |R|/fref = 4.653e-04
+    line search used best alpha=0.00195312 rn=4.670e-04
+    it 24  |R|/fref = 4.670e-04
+    it 25  |R|/fref = 4.654e-04
+    line search used best alpha=0.00195312 rn=4.890e-04
+    it 26  |R|/fref = 4.890e-04
+    it 27  |R|/fref = 4.702e-04
+    it 28  |R|/fref = 4.694e-04
+    line search used best alpha=0.0078125 rn=4.903e-04
+    it 29  |R|/fref = 4.903e-04
+    it 30  |R|/fref = 4.791e-04
+    it 31  |R|/fref = 4.575e-04
+    it 32  |R|/fref = 4.569e-04
+    line search used best alpha=0.03125 rn=5.191e-04
+    it 33  |R|/fref = 5.191e-04
+    line search used best alpha=0.00195312 rn=5.207e-04
+    it 34  |R|/fref = 5.207e-04
+    it 35  |R|/fref = 5.196e-04
+    line search used best alpha=0.00195312 rn=5.204e-04
+    it 36  |R|/fref = 5.204e-04
+    line search used best alpha=0.00195312 rn=5.208e-04
+    it 37  |R|/fref = 5.208e-04
+    it 38  |R|/fref = 5.204e-04
+    line search used best alpha=0.00195312 rn=5.224e-04
+    it 39  |R|/fref = 5.224e-04
+    it 40  |R|/fref = 5.211e-04
+    line search used best alpha=0.00195312 rn=5.226e-04
+    it 41  |R|/fref = 5.226e-04
+    it 42  |R|/fref = 5.221e-04
+    it 43  |R|/fref = 5.219e-04
+    line search used best alpha=0.00195312 rn=5.238e-04
+    it 44  |R|/fref = 5.238e-04
+    it 45  |R|/fref = 5.211e-04
+    it 46  |R|/fref = 5.068e-04
+    it 47  |R|/fref = 9.378e-04
+    it 48  |R|/fref = 4.369e-04
+    it 49  |R|/fref = 3.137e-04
+    it 50  |R|/fref = 2.841e-04
+    it 51  |R|/fref = 4.863e-04
+    it 52  |R|/fref = 2.691e-04
+    it 53  |R|/fref = 2.347e-04
+    it 54  |R|/fref = 3.286e-04
+    line search used best alpha=0.00195312 rn=3.291e-04
+    it 55  |R|/fref = 3.291e-04
+    line search used best alpha=0.00195312 rn=3.296e-04
+    it 56  |R|/fref = 3.296e-04
+    line search used best alpha=0.00195312 rn=3.301e-04
+    it 57  |R|/fref = 3.301e-04
+    line search used best alpha=0.00195312 rn=3.307e-04
+    it 58  |R|/fref = 3.307e-04
+    line search used best alpha=0.00195312 rn=3.313e-04
+    it 59  |R|/fref = 3.313e-04
+    line search used best alpha=0.00195312 rn=3.320e-04
+    it 60  |R|/fref = 3.320e-04
+    line search used best alpha=0.00195312 rn=3.328e-04
+    ok=False it=60 rel=3.32e-04 max|u|=7.7700e-03 max|du|=4.8705e-05 t=14.0s
+*** Failure/non-convergence at F=1.0600
+Done: last_good_F=1.0500 fail_F=1.06 time=14.0s

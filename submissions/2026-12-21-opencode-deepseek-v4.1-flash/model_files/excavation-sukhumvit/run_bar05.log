@@ -1,0 +1,131 @@
+Mesh: nx=60, nz=58, elems=3480, nodes=3599, beams=130, bars=55, dof=7329, free=7087
+removal counts [(2, 63), (4, 252), (6, 210), (8, 273)]
+initial soil residual norm (free): 5.78872142222082e-12 max: 9.094947017729282e-13
+initial external norm: 1534.0951901934143
+initial residual std-B norm: 4.931734248007807e-12 max: 7.247535904753022e-13
+res std max ux,uz: 1.7053025658242404e-13 7.247535904753022e-13
+worst residual dof 599 value -7.247535904753022e-13 node 299 xy 52.57142857 -39.3 component uz
+fint[worst] -107.8928571225008 fext[worst] -107.89285712250008
+num bad residual dofs 0
+bad x range [] ... z range []
+ elem 234 nodes [237 238 299 298] mat 6 gamma 20.0 dx,dz 3.7857142800000005 1.4250000000000043 fe_std loc [ -329.84182692 -1424.37499785] fext loc z -26.973214245000086
+ elem 235 nodes [238 239 300 299] mat 6 gamma 20.0 dx,dz 3.7857142900000014 1.4250000000000043 fe_std loc [  329.84182692 -1424.37500161] fext loc z -26.973214316250093
+ elem 294 nodes [298 299 360 359] mat 6 gamma 20.0 dx,dz 3.7857142800000005 1.4249999999999972 fe_std loc [-319.86225962 1370.42856936] fext loc z -26.973214244999948
+ elem 295 nodes [299 300 361 360] mat 6 gamma 20.0 dx,dz 3.7857142900000014 1.4249999999999972 fe_std loc [ 319.86225962 1370.42857298] fext loc z -26.973214316249955
+dig steps: 22
+Step 1/22 stage 2 target z=-0.75 active elems=3438 t=0.0s
+   converged=True iters=7 rnorm=2.557e-04 maxdu=1.4326e-02
+   wall max=13.281 mm at depth=-0.00 m; top=13.281 mm
+Step 2/22 stage 2 target z=-1.50 active elems=3417 t=0.8s
+   converged=True iters=7 rnorm=1.284e-03 maxdu=1.4698e-02
+   wall max=27.979 mm at depth=-0.00 m; top=27.979 mm
+Step 3/22 stage 4 target z=-2.50 active elems=3375 t=1.6s
+   converged=True iters=6 rnorm=4.470e-04 maxdu=6.9781e-03
+   wall max=27.330 mm at depth=-0.00 m; top=27.330 mm
+Step 4/22 stage 4 target z=-3.50 active elems=3333 t=2.2s
+   converged=True iters=6 rnorm=2.860e-04 maxdu=5.5143e-03
+   wall max=26.742 mm at depth=-0.00 m; top=26.742 mm
+Step 5/22 stage 4 target z=-4.50 active elems=3291 t=2.8s
+   converged=True iters=6 rnorm=1.274e-03 maxdu=5.5932e-03
+   wall max=26.168 mm at depth=-0.00 m; top=26.168 mm
+Step 6/22 stage 4 target z=-5.50 active elems=3249 t=3.4s
+   converged=True iters=6 rnorm=2.041e-03 maxdu=5.6008e-03
+   wall max=26.672 mm at depth=6.00 m; top=25.618 mm
+Step 7/22 stage 4 target z=-6.50 active elems=3207 t=4.0s
+   converged=True iters=7 rnorm=5.875e-04 maxdu=5.5523e-03
+   wall max=28.972 mm at depth=7.50 m; top=25.096 mm
+Step 8/22 stage 4 target z=-7.50 active elems=3165 t=4.6s
+   converged=True iters=7 rnorm=4.214e-04 maxdu=5.7001e-03
+   wall max=31.510 mm at depth=8.00 m; top=24.604 mm
+Step 9/22 stage 6 target z=-8.50 active elems=3123 t=5.3s
+   converged=True iters=7 rnorm=1.231e-03 maxdu=4.0557e-03
+   wall max=31.682 mm at depth=8.50 m; top=24.618 mm
+Step 10/22 stage 6 target z=-9.50 active elems=3081 t=5.9s
+   converged=True iters=7 rnorm=4.507e-04 maxdu=4.0950e-03
+   wall max=31.927 mm at depth=9.00 m; top=24.633 mm
+Step 11/22 stage 6 target z=-10.50 active elems=3039 t=6.5s
+   converged=True iters=6 rnorm=2.536e-03 maxdu=4.1935e-03
+   wall max=32.260 mm at depth=9.50 m; top=24.647 mm
+Step 12/22 stage 6 target z=-11.50 active elems=2997 t=7.1s
+   converged=True iters=6 rnorm=1.898e-03 maxdu=4.4049e-03
+   wall max=32.687 mm at depth=10.00 m; top=24.661 mm
+Step 13/22 stage 6 target z=-12.50 active elems=2955 t=7.6s
+   converged=True iters=6 rnorm=1.275e-03 maxdu=4.8451e-03
+   wall max=33.183 mm at depth=10.50 m; top=24.671 mm
+Step 14/22 stage 8 target z=-13.50 active elems=2913 t=8.1s
+   converged=True iters=7 rnorm=7.228e-04 maxdu=4.4840e-03
+   wall max=33.138 mm at depth=10.50 m; top=24.658 mm
+Step 15/22 stage 8 target z=-14.50 active elems=2871 t=8.7s
+   converged=True iters=7 rnorm=3.423e-04 maxdu=4.8800e-03
+   wall max=33.064 mm at depth=10.50 m; top=24.642 mm
+Step 16/22 stage 8 target z=-15.50 active elems=2850 t=9.3s
+   converged=True iters=7 rnorm=2.901e-03 maxdu=3.9233e-03
+   wall max=33.008 mm at depth=10.50 m; top=24.631 mm
+Step 17/22 stage 8 target z=-16.50 active elems=2829 t=9.8s
+   converged=True iters=7 rnorm=2.379e-03 maxdu=3.9754e-03
+   wall max=32.946 mm at depth=10.50 m; top=24.620 mm
+Step 18/22 stage 8 target z=-17.50 active elems=2787 t=10.4s
+   converged=True iters=7 rnorm=6.009e-04 maxdu=5.5465e-03
+   wall max=32.804 mm at depth=10.50 m; top=24.595 mm
+Step 19/22 stage 8 target z=-18.50 active elems=2766 t=11.0s
+   converged=True iters=7 rnorm=1.001e-03 maxdu=3.6151e-03
+   wall max=32.726 mm at depth=10.50 m; top=24.581 mm
+Step 20/22 stage 8 target z=-19.50 active elems=2745 t=11.5s
+   converged=True iters=6 rnorm=2.543e-03 maxdu=5.4372e-03
+   wall max=33.048 mm at depth=15.50 m; top=24.560 mm
+Step 21/22 stage 8 target z=-20.50 active elems=2703 t=12.0s
+   converged=True iters=8 rnorm=1.028e-03 maxdu=1.2445e-02
+   wall max=35.129 mm at depth=17.00 m; top=24.516 mm
+Step 22/22 stage 8 target z=-21.00 active elems=2682 t=12.6s
+   converged=True iters=6 rnorm=5.884e-04 maxdu=2.5442e-03
+   wall max=35.609 mm at depth=17.75 m; top=24.504 mm
+FINAL max wall deflection (towards excavation) = 35.60895342431356 mm at z= -17.75 depth= 17.75
+full wall profile:
+  z=   0.00 depth= -0.00 ux_towards_exc=  24.504 mm
+  z=  -0.50 depth=  0.50 ux_towards_exc=  24.876 mm
+  z=  -1.00 depth=  1.00 ux_towards_exc=  25.247 mm
+  z=  -1.50 depth=  1.50 ux_towards_exc=  25.619 mm
+  z=  -2.00 depth=  2.00 ux_towards_exc=  26.029 mm
+  z=  -2.50 depth=  2.50 ux_towards_exc=  26.502 mm
+  z=  -3.00 depth=  3.00 ux_towards_exc=  27.020 mm
+  z=  -3.50 depth=  3.50 ux_towards_exc=  27.567 mm
+  z=  -4.00 depth=  4.00 ux_towards_exc=  28.129 mm
+  z=  -4.50 depth=  4.50 ux_towards_exc=  28.689 mm
+  z=  -5.00 depth=  5.00 ux_towards_exc=  29.237 mm
+  z=  -5.50 depth=  5.50 ux_towards_exc=  29.761 mm
+  z=  -6.00 depth=  6.00 ux_towards_exc=  30.252 mm
+  z=  -6.50 depth=  6.50 ux_towards_exc=  30.703 mm
+  z=  -7.00 depth=  7.00 ux_towards_exc=  31.108 mm
+  z=  -7.50 depth=  7.50 ux_towards_exc=  31.465 mm
+  z=  -8.00 depth=  8.00 ux_towards_exc=  31.767 mm
+  z=  -8.50 depth=  8.50 ux_towards_exc=  32.010 mm
+  z=  -9.00 depth=  9.00 ux_towards_exc=  32.195 mm
+  z=  -9.50 depth=  9.50 ux_towards_exc=  32.326 mm
+  z= -10.00 depth= 10.00 ux_towards_exc=  32.411 mm
+  z= -10.50 depth= 10.50 ux_towards_exc=  32.461 mm
+  z= -11.00 depth= 11.00 ux_towards_exc=  32.491 mm
+  z= -11.50 depth= 11.50 ux_towards_exc=  32.519 mm
+  z= -12.00 depth= 12.00 ux_towards_exc=  32.570 mm
+  z= -12.50 depth= 12.50 ux_towards_exc=  32.670 mm
+  z= -13.00 depth= 13.00 ux_towards_exc=  32.878 mm
+  z= -13.50 depth= 13.50 ux_towards_exc=  33.201 mm
+  z= -14.00 depth= 14.00 ux_towards_exc=  33.596 mm
+  z= -14.75 depth= 14.75 ux_towards_exc=  34.242 mm
+  z= -15.50 depth= 15.50 ux_towards_exc=  34.852 mm
+  z= -16.25 depth= 16.25 ux_towards_exc=  35.330 mm
+  z= -17.00 depth= 17.00 ux_towards_exc=  35.601 mm
+  z= -17.75 depth= 17.75 ux_towards_exc=  35.609 mm
+  z= -18.50 depth= 18.50 ux_towards_exc=  35.312 mm
+  z= -19.25 depth= 19.25 ux_towards_exc=  34.684 mm
+  z= -20.00 depth= 20.00 ux_towards_exc=  33.718 mm
+  z= -20.50 depth= 20.50 ux_towards_exc=  32.887 mm
+  z= -21.00 depth= 21.00 ux_towards_exc=  31.914 mm
+  z= -21.50 depth= 21.50 ux_towards_exc=  30.807 mm
+  z= -22.40 depth= 22.40 ux_towards_exc=  28.523 mm
+  z= -23.30 depth= 23.30 ux_towards_exc=  25.921 mm
+  z= -24.20 depth= 24.20 ux_towards_exc=  23.063 mm
+  z= -25.10 depth= 25.10 ux_towards_exc=  20.006 mm
+  z= -26.00 depth= 26.00 ux_towards_exc=  16.812 mm
+  z= -26.95 depth= 26.95 ux_towards_exc=  13.359 mm
+  z= -27.90 depth= 27.90 ux_towards_exc=   9.877 mm
+done total time 13.078283071517944

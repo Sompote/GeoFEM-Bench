@@ -1,0 +1,33 @@
+{
+  "h": 0.0625,
+  "Lx": 160.0,
+  "Ly": 120.0,
+  "growth": 1.15,
+  "nvertices": 18422,
+  "ntriangles": 36300,
+  "ndofs_int": 146286,
+  "time_s": 5.6267430782318115,
+  "results": {
+    "1.0": {
+      "sigma_z_compression_positive": 81.85173761922313,
+      "sigma_x_compression_positive": 17.52353911552673,
+      "tau_xy": 5.873931712286016e-06,
+      "x": 0.0,
+      "y": 1.0
+    },
+    "2.0": {
+      "sigma_z_compression_positive": 54.988348101095404,
+      "sigma_x_compression_positive": 3.432566661887266,
+      "tau_xy": -0.003952467505798606,
+      "x": 0.0,
+      "y": 2.0
+    },
+    "4.0": {
+      "sigma_z_compression_positive": 30.57714987676457,
+      "sigma_x_compression_positive": 0.026040165168128127,
+      "tau_xy": -0.0009861352869745283,
+      "x": 0.0,
+      "y": 4.0
+    }
+  }
+}

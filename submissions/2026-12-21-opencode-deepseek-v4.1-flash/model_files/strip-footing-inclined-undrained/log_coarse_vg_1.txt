@@ -1,0 +1,335 @@
+/Users/coala/Documents/geofem-runs2/workspaces/strip-footing-inclined-undrained/output/fe_model.py:304: RuntimeWarning: overflow encountered in square
+  q_tr = np.sqrt(z_tr[..., 0]**2 + z_tr[..., 1]**2)
+/Users/coala/Documents/geofem-runs2/workspaces/strip-footing-inclined-undrained/output/fe_model.py:304: RuntimeWarning: overflow encountered in add
+  q_tr = np.sqrt(z_tr[..., 0]**2 + z_tr[..., 1]**2)
+/Users/coala/Documents/geofem-runs2/workspaces/strip-footing-inclined-undrained/output/fe_model.py:377: MatrixRankWarning: Matrix is exactly singular
+  du = spsolve(Kff.tocsc(), rhs)
+Mesh: 1176 elements, 3669 nodes, 7298 reduced dofs, footing nodes=21
+Stage1 V only converged: True time 0.06430315971374512
+  V reaction = 10.000000000000329  Ux= 1.5081464562858046e-17  Uy= -0.0006085090676326118
+Stage1 H=  5.00: conv=True, it_tot=4, Ux=0.00048, Uy=-0.00061, Vreact=10.000
+Stage1 H= 10.00: conv=True, it_tot=6, Ux=0.00097, Uy=-0.00061, Vreact=10.000
+Stage1 H= 15.00: conv=True, it_tot=8, Ux=0.00145, Uy=-0.00061, Vreact=10.000
+Stage1 H= 20.00: conv=True, it_tot=10, Ux=0.00194, Uy=-0.00061, Vreact=10.000
+Stage1 H= 25.00: conv=True, it_tot=12, Ux=0.00242, Uy=-0.00061, Vreact=10.000
+Stage1 H= 30.00: conv=True, it_tot=14, Ux=0.00291, Uy=-0.00061, Vreact=10.000
+Stage1 H= 35.00: conv=True, it_tot=18, Ux=0.00339, Uy=-0.00061, Vreact=10.000
+Stage1 H= 40.00: conv=True, it_tot=22, Ux=0.00388, Uy=-0.00061, Vreact=10.000
+Stage1 H= 45.00: conv=True, it_tot=26, Ux=0.00437, Uy=-0.00061, Vreact=10.000
+Stage1 H= 50.00: conv=True, it_tot=30, Ux=0.00487, Uy=-0.00061, Vreact=10.000
+End stage 1: H=50, V=10.000, Uy=-0.000611, Ux=0.004869
+  step failed, reducing dstep to 0.00100
+step    1: Uy=-0.00161, V=  26.362, Ux= 0.00488, Hreact= 50.000, it=37, nit=7, t=  3.5s
+step    2: Uy=-0.00261, V=  42.720, Ux= 0.00489, Hreact= 50.000, it=51, nit=14, t=  4.3s
+  step failed, reducing dstep to 0.00035
+step    3: Uy=-0.00296, V=  48.438, Ux= 0.00490, Hreact= 50.000, it=61, nit=10, t=  6.6s
+step    4: Uy=-0.00331, V=  54.148, Ux= 0.00490, Hreact= 50.000, it=71, nit=10, t=  7.1s
+step    5: Uy=-0.00366, V=  59.854, Ux= 0.00491, Hreact= 50.000, it=80, nit=9, t=  7.6s
+step    6: Uy=-0.00401, V=  65.552, Ux= 0.00492, Hreact= 50.000, it=89, nit=9, t=  8.1s
+step    7: Uy=-0.00436, V=  71.250, Ux= 0.00493, Hreact= 50.000, it=98, nit=9, t=  8.5s
+step    8: Uy=-0.00471, V=  76.946, Ux= 0.00493, Hreact= 50.000, it=111, nit=13, t=  9.3s
+step    9: Uy=-0.00496, V=  80.934, Ux= 0.00494, Hreact= 50.000, it=116, nit=5, t=  9.5s
+step   10: Uy=-0.00530, V=  86.508, Ux= 0.00495, Hreact= 50.000, it=128, nit=12, t= 10.1s
+step   11: Uy=-0.00554, V=  90.410, Ux= 0.00495, Hreact= 50.000, it=133, nit=5, t= 10.4s
+step   12: Uy=-0.00588, V=  95.861, Ux= 0.00496, Hreact= 50.000, it=139, nit=6, t= 10.7s
+step   13: Uy=-0.00635, V= 103.481, Ux= 0.00498, Hreact= 50.000, it=155, nit=16, t= 11.5s
+step   14: Uy=-0.00668, V= 108.813, Ux= 0.00499, Hreact= 50.000, it=160, nit=5, t= 11.8s
+step   15: Uy=-0.00714, V= 116.258, Ux= 0.00500, Hreact= 50.000, it=171, nit=11, t= 12.3s
+step   16: Uy=-0.00760, V= 123.688, Ux= 0.00502, Hreact= 50.000, it=182, nit=11, t= 12.9s
+step   17: Uy=-0.00806, V= 131.063, Ux= 0.00504, Hreact= 50.000, it=193, nit=11, t= 13.5s
+step   18: Uy=-0.00852, V= 138.415, Ux= 0.00506, Hreact= 50.000, it=204, nit=11, t= 14.1s
+  step failed, reducing dstep to 0.00023
+step   19: Uy=-0.00875, V= 142.080, Ux= 0.00507, Hreact= 50.000, it=209, nit=5, t= 15.9s
+step   20: Uy=-0.00907, V= 147.207, Ux= 0.00509, Hreact= 50.000, it=215, nit=6, t= 16.2s
+step   21: Uy=-0.00953, V= 154.343, Ux= 0.00511, Hreact= 50.000, it=221, nit=6, t= 16.5s
+step   22: Uy=-0.01016, V= 164.258, Ux= 0.00515, Hreact= 50.000, it=234, nit=13, t= 17.3s
+step   23: Uy=-0.01060, V= 171.148, Ux= 0.00518, Hreact= 50.000, it=240, nit=6, t= 17.6s
+step   24: Uy=-0.01122, V= 180.736, Ux= 0.00522, Hreact= 50.000, it=253, nit=13, t= 18.4s
+step   25: Uy=-0.01166, V= 187.402, Ux= 0.00525, Hreact= 50.000, it=259, nit=6, t= 18.7s
+step   26: Uy=-0.01226, V= 196.593, Ux= 0.00530, Hreact= 50.000, it=270, nit=11, t= 19.3s
+step   27: Uy=-0.01287, V= 205.724, Ux= 0.00535, Hreact= 50.000, it=280, nit=10, t= 19.8s
+step   28: Uy=-0.01348, V= 214.686, Ux= 0.00541, Hreact= 50.000, it=290, nit=10, t= 20.4s
+step   29: Uy=-0.01409, V= 223.568, Ux= 0.00547, Hreact= 50.000, it=300, nit=10, t= 20.9s
+step   30: Uy=-0.01469, V= 232.320, Ux= 0.00553, Hreact= 50.000, it=308, nit=8, t= 21.4s
+step   31: Uy=-0.01530, V= 240.921, Ux= 0.00561, Hreact= 50.000, it=317, nit=9, t= 21.8s
+step   32: Uy=-0.01591, V= 249.442, Ux= 0.00568, Hreact= 50.000, it=332, nit=15, t= 22.7s
+step   33: Uy=-0.01633, V= 255.302, Ux= 0.00574, Hreact= 50.000, it=338, nit=6, t= 23.0s
+step   34: Uy=-0.01693, V= 263.303, Ux= 0.00582, Hreact= 50.000, it=344, nit=6, t= 23.3s
+step   35: Uy=-0.01776, V= 274.106, Ux= 0.00596, Hreact= 50.000, it=352, nit=8, t= 23.7s
+step   36: Uy=-0.01860, V= 284.384, Ux= 0.00610, Hreact= 50.000, it=360, nit=8, t= 24.2s
+step   37: Uy=-0.01943, V= 293.930, Ux= 0.00626, Hreact= 50.000, it=368, nit=8, t= 24.6s
+step   38: Uy=-0.02027, V= 302.454, Ux= 0.00645, Hreact= 50.000, it=382, nit=14, t= 25.4s
+step   39: Uy=-0.02085, V= 307.774, Ux= 0.00659, Hreact= 50.000, it=391, nit=9, t= 26.0s
+step   40: Uy=-0.02143, V= 312.460, Ux= 0.00675, Hreact= 50.000, it=400, nit=9, t= 26.4s
+step   41: Uy=-0.02202, V= 316.763, Ux= 0.00691, Hreact= 50.000, it=407, nit=7, t= 26.8s
+step   42: Uy=-0.02260, V= 320.778, Ux= 0.00708, Hreact= 50.000, it=413, nit=6, t= 27.1s
+step   43: Uy=-0.02342, V= 325.882, Ux= 0.00733, Hreact= 50.000, it=427, nit=14, t= 27.9s
+step   44: Uy=-0.02399, V= 329.200, Ux= 0.00751, Hreact= 50.000, it=434, nit=7, t= 28.2s
+step   45: Uy=-0.02456, V= 332.392, Ux= 0.00770, Hreact= 50.000, it=447, nit=13, t= 29.0s
+step   46: Uy=-0.02496, V= 334.543, Ux= 0.00783, Hreact= 50.000, it=454, nit=7, t= 29.4s
+step   47: Uy=-0.02536, V= 336.615, Ux= 0.00796, Hreact= 50.000, it=461, nit=7, t= 29.8s
+step   48: Uy=-0.02576, V= 338.627, Ux= 0.00810, Hreact= 50.000, it=471, nit=10, t= 30.4s
+step   49: Uy=-0.02616, V= 340.554, Ux= 0.00824, Hreact= 50.000, it=481, nit=10, t= 30.9s
+step   50: Uy=-0.02656, V= 342.435, Ux= 0.00838, Hreact= 50.000, it=491, nit=10, t= 31.4s
+step   51: Uy=-0.02696, V= 344.272, Ux= 0.00852, Hreact= 50.000, it=500, nit=9, t= 31.9s
+step   52: Uy=-0.02736, V= 346.060, Ux= 0.00866, Hreact= 50.000, it=509, nit=9, t= 32.4s
+step   53: Uy=-0.02776, V= 347.803, Ux= 0.00881, Hreact= 50.000, it=518, nit=9, t= 32.9s
+step   54: Uy=-0.02816, V= 349.509, Ux= 0.00896, Hreact= 50.000, it=527, nit=9, t= 33.4s
+step   55: Uy=-0.02856, V= 351.169, Ux= 0.00911, Hreact= 50.000, it=536, nit=9, t= 33.8s
+step   56: Uy=-0.02896, V= 352.783, Ux= 0.00926, Hreact= 50.000, it=546, nit=10, t= 34.4s
+step   57: Uy=-0.02936, V= 354.359, Ux= 0.00942, Hreact= 50.000, it=556, nit=10, t= 34.9s
+step   58: Uy=-0.02977, V= 355.889, Ux= 0.00957, Hreact= 50.000, it=566, nit=10, t= 35.5s
+step   59: Uy=-0.03017, V= 357.381, Ux= 0.00973, Hreact= 50.000, it=576, nit=10, t= 36.0s
+step   60: Uy=-0.03057, V= 358.835, Ux= 0.00989, Hreact= 50.000, it=586, nit=10, t= 36.5s
+step   61: Uy=-0.03097, V= 360.262, Ux= 0.01005, Hreact= 50.000, it=593, nit=7, t= 36.9s
+step   62: Uy=-0.03137, V= 361.649, Ux= 0.01021, Hreact= 50.000, it=600, nit=7, t= 37.3s
+step   63: Uy=-0.03177, V= 363.006, Ux= 0.01038, Hreact= 50.000, it=607, nit=7, t= 37.6s
+step   64: Uy=-0.03217, V= 364.327, Ux= 0.01055, Hreact= 50.000, it=614, nit=7, t= 38.0s
+step   65: Uy=-0.03257, V= 365.634, Ux= 0.01072, Hreact= 50.000, it=621, nit=7, t= 38.3s
+step   66: Uy=-0.03297, V= 366.921, Ux= 0.01089, Hreact= 50.000, it=628, nit=7, t= 38.7s
+step   67: Uy=-0.03337, V= 368.179, Ux= 0.01106, Hreact= 50.000, it=635, nit=7, t= 39.0s
+step   68: Uy=-0.03377, V= 369.420, Ux= 0.01124, Hreact= 50.000, it=642, nit=7, t= 39.4s
+step   69: Uy=-0.03417, V= 370.636, Ux= 0.01142, Hreact= 50.000, it=649, nit=7, t= 39.8s
+step   70: Uy=-0.03457, V= 371.822, Ux= 0.01160, Hreact= 50.000, it=656, nit=7, t= 40.1s
+step   71: Uy=-0.03497, V= 372.985, Ux= 0.01179, Hreact= 50.000, it=663, nit=7, t= 40.5s
+step   72: Uy=-0.03537, V= 374.127, Ux= 0.01197, Hreact= 50.000, it=670, nit=7, t= 40.9s
+step   73: Uy=-0.03577, V= 375.245, Ux= 0.01216, Hreact= 50.000, it=677, nit=7, t= 41.2s
+step   74: Uy=-0.03617, V= 376.342, Ux= 0.01236, Hreact= 50.000, it=684, nit=7, t= 41.6s
+step   75: Uy=-0.03657, V= 377.418, Ux= 0.01255, Hreact= 50.000, it=691, nit=7, t= 41.9s
+step   76: Uy=-0.03697, V= 378.477, Ux= 0.01275, Hreact= 50.000, it=698, nit=7, t= 42.3s
+step   77: Uy=-0.03737, V= 379.521, Ux= 0.01295, Hreact= 50.000, it=705, nit=7, t= 42.7s
+step   78: Uy=-0.03777, V= 380.545, Ux= 0.01315, Hreact= 50.000, it=712, nit=7, t= 43.1s
+step   79: Uy=-0.03817, V= 381.550, Ux= 0.01335, Hreact= 50.000, it=719, nit=7, t= 43.4s
+step   80: Uy=-0.03857, V= 382.536, Ux= 0.01355, Hreact= 50.000, it=726, nit=7, t= 43.8s
+step   81: Uy=-0.03897, V= 383.505, Ux= 0.01376, Hreact= 50.000, it=733, nit=7, t= 44.1s
+step   82: Uy=-0.03937, V= 384.448, Ux= 0.01397, Hreact= 50.000, it=740, nit=7, t= 44.4s
+step   83: Uy=-0.03977, V= 385.378, Ux= 0.01418, Hreact= 50.000, it=747, nit=7, t= 44.7s
+step   84: Uy=-0.04017, V= 386.294, Ux= 0.01439, Hreact= 50.000, it=754, nit=7, t= 45.1s
+step   85: Uy=-0.04058, V= 387.203, Ux= 0.01460, Hreact= 50.000, it=761, nit=7, t= 45.4s
+step   86: Uy=-0.04098, V= 388.097, Ux= 0.01482, Hreact= 50.000, it=769, nit=8, t= 45.8s
+step   87: Uy=-0.04138, V= 388.978, Ux= 0.01504, Hreact= 50.000, it=776, nit=7, t= 46.2s
+step   88: Uy=-0.04178, V= 389.848, Ux= 0.01526, Hreact= 50.000, it=783, nit=7, t= 46.6s
+step   89: Uy=-0.04218, V= 390.706, Ux= 0.01548, Hreact= 50.000, it=790, nit=7, t= 47.0s
+step   90: Uy=-0.04258, V= 391.554, Ux= 0.01570, Hreact= 50.000, it=797, nit=7, t= 47.3s
+step   91: Uy=-0.04298, V= 392.389, Ux= 0.01592, Hreact= 50.000, it=804, nit=7, t= 47.7s
+step   92: Uy=-0.04338, V= 393.215, Ux= 0.01615, Hreact= 50.000, it=811, nit=7, t= 48.1s
+step   93: Uy=-0.04378, V= 394.029, Ux= 0.01638, Hreact= 50.000, it=818, nit=7, t= 48.4s
+step   94: Uy=-0.04418, V= 394.829, Ux= 0.01661, Hreact= 50.000, it=825, nit=7, t= 48.8s
+step   95: Uy=-0.04458, V= 395.615, Ux= 0.01684, Hreact= 50.000, it=832, nit=7, t= 49.1s
+step   96: Uy=-0.04498, V= 396.389, Ux= 0.01707, Hreact= 50.000, it=839, nit=7, t= 49.5s
+step   97: Uy=-0.04538, V= 397.153, Ux= 0.01730, Hreact= 50.000, it=846, nit=7, t= 49.9s
+step   98: Uy=-0.04578, V= 397.898, Ux= 0.01754, Hreact= 50.000, it=853, nit=7, t= 50.2s
+step   99: Uy=-0.04618, V= 398.626, Ux= 0.01778, Hreact= 50.000, it=860, nit=7, t= 50.6s
+step  100: Uy=-0.04658, V= 399.345, Ux= 0.01802, Hreact= 50.000, it=867, nit=7, t= 51.0s
+step  101: Uy=-0.04698, V= 400.055, Ux= 0.01827, Hreact= 50.000, it=875, nit=8, t= 51.4s
+step  102: Uy=-0.04738, V= 400.746, Ux= 0.01851, Hreact= 50.000, it=882, nit=7, t= 51.8s
+step  103: Uy=-0.04778, V= 401.422, Ux= 0.01876, Hreact= 50.000, it=889, nit=7, t= 52.1s
+step  104: Uy=-0.04818, V= 402.089, Ux= 0.01901, Hreact= 50.000, it=896, nit=7, t= 52.5s
+step  105: Uy=-0.04858, V= 402.742, Ux= 0.01926, Hreact= 50.000, it=904, nit=8, t= 52.9s
+step  106: Uy=-0.04898, V= 403.383, Ux= 0.01951, Hreact= 50.000, it=912, nit=8, t= 53.3s
+step  107: Uy=-0.04938, V= 404.015, Ux= 0.01977, Hreact= 50.000, it=920, nit=8, t= 53.8s
+step  108: Uy=-0.04978, V= 404.634, Ux= 0.02003, Hreact= 50.000, it=928, nit=8, t= 54.2s
+step  109: Uy=-0.05018, V= 405.245, Ux= 0.02029, Hreact= 50.000, it=936, nit=8, t= 54.6s
+step  110: Uy=-0.05058, V= 405.850, Ux= 0.02055, Hreact= 50.000, it=944, nit=8, t= 55.0s
+step  111: Uy=-0.05098, V= 406.446, Ux= 0.02082, Hreact= 50.000, it=952, nit=8, t= 55.5s
+step  112: Uy=-0.05139, V= 407.030, Ux= 0.02108, Hreact= 50.000, it=960, nit=8, t= 55.9s
+step  113: Uy=-0.05179, V= 407.607, Ux= 0.02135, Hreact= 50.000, it=968, nit=8, t= 56.3s
+step  114: Uy=-0.05219, V= 408.177, Ux= 0.02162, Hreact= 50.000, it=976, nit=8, t= 56.7s
+step  115: Uy=-0.05259, V= 408.737, Ux= 0.02189, Hreact= 50.000, it=984, nit=8, t= 57.1s
+step  116: Uy=-0.05299, V= 409.288, Ux= 0.02216, Hreact= 50.000, it=991, nit=7, t= 57.5s
+step  117: Uy=-0.05339, V= 409.832, Ux= 0.02243, Hreact= 50.000, it=999, nit=8, t= 57.9s
+step  118: Uy=-0.05379, V= 410.369, Ux= 0.02271, Hreact= 50.000, it=1006, nit=7, t= 58.3s
+step  119: Uy=-0.05419, V= 410.898, Ux= 0.02299, Hreact= 50.000, it=1014, nit=8, t= 58.8s
+step  120: Uy=-0.05459, V= 411.420, Ux= 0.02327, Hreact= 50.000, it=1021, nit=7, t= 59.2s
+step  121: Uy=-0.05499, V= 411.933, Ux= 0.02355, Hreact= 50.000, it=1029, nit=8, t= 59.6s
+step  122: Uy=-0.05539, V= 412.439, Ux= 0.02384, Hreact= 50.000, it=1036, nit=7, t= 59.9s
+step  123: Uy=-0.05579, V= 412.940, Ux= 0.02412, Hreact= 50.000, it=1043, nit=7, t= 60.3s
+step  124: Uy=-0.05619, V= 413.435, Ux= 0.02441, Hreact= 50.000, it=1050, nit=7, t= 60.6s
+step  125: Uy=-0.05659, V= 413.924, Ux= 0.02470, Hreact= 50.000, it=1057, nit=7, t= 61.0s
+step  126: Uy=-0.05699, V= 414.407, Ux= 0.02500, Hreact= 50.000, it=1065, nit=8, t= 61.4s
+step  127: Uy=-0.05739, V= 414.884, Ux= 0.02529, Hreact= 50.000, it=1072, nit=7, t= 61.7s
+step  128: Uy=-0.05779, V= 415.353, Ux= 0.02559, Hreact= 50.000, it=1079, nit=7, t= 62.1s
+step  129: Uy=-0.05819, V= 415.813, Ux= 0.02588, Hreact= 50.000, it=1086, nit=7, t= 62.5s
+step  130: Uy=-0.05859, V= 416.266, Ux= 0.02618, Hreact= 50.000, it=1093, nit=7, t= 62.8s
+step  131: Uy=-0.05899, V= 416.711, Ux= 0.02649, Hreact= 50.000, it=1101, nit=8, t= 63.3s
+step  132: Uy=-0.05939, V= 417.149, Ux= 0.02679, Hreact= 50.000, it=1109, nit=8, t= 63.6s
+step  133: Uy=-0.05979, V= 417.578, Ux= 0.02710, Hreact= 50.000, it=1117, nit=8, t= 64.1s
+step  134: Uy=-0.06019, V= 417.997, Ux= 0.02742, Hreact= 50.000, it=1125, nit=8, t= 64.5s
+step  135: Uy=-0.06059, V= 418.403, Ux= 0.02773, Hreact= 50.000, it=1132, nit=7, t= 64.9s
+step  136: Uy=-0.06099, V= 418.801, Ux= 0.02806, Hreact= 50.000, it=1140, nit=8, t= 65.3s
+step  137: Uy=-0.06139, V= 419.185, Ux= 0.02838, Hreact= 50.000, it=1148, nit=8, t= 65.8s
+step  138: Uy=-0.06179, V= 419.562, Ux= 0.02871, Hreact= 50.000, it=1155, nit=7, t= 66.2s
+step  139: Uy=-0.06219, V= 419.920, Ux= 0.02904, Hreact= 50.000, it=1162, nit=7, t= 66.5s
+step  140: Uy=-0.06260, V= 420.258, Ux= 0.02938, Hreact= 50.000, it=1169, nit=7, t= 66.9s
+step  141: Uy=-0.06300, V= 420.585, Ux= 0.02973, Hreact= 50.000, it=1176, nit=7, t= 67.3s
+step  142: Uy=-0.06340, V= 420.899, Ux= 0.03008, Hreact= 50.000, it=1183, nit=7, t= 67.7s
+step  143: Uy=-0.06380, V= 421.205, Ux= 0.03044, Hreact= 50.000, it=1191, nit=8, t= 68.1s
+step  144: Uy=-0.06420, V= 421.500, Ux= 0.03080, Hreact= 50.000, it=1200, nit=9, t= 68.7s
+step  145: Uy=-0.06460, V= 421.783, Ux= 0.03117, Hreact= 50.000, it=1208, nit=8, t= 69.1s
+step  146: Uy=-0.06500, V= 422.059, Ux= 0.03154, Hreact= 50.000, it=1216, nit=8, t= 69.6s
+step  147: Uy=-0.06540, V= 422.324, Ux= 0.03191, Hreact= 50.000, it=1224, nit=8, t= 70.0s
+step  148: Uy=-0.06580, V= 422.578, Ux= 0.03229, Hreact= 50.000, it=1231, nit=7, t= 70.4s
+step  149: Uy=-0.06620, V= 422.821, Ux= 0.03268, Hreact= 50.000, it=1239, nit=8, t= 70.9s
+step  150: Uy=-0.06660, V= 423.054, Ux= 0.03307, Hreact= 50.000, it=1247, nit=8, t= 71.3s
+step  151: Uy=-0.06700, V= 423.279, Ux= 0.03346, Hreact= 50.000, it=1255, nit=8, t= 71.8s
+step  152: Uy=-0.06740, V= 423.494, Ux= 0.03386, Hreact= 50.000, it=1263, nit=8, t= 72.2s
+step  153: Uy=-0.06780, V= 423.704, Ux= 0.03426, Hreact= 50.000, it=1270, nit=7, t= 72.6s
+step  154: Uy=-0.06820, V= 423.904, Ux= 0.03467, Hreact= 50.000, it=1278, nit=8, t= 73.1s
+step  155: Uy=-0.06860, V= 424.093, Ux= 0.03508, Hreact= 50.000, it=1286, nit=8, t= 73.5s
+step  156: Uy=-0.06900, V= 424.274, Ux= 0.03549, Hreact= 50.000, it=1293, nit=7, t= 73.9s
+step  157: Uy=-0.06940, V= 424.446, Ux= 0.03591, Hreact= 50.000, it=1300, nit=7, t= 74.2s
+step  158: Uy=-0.06980, V= 424.613, Ux= 0.03634, Hreact= 50.000, it=1308, nit=8, t= 74.6s
+step  159: Uy=-0.07020, V= 424.771, Ux= 0.03677, Hreact= 50.000, it=1316, nit=8, t= 75.1s
+step  160: Uy=-0.07060, V= 424.922, Ux= 0.03720, Hreact= 50.000, it=1324, nit=8, t= 75.5s
+step  161: Uy=-0.07100, V= 425.064, Ux= 0.03764, Hreact= 50.000, it=1331, nit=7, t= 75.9s
+step  162: Uy=-0.07140, V= 425.202, Ux= 0.03808, Hreact= 50.000, it=1339, nit=8, t= 76.3s
+step  163: Uy=-0.07180, V= 425.336, Ux= 0.03853, Hreact= 50.000, it=1347, nit=8, t= 76.8s
+step  164: Uy=-0.07220, V= 425.466, Ux= 0.03897, Hreact= 50.000, it=1355, nit=8, t= 77.2s
+step  165: Uy=-0.07260, V= 425.592, Ux= 0.03943, Hreact= 50.000, it=1363, nit=8, t= 77.7s
+step  166: Uy=-0.07300, V= 425.714, Ux= 0.03988, Hreact= 50.000, it=1371, nit=8, t= 78.1s
+step  167: Uy=-0.07341, V= 425.832, Ux= 0.04034, Hreact= 50.000, it=1379, nit=8, t= 78.6s
+step  168: Uy=-0.07381, V= 425.944, Ux= 0.04080, Hreact= 50.000, it=1388, nit=9, t= 79.1s
+step  169: Uy=-0.07421, V= 426.051, Ux= 0.04127, Hreact= 50.000, it=1396, nit=8, t= 79.6s
+step  170: Uy=-0.07461, V= 426.155, Ux= 0.04174, Hreact= 50.000, it=1405, nit=9, t= 80.1s
+step  171: Uy=-0.07501, V= 426.254, Ux= 0.04221, Hreact= 50.000, it=1413, nit=8, t= 80.6s
+step  172: Uy=-0.07541, V= 426.351, Ux= 0.04268, Hreact= 50.000, it=1422, nit=9, t= 81.1s
+step  173: Uy=-0.07581, V= 426.443, Ux= 0.04316, Hreact= 50.000, it=1430, nit=8, t= 81.6s
+step  174: Uy=-0.07621, V= 426.532, Ux= 0.04364, Hreact= 50.000, it=1438, nit=8, t= 82.0s
+step  175: Uy=-0.07661, V= 426.616, Ux= 0.04413, Hreact= 50.000, it=1447, nit=9, t= 82.5s
+step  176: Uy=-0.07701, V= 426.697, Ux= 0.04461, Hreact= 50.000, it=1456, nit=9, t= 83.0s
+step  177: Uy=-0.07741, V= 426.775, Ux= 0.04510, Hreact= 50.000, it=1465, nit=9, t= 83.5s
+step  178: Uy=-0.07781, V= 426.852, Ux= 0.04559, Hreact= 50.000, it=1473, nit=8, t= 83.9s
+step  179: Uy=-0.07821, V= 426.925, Ux= 0.04609, Hreact= 50.000, it=1482, nit=9, t= 84.4s
+step  180: Uy=-0.07861, V= 426.996, Ux= 0.04658, Hreact= 50.000, it=1491, nit=9, t= 84.9s
+step  181: Uy=-0.07901, V= 427.064, Ux= 0.04708, Hreact= 50.000, it=1499, nit=8, t= 85.3s
+step  182: Uy=-0.07941, V= 427.130, Ux= 0.04759, Hreact= 50.000, it=1507, nit=8, t= 85.7s
+step  183: Uy=-0.07981, V= 427.194, Ux= 0.04809, Hreact= 50.000, it=1515, nit=8, t= 86.1s
+step  184: Uy=-0.08021, V= 427.256, Ux= 0.04860, Hreact= 50.000, it=1523, nit=8, t= 86.5s
+step  185: Uy=-0.08061, V= 427.316, Ux= 0.04910, Hreact= 50.000, it=1531, nit=8, t= 86.9s
+step  186: Uy=-0.08101, V= 427.374, Ux= 0.04961, Hreact= 50.000, it=1539, nit=8, t= 87.4s
+step  187: Uy=-0.08141, V= 427.428, Ux= 0.05013, Hreact= 50.000, it=1547, nit=8, t= 87.8s
+step  188: Uy=-0.08181, V= 427.480, Ux= 0.05065, Hreact= 50.000, it=1556, nit=9, t= 88.3s
+step  189: Uy=-0.08221, V= 427.530, Ux= 0.05116, Hreact= 50.000, it=1565, nit=9, t= 88.8s
+step  190: Uy=-0.08261, V= 427.580, Ux= 0.05169, Hreact= 50.000, it=1574, nit=9, t= 89.3s
+step  191: Uy=-0.08301, V= 427.628, Ux= 0.05221, Hreact= 50.000, it=1582, nit=8, t= 89.7s
+step  192: Uy=-0.08341, V= 427.674, Ux= 0.05273, Hreact= 50.000, it=1590, nit=8, t= 90.1s
+step  193: Uy=-0.08381, V= 427.720, Ux= 0.05326, Hreact= 50.000, it=1599, nit=9, t= 90.6s
+step  194: Uy=-0.08422, V= 427.762, Ux= 0.05379, Hreact= 50.000, it=1608, nit=9, t= 91.1s
+step  195: Uy=-0.08462, V= 427.803, Ux= 0.05432, Hreact= 50.000, it=1617, nit=9, t= 91.5s
+step  196: Uy=-0.08502, V= 427.841, Ux= 0.05485, Hreact= 50.000, it=1626, nit=9, t= 92.0s
+step  197: Uy=-0.08542, V= 427.878, Ux= 0.05538, Hreact= 50.000, it=1634, nit=8, t= 92.4s
+step  198: Uy=-0.08582, V= 427.914, Ux= 0.05592, Hreact= 50.000, it=1642, nit=8, t= 92.9s
+step  199: Uy=-0.08622, V= 427.949, Ux= 0.05645, Hreact= 50.000, it=1651, nit=9, t= 93.4s
+step  200: Uy=-0.08662, V= 427.983, Ux= 0.05699, Hreact= 50.000, it=1659, nit=8, t= 93.8s
+step  201: Uy=-0.08702, V= 428.016, Ux= 0.05753, Hreact= 50.000, it=1668, nit=9, t= 94.2s
+step  202: Uy=-0.08742, V= 428.048, Ux= 0.05807, Hreact= 50.000, it=1677, nit=9, t= 94.7s
+step  203: Uy=-0.08782, V= 428.079, Ux= 0.05861, Hreact= 50.000, it=1686, nit=9, t= 95.2s
+step  204: Uy=-0.08822, V= 428.108, Ux= 0.05915, Hreact= 50.000, it=1695, nit=9, t= 95.7s
+step  205: Uy=-0.08862, V= 428.137, Ux= 0.05970, Hreact= 50.000, it=1703, nit=8, t= 96.1s
+step  206: Uy=-0.08902, V= 428.165, Ux= 0.06024, Hreact= 50.000, it=1711, nit=8, t= 96.5s
+step  207: Uy=-0.08942, V= 428.193, Ux= 0.06079, Hreact= 50.000, it=1720, nit=9, t= 96.9s
+step  208: Uy=-0.08982, V= 428.220, Ux= 0.06134, Hreact= 50.000, it=1729, nit=9, t= 97.4s
+step  209: Uy=-0.09022, V= 428.245, Ux= 0.06188, Hreact= 50.000, it=1738, nit=9, t= 97.9s
+step  210: Uy=-0.09062, V= 428.270, Ux= 0.06243, Hreact= 50.000, it=1747, nit=9, t= 98.4s
+step  211: Uy=-0.09102, V= 428.295, Ux= 0.06299, Hreact= 50.000, it=1756, nit=9, t= 98.8s
+step  212: Uy=-0.09142, V= 428.319, Ux= 0.06354, Hreact= 50.000, it=1765, nit=9, t= 99.3s
+step  213: Uy=-0.09182, V= 428.342, Ux= 0.06409, Hreact= 50.000, it=1774, nit=9, t= 99.8s
+step  214: Uy=-0.09222, V= 428.365, Ux= 0.06464, Hreact= 50.000, it=1783, nit=9, t=100.3s
+step  215: Uy=-0.09262, V= 428.388, Ux= 0.06520, Hreact= 50.000, it=1792, nit=9, t=100.8s
+step  216: Uy=-0.09302, V= 428.410, Ux= 0.06575, Hreact= 50.000, it=1801, nit=9, t=101.3s
+step  217: Uy=-0.09342, V= 428.431, Ux= 0.06631, Hreact= 50.000, it=1811, nit=10, t=101.8s
+step  218: Uy=-0.09382, V= 428.452, Ux= 0.06687, Hreact= 50.000, it=1820, nit=9, t=102.3s
+step  219: Uy=-0.09422, V= 428.473, Ux= 0.06742, Hreact= 50.000, it=1829, nit=9, t=102.8s
+step  220: Uy=-0.09462, V= 428.493, Ux= 0.06798, Hreact= 50.000, it=1838, nit=9, t=103.2s
+step  221: Uy=-0.09502, V= 428.513, Ux= 0.06854, Hreact= 50.000, it=1847, nit=9, t=103.7s
+step  222: Uy=-0.09543, V= 428.532, Ux= 0.06910, Hreact= 50.000, it=1856, nit=9, t=104.2s
+step  223: Uy=-0.09583, V= 428.551, Ux= 0.06966, Hreact= 50.000, it=1865, nit=9, t=104.6s
+step  224: Uy=-0.09623, V= 428.570, Ux= 0.07022, Hreact= 50.000, it=1874, nit=9, t=105.1s
+step  225: Uy=-0.09663, V= 428.589, Ux= 0.07078, Hreact= 50.000, it=1883, nit=9, t=105.6s
+step  226: Uy=-0.09703, V= 428.607, Ux= 0.07135, Hreact= 50.000, it=1891, nit=8, t=106.0s
+step  227: Uy=-0.09743, V= 428.624, Ux= 0.07191, Hreact= 50.000, it=1899, nit=8, t=106.4s
+step  228: Uy=-0.09783, V= 428.640, Ux= 0.07247, Hreact= 50.000, it=1908, nit=9, t=106.8s
+step  229: Uy=-0.09823, V= 428.655, Ux= 0.07304, Hreact= 50.000, it=1917, nit=9, t=107.3s
+step  230: Uy=-0.09863, V= 428.671, Ux= 0.07360, Hreact= 50.000, it=1925, nit=8, t=107.7s
+step  231: Uy=-0.09903, V= 428.686, Ux= 0.07417, Hreact= 50.000, it=1934, nit=9, t=108.2s
+step  232: Uy=-0.09943, V= 428.700, Ux= 0.07474, Hreact= 50.000, it=1943, nit=9, t=108.7s
+step  233: Uy=-0.09983, V= 428.715, Ux= 0.07530, Hreact= 50.000, it=1952, nit=9, t=109.2s
+step  234: Uy=-0.10023, V= 428.729, Ux= 0.07587, Hreact= 50.000, it=1960, nit=8, t=109.6s
+step  235: Uy=-0.10063, V= 428.743, Ux= 0.07644, Hreact= 50.000, it=1969, nit=9, t=110.1s
+step  236: Uy=-0.10103, V= 428.756, Ux= 0.07701, Hreact= 50.000, it=1977, nit=8, t=110.5s
+step  237: Uy=-0.10143, V= 428.769, Ux= 0.07758, Hreact= 50.000, it=1986, nit=9, t=110.9s
+step  238: Uy=-0.10183, V= 428.782, Ux= 0.07815, Hreact= 50.000, it=1995, nit=9, t=111.4s
+step  239: Uy=-0.10223, V= 428.794, Ux= 0.07872, Hreact= 50.000, it=2004, nit=9, t=111.9s
+step  240: Uy=-0.10263, V= 428.806, Ux= 0.07929, Hreact= 50.000, it=2013, nit=9, t=112.4s
+step  241: Uy=-0.10303, V= 428.818, Ux= 0.07986, Hreact= 50.000, it=2023, nit=10, t=112.9s
+step  242: Uy=-0.10343, V= 428.830, Ux= 0.08043, Hreact= 50.000, it=2032, nit=9, t=113.4s
+step  243: Uy=-0.10383, V= 428.841, Ux= 0.08101, Hreact= 50.000, it=2042, nit=10, t=113.9s
+step  244: Uy=-0.10423, V= 428.852, Ux= 0.08158, Hreact= 50.000, it=2050, nit=8, t=114.3s
+step  245: Uy=-0.10463, V= 428.863, Ux= 0.08215, Hreact= 50.000, it=2058, nit=8, t=114.7s
+step  246: Uy=-0.10503, V= 428.874, Ux= 0.08273, Hreact= 50.000, it=2067, nit=9, t=115.2s
+step  247: Uy=-0.10543, V= 428.884, Ux= 0.08330, Hreact= 50.000, it=2076, nit=9, t=115.7s
+step  248: Uy=-0.10583, V= 428.895, Ux= 0.08388, Hreact= 50.000, it=2085, nit=9, t=116.2s
+step  249: Uy=-0.10624, V= 428.905, Ux= 0.08445, Hreact= 50.000, it=2094, nit=9, t=116.6s
+step  250: Uy=-0.10664, V= 428.915, Ux= 0.08503, Hreact= 50.000, it=2102, nit=8, t=117.0s
+step  251: Uy=-0.10704, V= 428.925, Ux= 0.08561, Hreact= 50.000, it=2111, nit=9, t=117.4s
+step  252: Uy=-0.10744, V= 428.934, Ux= 0.08618, Hreact= 50.000, it=2121, nit=10, t=117.9s
+step  253: Uy=-0.10784, V= 428.944, Ux= 0.08676, Hreact= 50.000, it=2131, nit=10, t=118.5s
+step  254: Uy=-0.10824, V= 428.953, Ux= 0.08734, Hreact= 50.000, it=2141, nit=10, t=119.1s
+step  255: Uy=-0.10864, V= 428.963, Ux= 0.08792, Hreact= 50.000, it=2150, nit=9, t=119.6s
+step  256: Uy=-0.10904, V= 428.972, Ux= 0.08850, Hreact= 50.000, it=2159, nit=9, t=120.0s
+step  257: Uy=-0.10944, V= 428.981, Ux= 0.08908, Hreact= 50.000, it=2168, nit=9, t=120.5s
+step  258: Uy=-0.10984, V= 428.989, Ux= 0.08965, Hreact= 50.000, it=2177, nit=9, t=121.0s
+step  259: Uy=-0.11024, V= 428.998, Ux= 0.09023, Hreact= 50.000, it=2185, nit=8, t=121.4s
+step  260: Uy=-0.11064, V= 429.007, Ux= 0.09081, Hreact= 50.000, it=2195, nit=10, t=122.0s
+step  261: Uy=-0.11104, V= 429.015, Ux= 0.09139, Hreact= 50.000, it=2204, nit=9, t=122.5s
+step  262: Uy=-0.11144, V= 429.023, Ux= 0.09198, Hreact= 50.000, it=2214, nit=10, t=123.1s
+step  263: Uy=-0.11184, V= 429.032, Ux= 0.09256, Hreact= 50.000, it=2224, nit=10, t=123.7s
+step  264: Uy=-0.11224, V= 429.040, Ux= 0.09314, Hreact= 50.000, it=2233, nit=9, t=124.1s
+step  265: Uy=-0.11264, V= 429.047, Ux= 0.09372, Hreact= 50.000, it=2242, nit=9, t=124.6s
+step  266: Uy=-0.11304, V= 429.055, Ux= 0.09430, Hreact= 50.000, it=2251, nit=9, t=125.1s
+step  267: Uy=-0.11344, V= 429.063, Ux= 0.09489, Hreact= 50.000, it=2260, nit=9, t=125.6s
+step  268: Uy=-0.11384, V= 429.070, Ux= 0.09547, Hreact= 50.000, it=2269, nit=9, t=126.1s
+step  269: Uy=-0.11424, V= 429.078, Ux= 0.09605, Hreact= 50.000, it=2279, nit=10, t=126.7s
+step  270: Uy=-0.11464, V= 429.085, Ux= 0.09664, Hreact= 50.000, it=2288, nit=9, t=127.2s
+step  271: Uy=-0.11504, V= 429.092, Ux= 0.09722, Hreact= 50.000, it=2298, nit=10, t=127.8s
+step  272: Uy=-0.11544, V= 429.099, Ux= 0.09780, Hreact= 50.000, it=2308, nit=10, t=128.3s
+step  273: Uy=-0.11584, V= 429.106, Ux= 0.09839, Hreact= 50.000, it=2318, nit=10, t=128.9s
+step  274: Uy=-0.11624, V= 429.112, Ux= 0.09897, Hreact= 50.000, it=2326, nit=8, t=129.4s
+step  275: Uy=-0.11664, V= 429.119, Ux= 0.09956, Hreact= 50.000, it=2336, nit=10, t=129.9s
+step  276: Uy=-0.11705, V= 429.125, Ux= 0.10015, Hreact= 50.000, it=2346, nit=10, t=130.4s
+step  277: Uy=-0.11745, V= 429.131, Ux= 0.10073, Hreact= 50.000, it=2355, nit=9, t=130.9s
+step  278: Uy=-0.11785, V= 429.137, Ux= 0.10132, Hreact= 50.000, it=2364, nit=9, t=131.4s
+step  279: Uy=-0.11825, V= 429.142, Ux= 0.10191, Hreact= 50.000, it=2374, nit=10, t=132.0s
+step  280: Uy=-0.11865, V= 429.148, Ux= 0.10250, Hreact= 50.000, it=2384, nit=10, t=132.6s
+step  281: Uy=-0.11905, V= 429.154, Ux= 0.10308, Hreact= 50.000, it=2393, nit=9, t=133.1s
+step  282: Uy=-0.11945, V= 429.160, Ux= 0.10367, Hreact= 50.000, it=2403, nit=10, t=133.6s
+step  283: Uy=-0.11985, V= 429.165, Ux= 0.10426, Hreact= 50.000, it=2412, nit=9, t=134.1s
+step  284: Uy=-0.12025, V= 429.171, Ux= 0.10485, Hreact= 50.000, it=2421, nit=9, t=134.6s
+step  285: Uy=-0.12065, V= 429.176, Ux= 0.10544, Hreact= 50.000, it=2430, nit=9, t=135.1s
+step  286: Uy=-0.12105, V= 429.181, Ux= 0.10603, Hreact= 50.000, it=2438, nit=8, t=135.5s
+step  287: Uy=-0.12145, V= 429.186, Ux= 0.10662, Hreact= 50.000, it=2448, nit=10, t=136.1s
+step  288: Uy=-0.12185, V= 429.192, Ux= 0.10721, Hreact= 50.000, it=2458, nit=10, t=136.7s
+step  289: Uy=-0.12225, V= 429.197, Ux= 0.10780, Hreact= 50.000, it=2468, nit=10, t=137.2s
+step  290: Uy=-0.12265, V= 429.202, Ux= 0.10838, Hreact= 50.000, it=2477, nit=9, t=137.7s
+step  291: Uy=-0.12305, V= 429.206, Ux= 0.10897, Hreact= 50.000, it=2487, nit=10, t=138.3s
+step  292: Uy=-0.12345, V= 429.211, Ux= 0.10956, Hreact= 50.000, it=2496, nit=9, t=138.8s
+step  293: Uy=-0.12385, V= 429.216, Ux= 0.11016, Hreact= 50.000, it=2506, nit=10, t=139.4s
+step  294: Uy=-0.12425, V= 429.221, Ux= 0.11075, Hreact= 50.000, it=2516, nit=10, t=140.0s
+step  295: Uy=-0.12465, V= 429.225, Ux= 0.11134, Hreact= 50.000, it=2526, nit=10, t=140.5s
+step  296: Uy=-0.12505, V= 429.230, Ux= 0.11193, Hreact= 50.000, it=2535, nit=9, t=141.0s
+step  297: Uy=-0.12545, V= 429.234, Ux= 0.11252, Hreact= 50.000, it=2545, nit=10, t=141.6s
+step  298: Uy=-0.12585, V= 429.239, Ux= 0.11311, Hreact= 50.000, it=2555, nit=10, t=142.2s
+step  299: Uy=-0.12625, V= 429.243, Ux= 0.11370, Hreact= 50.000, it=2565, nit=10, t=142.8s
+step  300: Uy=-0.12665, V= 429.247, Ux= 0.11430, Hreact= 50.000, it=2574, nit=9, t=143.3s
+step  301: Uy=-0.12705, V= 429.252, Ux= 0.11489, Hreact= 50.000, it=2583, nit=9, t=143.8s
+step  302: Uy=-0.12745, V= 429.256, Ux= 0.11548, Hreact= 50.000, it=2593, nit=10, t=144.4s
+step  303: Uy=-0.12785, V= 429.260, Ux= 0.11607, Hreact= 50.000, it=2603, nit=10, t=144.9s
+step  304: Uy=-0.12826, V= 429.264, Ux= 0.11667, Hreact= 50.000, it=2613, nit=10, t=145.5s
+step  305: Uy=-0.12866, V= 429.268, Ux= 0.11726, Hreact= 50.000, it=2623, nit=10, t=146.1s
+step  306: Uy=-0.12906, V= 429.272, Ux= 0.11785, Hreact= 50.000, it=2633, nit=10, t=146.7s
+step  307: Uy=-0.12946, V= 429.276, Ux= 0.11844, Hreact= 50.000, it=2643, nit=10, t=147.3s
+step  308: Uy=-0.12986, V= 429.280, Ux= 0.11904, Hreact= 50.000, it=2654, nit=11, t=147.9s
+step  309: Uy=-0.13026, V= 429.284, Ux= 0.11963, Hreact= 50.000, it=2664, nit=10, t=148.5s
+step  310: Uy=-0.13061, V= 429.287, Ux= 0.12016, Hreact= 50.000, it=2675, nit=11, t=149.1s
+Done. Max V=429.287 kN/m at Uy=-0.13061. Total time 149.1s, newton its=2675
+elapsed 149.10851788520813

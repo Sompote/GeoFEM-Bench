@@ -1,0 +1,116 @@
+Mesh: nx=50 ny=25 elems=1250 nodes=5151 dofs=10302 Lb=40.0
+Gravity elastic done, max |u|=7.5442e-03 m, time=0.1s
+--- F = 1.0000  c=10.000 phi=20.000 ---
+    it  1  |R|/fref = 2.024e-02
+    it  2  |R|/fref = 1.282e-01
+    it  3  |R|/fref = 2.561e-02
+    it  4  |R|/fref = 2.057e-03
+    it  5  |R|/fref = 6.185e-04
+    it  6  |R|/fref = 5.661e-05
+    it  7  |R|/fref = 1.212e-05
+    it  8  |R|/fref = 2.945e-07
+    ok=True it=8 rel=2.95e-07 max|u|=7.5825e-03 max|du|=1.7910e-04 t=0.7s
+--- F = 1.0100  c=9.901 phi=19.817 ---
+    it  1  |R|/fref = 7.107e-03
+    it  2  |R|/fref = 9.681e-03
+    it  3  |R|/fref = 4.519e-04
+    it  4  |R|/fref = 4.366e-04
+    it  5  |R|/fref = 3.535e-05
+    it  6  |R|/fref = 7.545e-07
+    ok=True it=6 rel=7.55e-07 max|u|=7.6020e-03 max|du|=4.1569e-05 t=1.2s
+--- F = 1.0200  c=9.804 phi=19.638 ---
+    it  1  |R|/fref = 6.528e-03
+    it  2  |R|/fref = 1.410e-02
+    it  3  |R|/fref = 6.573e-04
+    it  4  |R|/fref = 2.421e-04
+    it  5  |R|/fref = 1.386e-04
+    it  6  |R|/fref = 1.934e-04
+    it  7  |R|/fref = 3.525e-06
+    ok=True it=7 rel=3.52e-06 max|u|=7.6267e-03 max|du|=4.3673e-05 t=1.7s
+--- F = 1.0300  c=9.709 phi=19.462 ---
+    it  1  |R|/fref = 9.171e-03
+    it  2  |R|/fref = 5.615e-02
+    it  3  |R|/fref = 2.548e-03
+    it  4  |R|/fref = 2.957e-04
+    it  5  |R|/fref = 1.780e-04
+    it  6  |R|/fref = 3.400e-05
+    it  7  |R|/fref = 5.721e-07
+    ok=True it=7 rel=5.72e-07 max|u|=7.6564e-03 max|du|=4.5020e-05 t=2.2s
+--- F = 1.0400  c=9.615 phi=19.289 ---
+    it  1  |R|/fref = 1.000e-02
+    it  2  |R|/fref = 3.097e-02
+    it  3  |R|/fref = 1.757e-03
+    it  4  |R|/fref = 6.940e-04
+    it  5  |R|/fref = 3.510e-04
+    it  6  |R|/fref = 2.439e-04
+    it  7  |R|/fref = 4.243e-04
+    it  8  |R|/fref = 3.300e-03
+    it  9  |R|/fref = 2.182e-04
+    it 10  |R|/fref = 3.866e-05
+    it 11  |R|/fref = 1.373e-05
+    it 12  |R|/fref = 2.720e-07
+    ok=True it=12 rel=2.72e-07 max|u|=7.6898e-03 max|du|=4.5977e-05 t=3.2s
+--- F = 1.0500  c=9.524 phi=19.118 ---
+    it  1  |R|/fref = 9.594e-03
+    it  2  |R|/fref = 1.492e-02
+    it  3  |R|/fref = 9.028e-04
+    it  4  |R|/fref = 4.313e-04
+    it  5  |R|/fref = 2.010e-02
+    it  6  |R|/fref = 2.065e-03
+    it  7  |R|/fref = 6.606e-04
+    it  8  |R|/fref = 3.750e-03
+    it  9  |R|/fref = 2.626e-02
+    it 10  |R|/fref = 1.774e-03
+    it 11  |R|/fref = 6.679e-04
+    it 12  |R|/fref = 4.659e-04
+    it 13  |R|/fref = 4.236e-03
+    it 14  |R|/fref = 2.800e-02
+    it 15  |R|/fref = 1.795e-03
+    it 16  |R|/fref = 1.827e-03
+    it 17  |R|/fref = 5.465e-04
+    it 18  |R|/fref = 4.237e-03
+    it 19  |R|/fref = 2.769e-02
+    it 20  |R|/fref = 1.799e-03
+    it 21  |R|/fref = 1.914e-03
+    it 22  |R|/fref = 5.052e-04
+    it 23  |R|/fref = 4.169e-03
+    it 24  |R|/fref = 2.689e-02
+    it 25  |R|/fref = 1.809e-03
+    it 26  |R|/fref = 2.244e-03
+    it 27  |R|/fref = 5.115e-04
+    it 28  |R|/fref = 4.166e-03
+    it 29  |R|/fref = 2.689e-02
+    it 30  |R|/fref = 1.809e-03
+    it 31  |R|/fref = 2.244e-03
+    it 32  |R|/fref = 5.115e-04
+    it 33  |R|/fref = 4.166e-03
+    it 34  |R|/fref = 2.689e-02
+    it 35  |R|/fref = 1.809e-03
+    it 36  |R|/fref = 2.244e-03
+    it 37  |R|/fref = 5.115e-04
+    it 38  |R|/fref = 4.166e-03
+    it 39  |R|/fref = 2.689e-02
+    it 40  |R|/fref = 1.809e-03
+    it 41  |R|/fref = 2.244e-03
+    it 42  |R|/fref = 5.115e-04
+    it 43  |R|/fref = 4.166e-03
+    it 44  |R|/fref = 2.689e-02
+    it 45  |R|/fref = 1.809e-03
+    it 46  |R|/fref = 2.244e-03
+    it 47  |R|/fref = 5.115e-04
+    it 48  |R|/fref = 4.166e-03
+    it 49  |R|/fref = 2.689e-02
+    it 50  |R|/fref = 1.809e-03
+    it 51  |R|/fref = 2.244e-03
+    it 52  |R|/fref = 5.115e-04
+    it 53  |R|/fref = 4.166e-03
+    it 54  |R|/fref = 2.689e-02
+    it 55  |R|/fref = 1.809e-03
+    it 56  |R|/fref = 2.244e-03
+    it 57  |R|/fref = 5.115e-04
+    it 58  |R|/fref = 4.166e-03
+    it 59  |R|/fref = 2.689e-02
+    it 60  |R|/fref = 1.809e-03
+    ok=False it=60 rel=1.81e-03 max|u|=7.7271e-03 max|du|=4.6339e-05 t=8.6s
+*** Failure/non-convergence at F=1.0500
+Done: last_good_F=1.0400 fail_F=1.05 time=8.6s

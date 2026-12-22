@@ -1,0 +1,881 @@
+Mesh: nx=50 ny=25 elems=1250 nodes=5151 dofs=10302 Lb=40.0 mc3d=False
+Gravity elastic done, max |u|=7.5442e-03 m, time=0.1s
+--- F = 1.0200  c=9.804 phi=19.638  dF=0.0200 ---
+    it  1  |R|/fref = 2.482e-02
+    it  2  |R|/fref = 2.402e-02
+    it  3  |R|/fref = 7.381e-02
+    it  4  |R|/fref = 4.830e-03
+    it  5  |R|/fref = 9.559e-04
+    it  6  |R|/fref = 9.877e-04
+    it  7  |R|/fref = 2.827e-04
+    it  8  |R|/fref = 1.140e-04
+    ok=True it=8 rel=1.14e-04 max|u|=7.6274e-03 max|du|=2.6073e-04 t=0.7s
+--- F = 1.0400  c=9.615 phi=19.289  dF=0.0200 ---
+    it  1  |R|/fref = 1.524e-02
+    it  2  |R|/fref = 1.117e-01
+    it  3  |R|/fref = 6.857e-03
+    it  4  |R|/fref = 1.544e-03
+    it  5  |R|/fref = 7.361e-04
+    it  6  |R|/fref = 1.521e-02
+    it  7  |R|/fref = 1.077e-03
+    it  8  |R|/fref = 4.929e-04
+    it  9  |R|/fref = 3.023e-04
+    it 10  |R|/fref = 2.170e-04
+    it 11  |R|/fref = 3.404e-04
+    it 12  |R|/fref = 1.491e-02
+    it 13  |R|/fref = 1.076e-03
+    it 14  |R|/fref = 4.929e-04
+    it 15  |R|/fref = 3.023e-04
+    it 16  |R|/fref = 2.170e-04
+    it 17  |R|/fref = 3.404e-04
+    it 18  |R|/fref = 1.491e-02
+    it 19  |R|/fref = 1.076e-03
+    it 20  |R|/fref = 4.929e-04
+    it 21  |R|/fref = 3.023e-04
+    it 22  |R|/fref = 2.170e-04
+    it 23  |R|/fref = 3.404e-04
+    it 24  |R|/fref = 1.491e-02
+    it 25  |R|/fref = 1.076e-03
+    it 26  |R|/fref = 4.929e-04
+    it 27  |R|/fref = 3.023e-04
+    it 28  |R|/fref = 2.170e-04
+    it 29  |R|/fref = 3.404e-04
+    it 30  |R|/fref = 1.491e-02
+    it 31  |R|/fref = 1.076e-03
+    it 32  |R|/fref = 4.929e-04
+    it 33  |R|/fref = 3.023e-04
+    it 34  |R|/fref = 2.170e-04
+    it 35  |R|/fref = 3.404e-04
+    it 36  |R|/fref = 1.491e-02
+    it 37  |R|/fref = 1.076e-03
+    it 38  |R|/fref = 4.929e-04
+    it 39  |R|/fref = 3.023e-04
+    it 40  |R|/fref = 2.170e-04
+    ok=False it=40 rel=2.17e-04 max|u|=7.6908e-03 max|du|=9.1275e-05 t=4.2s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.0300  c=9.709 phi=19.462  dF=0.0100 ---
+    it  1  |R|/fref = 9.187e-03
+    it  2  |R|/fref = 4.137e-02
+    it  3  |R|/fref = 1.931e-03
+    it  4  |R|/fref = 3.366e-04
+    it  5  |R|/fref = 1.283e-04
+    ok=True it=5 rel=1.28e-04 max|u|=7.6572e-03 max|du|=4.5031e-05 t=4.5s
+--- F = 1.0440  c=9.579 phi=19.220  dF=0.0140 ---
+    it  1  |R|/fref = 1.273e-02
+    it  2  |R|/fref = 4.023e-02
+    it  3  |R|/fref = 2.340e-03
+    it  4  |R|/fref = 7.677e-04
+    it  5  |R|/fref = 2.719e-04
+    it  6  |R|/fref = 7.280e-03
+    it  7  |R|/fref = 6.846e-04
+    it  8  |R|/fref = 3.085e-04
+    it  9  |R|/fref = 2.662e-04
+    it 10  |R|/fref = 7.340e-03
+    it 11  |R|/fref = 6.847e-04
+    it 12  |R|/fref = 3.085e-04
+    it 13  |R|/fref = 2.662e-04
+    it 14  |R|/fref = 7.340e-03
+    it 15  |R|/fref = 6.847e-04
+    it 16  |R|/fref = 3.085e-04
+    it 17  |R|/fref = 2.662e-04
+    it 18  |R|/fref = 7.340e-03
+    it 19  |R|/fref = 6.847e-04
+    it 20  |R|/fref = 3.085e-04
+    it 21  |R|/fref = 2.662e-04
+    it 22  |R|/fref = 7.340e-03
+    it 23  |R|/fref = 6.847e-04
+    it 24  |R|/fref = 3.085e-04
+    it 25  |R|/fref = 2.662e-04
+    it 26  |R|/fref = 7.340e-03
+    it 27  |R|/fref = 6.847e-04
+    it 28  |R|/fref = 3.085e-04
+    it 29  |R|/fref = 2.662e-04
+    it 30  |R|/fref = 7.340e-03
+    it 31  |R|/fref = 6.847e-04
+    it 32  |R|/fref = 3.085e-04
+    it 33  |R|/fref = 2.662e-04
+    it 34  |R|/fref = 7.340e-03
+    it 35  |R|/fref = 6.847e-04
+    it 36  |R|/fref = 3.085e-04
+    it 37  |R|/fref = 2.662e-04
+    it 38  |R|/fref = 7.340e-03
+    it 39  |R|/fref = 6.847e-04
+    it 40  |R|/fref = 3.085e-04
+    ok=False it=40 rel=3.08e-04 max|u|=7.7054e-03 max|du|=6.4510e-05 t=8.0s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.0370  c=9.643 phi=19.340  dF=0.0070 ---
+    it  1  |R|/fref = 8.168e-03
+    it  2  |R|/fref = 6.319e-02
+    it  3  |R|/fref = 1.935e-03
+    it  4  |R|/fref = 1.138e-03
+    it  5  |R|/fref = 2.731e-04
+    it  6  |R|/fref = 1.754e-04
+    ok=True it=6 rel=1.75e-04 max|u|=7.6804e-03 max|du|=3.2230e-05 t=8.5s
+--- F = 1.0468  c=9.553 phi=19.172  dF=0.0098 ---
+    it  1  |R|/fref = 9.759e-03
+    it  2  |R|/fref = 1.028e-02
+    it  3  |R|/fref = 6.868e-04
+    it  4  |R|/fref = 3.064e-04
+    it  5  |R|/fref = 2.567e-02
+    it  6  |R|/fref = 2.165e-03
+    it  7  |R|/fref = 6.652e-04
+    it  8  |R|/fref = 2.751e-04
+    it  9  |R|/fref = 1.414e-03
+    it 10  |R|/fref = 3.222e-02
+    it 11  |R|/fref = 2.055e-03
+    it 12  |R|/fref = 8.397e-04
+    it 13  |R|/fref = 1.705e-03
+    it 14  |R|/fref = 2.177e-02
+    it 15  |R|/fref = 1.568e-03
+    it 16  |R|/fref = 6.883e-04
+    it 17  |R|/fref = 1.360e-03
+    it 18  |R|/fref = 1.798e-02
+    it 19  |R|/fref = 1.063e-03
+    it 20  |R|/fref = 4.320e-04
+    it 21  |R|/fref = 1.204e-03
+    it 22  |R|/fref = 1.535e-02
+    it 23  |R|/fref = 8.864e-04
+    it 24  |R|/fref = 1.498e-03
+    it 25  |R|/fref = 1.728e-02
+    it 26  |R|/fref = 1.064e-03
+    it 27  |R|/fref = 5.096e-04
+    it 28  |R|/fref = 1.505e-03
+    it 29  |R|/fref = 1.874e-02
+    it 30  |R|/fref = 1.231e-03
+    it 31  |R|/fref = 5.190e-04
+    it 32  |R|/fref = 1.495e-03
+    it 33  |R|/fref = 1.890e-02
+    it 34  |R|/fref = 1.227e-03
+    it 35  |R|/fref = 5.190e-04
+    it 36  |R|/fref = 1.495e-03
+    it 37  |R|/fref = 1.890e-02
+    it 38  |R|/fref = 1.227e-03
+    it 39  |R|/fref = 5.190e-04
+    it 40  |R|/fref = 1.495e-03
+    ok=False it=40 rel=1.49e-03 max|u|=7.7159e-03 max|du|=4.5207e-05 t=11.8s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.0419  c=9.598 phi=19.256  dF=0.0049 ---
+    it  1  |R|/fref = 5.760e-03
+    it  2  |R|/fref = 1.759e-02
+    it  3  |R|/fref = 8.209e-04
+    it  4  |R|/fref = 2.622e-04
+    it  5  |R|/fref = 2.260e-04
+    it  6  |R|/fref = 2.741e-03
+    it  7  |R|/fref = 2.676e-04
+    it  8  |R|/fref = 1.265e-04
+    ok=True it=8 rel=1.26e-04 max|u|=7.6976e-03 max|du|=2.2554e-05 t=12.4s
+--- F = 1.0468  c=9.553 phi=19.172  dF=0.0049 ---
+    it  1  |R|/fref = 5.487e-03
+    it  2  |R|/fref = 1.490e-02
+    it  3  |R|/fref = 1.032e-03
+    it  4  |R|/fref = 6.061e-04
+    it  5  |R|/fref = 3.614e-04
+    it  6  |R|/fref = 6.988e-03
+    it  7  |R|/fref = 4.039e-04
+    it  8  |R|/fref = 1.702e-04
+    ok=True it=8 rel=1.70e-04 max|u|=7.7159e-03 max|du|=2.2700e-05 t=13.0s
+--- F = 1.0517  c=9.508 phi=19.090  dF=0.0049 ---
+    it  1  |R|/fref = 5.735e-03
+    it  2  |R|/fref = 1.235e-02
+    it  3  |R|/fref = 7.505e-04
+    it  4  |R|/fref = 4.414e-04
+    it  5  |R|/fref = 3.852e-03
+    it  6  |R|/fref = 4.471e-04
+    it  7  |R|/fref = 4.953e-05
+    ok=True it=7 rel=4.95e-05 max|u|=7.7343e-03 max|du|=2.2840e-05 t=13.6s
+--- F = 1.0586  c=9.447 phi=18.975  dF=0.0069 ---
+    it  1  |R|/fref = 6.797e-03
+    it  2  |R|/fref = 2.153e-02
+    it  3  |R|/fref = 1.070e-03
+    it  4  |R|/fref = 3.511e-04
+    it  5  |R|/fref = 2.089e-03
+    it  6  |R|/fref = 1.857e-04
+    ok=True it=6 rel=1.86e-04 max|u|=7.7606e-03 max|du|=3.2132e-05 t=14.0s
+--- F = 1.0682  c=9.362 phi=18.816  dF=0.0096 ---
+    it  1  |R|/fref = 8.869e-03
+    it  2  |R|/fref = 8.435e-03
+    it  3  |R|/fref = 2.255e-03
+    it  4  |R|/fref = 2.376e-04
+    it  5  |R|/fref = 5.839e-06
+    ok=True it=5 rel=5.84e-06 max|u|=7.7986e-03 max|du|=4.5365e-05 t=14.4s
+--- F = 1.0816  c=9.245 phi=18.598  dF=0.0134 ---
+    it  1  |R|/fref = 1.129e-02
+    it  2  |R|/fref = 1.120e-02
+    it  3  |R|/fref = 1.703e-02
+    it  4  |R|/fref = 3.192e-02
+    it  5  |R|/fref = 1.336e-03
+    it  6  |R|/fref = 4.218e-04
+    it  7  |R|/fref = 2.376e-04
+    it  8  |R|/fref = 9.397e-05
+    ok=True it=8 rel=9.40e-05 max|u|=7.8553e-03 max|du|=6.4265e-05 t=15.1s
+--- F = 1.0951  c=9.132 phi=18.386  dF=0.0134 ---
+    it  1  |R|/fref = 1.085e-02
+    it  2  |R|/fref = 8.172e-02
+    it  3  |R|/fref = 3.310e-03
+    it  4  |R|/fref = 1.098e-03
+    it  5  |R|/fref = 2.009e-03
+    it  6  |R|/fref = 1.992e-04
+    ok=True it=6 rel=1.99e-04 max|u|=7.9128e-03 max|du|=6.5061e-05 t=15.6s
+--- F = 1.1139  c=8.978 phi=18.095  dF=0.0188 ---
+    it  1  |R|/fref = 1.359e-02
+    it  2  |R|/fref = 1.344e-02
+    it  3  |R|/fref = 4.247e-02
+    it  4  |R|/fref = 6.237e-02
+    it  5  |R|/fref = 2.859e-03
+    it  6  |R|/fref = 1.154e-03
+    it  7  |R|/fref = 2.590e-03
+    it  8  |R|/fref = 2.711e-04
+    it  9  |R|/fref = 1.150e-05
+    ok=True it=9 rel=1.15e-05 max|u|=7.9966e-03 max|du|=9.2830e-05 t=16.3s
+--- F = 1.1327  c=8.828 phi=17.814  dF=0.0188 ---
+    it  1  |R|/fref = 1.320e-02
+    it  2  |R|/fref = 1.248e-02
+    it  3  |R|/fref = 5.261e-02
+    it  4  |R|/fref = 2.222e-03
+    it  5  |R|/fref = 2.867e-03
+    it  6  |R|/fref = 8.748e-02
+    it  7  |R|/fref = 4.227e-03
+    it  8  |R|/fref = 3.680e-03
+    it  9  |R|/fref = 1.128e-03
+    it 10  |R|/fref = 7.655e-04
+    it 11  |R|/fref = 4.667e-04
+    it 12  |R|/fref = 2.013e-01
+    it 13  |R|/fref = 4.789e-03
+    it 14  |R|/fref = 1.825e-03
+    it 15  |R|/fref = 7.298e-04
+    it 16  |R|/fref = 6.126e-04
+    it 17  |R|/fref = 5.463e-04
+    it 18  |R|/fref = 2.054e-01
+    it 19  |R|/fref = 4.822e-03
+    it 20  |R|/fref = 1.807e-03
+    it 21  |R|/fref = 7.308e-04
+    it 22  |R|/fref = 6.125e-04
+    it 23  |R|/fref = 5.463e-04
+    it 24  |R|/fref = 2.054e-01
+    it 25  |R|/fref = 4.822e-03
+    it 26  |R|/fref = 1.807e-03
+    it 27  |R|/fref = 7.308e-04
+    it 28  |R|/fref = 6.125e-04
+    it 29  |R|/fref = 5.463e-04
+    it 30  |R|/fref = 2.054e-01
+    it 31  |R|/fref = 4.822e-03
+    it 32  |R|/fref = 1.807e-03
+    it 33  |R|/fref = 7.308e-04
+    it 34  |R|/fref = 6.125e-04
+    it 35  |R|/fref = 5.463e-04
+    it 36  |R|/fref = 2.054e-01
+    it 37  |R|/fref = 4.822e-03
+    it 38  |R|/fref = 1.807e-03
+    it 39  |R|/fref = 7.308e-04
+    it 40  |R|/fref = 6.125e-04
+    ok=False it=40 rel=6.13e-04 max|u|=8.0847e-03 max|du|=9.4396e-05 t=20.0s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.1233  c=8.902 phi=17.953  dF=0.0094 ---
+    it  1  |R|/fref = 7.477e-03
+    it  2  |R|/fref = 7.448e-03
+    it  3  |R|/fref = 7.039e-03
+    it  4  |R|/fref = 7.281e-03
+    it  5  |R|/fref = 1.197e-02
+    it  6  |R|/fref = 3.959e-03
+    it  7  |R|/fref = 7.588e-03
+    it  8  |R|/fref = 2.010e-03
+    it  9  |R|/fref = 2.303e-04
+    it 10  |R|/fref = 5.842e-05
+    ok=True it=10 rel=5.84e-05 max|u|=8.0404e-03 max|du|=4.6984e-05 t=20.9s
+--- F = 1.1327  c=8.828 phi=17.814  dF=0.0094 ---
+    it  1  |R|/fref = 7.855e-03
+    it  2  |R|/fref = 7.826e-03
+    it  3  |R|/fref = 7.617e-03
+    it  4  |R|/fref = 4.471e-02
+    it  5  |R|/fref = 2.053e-03
+    it  6  |R|/fref = 7.791e-04
+    it  7  |R|/fref = 4.588e-03
+    it  8  |R|/fref = 2.687e-04
+    it  9  |R|/fref = 7.710e-05
+    ok=True it=9 rel=7.71e-05 max|u|=8.0845e-03 max|du|=4.7129e-05 t=21.6s
+--- F = 1.1421  c=8.756 phi=17.676  dF=0.0094 ---
+    it  1  |R|/fref = 7.139e-03
+    it  2  |R|/fref = 7.001e-03
+    it  3  |R|/fref = 5.692e-02
+    it  4  |R|/fref = 1.718e-03
+    it  5  |R|/fref = 1.853e-03
+    it  6  |R|/fref = 2.932e-02
+    it  7  |R|/fref = 1.224e-03
+    it  8  |R|/fref = 1.028e-03
+    it  9  |R|/fref = 1.812e-01
+    it 10  |R|/fref = 6.159e-03
+    it 11  |R|/fref = 8.962e-02
+    it 12  |R|/fref = 1.874e-03
+    it 13  |R|/fref = 1.045e-03
+    it 14  |R|/fref = 7.454e-02
+    it 15  |R|/fref = 2.927e-03
+    it 16  |R|/fref = 9.351e-03
+    it 17  |R|/fref = 1.708e-03
+    it 18  |R|/fref = 2.925e-04
+    it 19  |R|/fref = 1.291e-04
+    ok=True it=19 rel=1.29e-04 max|u|=8.1293e-03 max|du|=4.7836e-05 t=23.3s
+--- F = 1.1515  c=8.684 phi=17.541  dF=0.0094 ---
+    it  1  |R|/fref = 7.437e-03
+    it  2  |R|/fref = 7.064e-03
+    it  3  |R|/fref = 7.217e-03
+    it  4  |R|/fref = 2.940e-03
+    it  5  |R|/fref = 1.709e-02
+    it  6  |R|/fref = 9.086e-03
+    it  7  |R|/fref = 5.806e-04
+    it  8  |R|/fref = 3.097e-04
+    it  9  |R|/fref = 6.652e-05
+    ok=True it=9 rel=6.65e-05 max|u|=8.1742e-03 max|du|=4.7800e-05 t=24.1s
+--- F = 1.1609  c=8.614 phi=17.407  dF=0.0094 ---
+    it  1  |R|/fref = 6.953e-03
+    it  2  |R|/fref = 6.707e-03
+    it  3  |R|/fref = 6.812e-03
+    it  4  |R|/fref = 6.749e-03
+    it  5  |R|/fref = 1.813e-02
+    it  6  |R|/fref = 9.547e-03
+    it  7  |R|/fref = 1.068e-02
+    it  8  |R|/fref = 3.177e-03
+    it  9  |R|/fref = 5.953e-04
+    it 10  |R|/fref = 3.341e-04
+    it 11  |R|/fref = 5.327e-05
+    ok=True it=11 rel=5.33e-05 max|u|=8.2194e-03 max|du|=4.8599e-05 t=25.0s
+--- F = 1.1704  c=8.544 phi=17.275  dF=0.0094 ---
+    it  1  |R|/fref = 6.923e-03
+    it  2  |R|/fref = 6.806e-03
+    it  3  |R|/fref = 6.809e-03
+    it  4  |R|/fref = 3.929e-02
+    it  5  |R|/fref = 1.494e-01
+    it  6  |R|/fref = 2.988e-03
+    it  7  |R|/fref = 7.691e-02
+    it  8  |R|/fref = 2.679e-03
+    it  9  |R|/fref = 9.234e-04
+    it 10  |R|/fref = 7.377e-04
+    it 11  |R|/fref = 1.227e-04
+    ok=True it=11 rel=1.23e-04 max|u|=8.2653e-03 max|du|=4.9416e-05 t=26.0s
+--- F = 1.1798  c=8.476 phi=17.146  dF=0.0094 ---
+    it  1  |R|/fref = 6.902e-03
+    it  2  |R|/fref = 6.800e-03
+    it  3  |R|/fref = 2.387e-02
+    it  4  |R|/fref = 2.759e-03
+    it  5  |R|/fref = 1.536e-02
+    it  6  |R|/fref = 5.528e-04
+    it  7  |R|/fref = 3.717e-04
+    it  8  |R|/fref = 2.582e-05
+    ok=True it=8 rel=2.58e-05 max|u|=8.3116e-03 max|du|=4.9998e-05 t=26.6s
+--- F = 1.1892  c=8.409 phi=17.018  dF=0.0094 ---
+    it  1  |R|/fref = 6.590e-03
+    it  2  |R|/fref = 6.530e-03
+    it  3  |R|/fref = 2.693e-02
+    it  4  |R|/fref = 1.254e-03
+    it  5  |R|/fref = 3.670e-04
+    it  6  |R|/fref = 1.257e-04
+    ok=True it=6 rel=1.26e-04 max|u|=8.3604e-03 max|du|=5.0554e-05 t=27.1s
+--- F = 1.2024  c=8.317 phi=16.842  dF=0.0132 ---
+    it  1  |R|/fref = 9.142e-03
+    it  2  |R|/fref = 8.998e-03
+    it  3  |R|/fref = 9.029e-03
+    it  4  |R|/fref = 2.674e-02
+    it  5  |R|/fref = 3.163e-02
+    it  6  |R|/fref = 2.664e-03
+    it  7  |R|/fref = 1.532e-03
+    it  8  |R|/fref = 1.111e-02
+    it  9  |R|/fref = 4.443e-04
+    it 10  |R|/fref = 1.096e-03
+    it 11  |R|/fref = 1.606e-04
+    ok=True it=11 rel=1.61e-04 max|u|=8.4305e-03 max|du|=7.3142e-05 t=28.1s
+--- F = 1.2155  c=8.227 phi=16.669  dF=0.0132 ---
+    it  1  |R|/fref = 8.469e-03
+    it  2  |R|/fref = 8.335e-03
+    it  3  |R|/fref = 8.344e-03
+    it  4  |R|/fref = 8.453e-03
+    it  5  |R|/fref = 4.109e-02
+    it  6  |R|/fref = 2.505e-03
+    it  7  |R|/fref = 9.536e-02
+    it  8  |R|/fref = 4.786e-03
+    it  9  |R|/fref = 1.614e-03
+    it 10  |R|/fref = 8.232e-04
+    it 11  |R|/fref = 1.631e-04
+    ok=True it=11 rel=1.63e-04 max|u|=8.5021e-03 max|du|=7.4915e-05 t=29.0s
+--- F = 1.2287  c=8.139 phi=16.500  dF=0.0132 ---
+    it  1  |R|/fref = 8.787e-03
+    it  2  |R|/fref = 8.658e-03
+    it  3  |R|/fref = 8.679e-03
+    it  4  |R|/fref = 4.664e-02
+    it  5  |R|/fref = 1.857e-02
+    it  6  |R|/fref = 1.014e-02
+    it  7  |R|/fref = 1.830e-03
+    it  8  |R|/fref = 7.004e-04
+    it  9  |R|/fref = 5.742e-04
+    it 10  |R|/fref = 3.319e-04
+    it 11  |R|/fref = 9.099e-06
+    ok=True it=11 rel=9.10e-06 max|u|=8.5760e-03 max|du|=7.7573e-05 t=30.0s
+--- F = 1.2419  c=8.052 phi=16.335  dF=0.0132 ---
+    it  1  |R|/fref = 8.375e-03
+    it  2  |R|/fref = 8.303e-03
+    it  3  |R|/fref = 8.354e-03
+    it  4  |R|/fref = 4.247e-02
+    it  5  |R|/fref = 4.443e-03
+    it  6  |R|/fref = 8.975e-03
+    it  7  |R|/fref = 5.679e-03
+    it  8  |R|/fref = 9.793e-04
+    it  9  |R|/fref = 6.012e-04
+    it 10  |R|/fref = 2.637e-04
+    it 11  |R|/fref = 4.255e-05
+    ok=True it=11 rel=4.26e-05 max|u|=8.6527e-03 max|du|=8.0866e-05 t=30.9s
+--- F = 1.2551  c=7.968 phi=16.172  dF=0.0132 ---
+    it  1  |R|/fref = 8.135e-03
+    it  2  |R|/fref = 8.053e-03
+    it  3  |R|/fref = 8.046e-03
+    it  4  |R|/fref = 7.860e-03
+    it  5  |R|/fref = 5.588e-03
+    it  6  |R|/fref = 1.091e-03
+    it  7  |R|/fref = 1.273e-03
+    it  8  |R|/fref = 6.673e-04
+    it  9  |R|/fref = 4.300e-04
+    it 10  |R|/fref = 2.777e-03
+    it 11  |R|/fref = 3.284e-03
+    it 12  |R|/fref = 1.992e-04
+    ok=True it=12 rel=1.99e-04 max|u|=8.7328e-03 max|du|=8.5888e-05 t=32.0s
+--- F = 1.2682  c=7.885 phi=16.013  dF=0.0132 ---
+    it  1  |R|/fref = 8.081e-03
+    it  2  |R|/fref = 8.051e-03
+    it  3  |R|/fref = 7.572e-03
+    it  4  |R|/fref = 7.513e-03
+    it  5  |R|/fref = 1.027e-02
+    it  6  |R|/fref = 2.822e-03
+    it  7  |R|/fref = 6.197e-03
+    it  8  |R|/fref = 6.046e-04
+    it  9  |R|/fref = 4.829e-04
+    it 10  |R|/fref = 8.182e-04
+    it 11  |R|/fref = 1.490e-02
+    it 12  |R|/fref = 5.575e-04
+    it 13  |R|/fref = 1.291e-03
+    it 14  |R|/fref = 1.596e-04
+    ok=True it=14 rel=1.60e-04 max|u|=8.8176e-03 max|du|=9.1434e-05 t=33.2s
+--- F = 1.2814  c=7.804 phi=15.857  dF=0.0132 ---
+    it  1  |R|/fref = 7.774e-03
+    it  2  |R|/fref = 7.744e-03
+    it  3  |R|/fref = 5.992e-02
+    it  4  |R|/fref = 2.321e-02
+    it  5  |R|/fref = 1.623e-01
+    it  6  |R|/fref = 1.152e-02
+    it  7  |R|/fref = 3.208e-02
+    it  8  |R|/fref = 9.754e-04
+    it  9  |R|/fref = 4.274e-04
+    it 10  |R|/fref = 2.562e-04
+    it 11  |R|/fref = 1.574e-04
+    ok=True it=11 rel=1.57e-04 max|u|=8.9124e-03 max|du|=1.0926e-04 t=34.2s
+--- F = 1.2946  c=7.724 phi=15.703  dF=0.0132 ---
+    it  1  |R|/fref = 7.501e-03
+    it  2  |R|/fref = 7.423e-03
+    it  3  |R|/fref = 7.209e-03
+    it  4  |R|/fref = 7.192e-03
+    it  5  |R|/fref = 6.891e-03
+    it  6  |R|/fref = 1.019e-02
+    it  7  |R|/fref = 4.025e-02
+    it  8  |R|/fref = 1.326e-02
+    it  9  |R|/fref = 3.901e-02
+    it 10  |R|/fref = 4.838e-03
+    it 11  |R|/fref = 7.705e-03
+    it 12  |R|/fref = 1.734e-02
+    it 13  |R|/fref = 1.879e-03
+    it 14  |R|/fref = 2.424e-03
+    it 15  |R|/fref = 1.978e-02
+    it 16  |R|/fref = 7.100e-04
+    it 17  |R|/fref = 2.594e-04
+    it 18  |R|/fref = 1.288e-01
+    it 19  |R|/fref = 2.763e-03
+    it 20  |R|/fref = 5.098e-03
+    it 21  |R|/fref = 3.306e-04
+    it 22  |R|/fref = 2.794e-03
+    it 23  |R|/fref = 1.543e-04
+    ok=True it=23 rel=1.54e-04 max|u|=9.0198e-03 max|du|=1.3925e-04 t=36.2s
+--- F = 1.3038  c=7.670 phi=15.598  dF=0.0092 ---
+    it  1  |R|/fref = 5.441e-03
+    it  2  |R|/fref = 5.434e-03
+    it  3  |R|/fref = 5.432e-03
+    it  4  |R|/fref = 5.337e-03
+    it  5  |R|/fref = 5.411e-03
+    it  6  |R|/fref = 5.388e-03
+    it  7  |R|/fref = 5.344e-03
+    it  8  |R|/fref = 5.170e-03
+    it  9  |R|/fref = 5.147e-03
+    it 10  |R|/fref = 1.731e-02
+    it 11  |R|/fref = 1.574e-02
+    it 12  |R|/fref = 6.769e-03
+    it 13  |R|/fref = 2.752e-02
+    it 14  |R|/fref = 2.747e-02
+    it 15  |R|/fref = 1.815e-03
+    it 16  |R|/fref = 1.448e-02
+    it 17  |R|/fref = 1.997e-03
+    it 18  |R|/fref = 1.216e-03
+    it 19  |R|/fref = 2.094e-02
+    it 20  |R|/fref = 2.456e-03
+    it 21  |R|/fref = 1.276e-03
+    it 22  |R|/fref = 2.226e-03
+    it 23  |R|/fref = 1.952e-02
+    it 24  |R|/fref = 2.432e-03
+    it 25  |R|/fref = 1.271e-03
+    it 26  |R|/fref = 2.235e-03
+    it 27  |R|/fref = 1.952e-02
+    it 28  |R|/fref = 2.432e-03
+    it 29  |R|/fref = 1.271e-03
+    it 30  |R|/fref = 2.235e-03
+    it 31  |R|/fref = 6.211e-03
+    it 32  |R|/fref = 1.257e-03
+    it 33  |R|/fref = 2.227e-03
+    it 34  |R|/fref = 1.945e-02
+    it 35  |R|/fref = 2.404e-03
+    it 36  |R|/fref = 1.271e-03
+    it 37  |R|/fref = 2.235e-03
+    it 38  |R|/fref = 6.211e-03
+    it 39  |R|/fref = 1.257e-03
+    it 40  |R|/fref = 2.227e-03
+    ok=False it=40 rel=2.23e-03 max|u|=9.1095e-03 max|du|=1.1208e-04 t=39.8s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.2992  c=7.697 phi=15.650  dF=0.0046 ---
+    it  1  |R|/fref = 2.936e-03
+    it  2  |R|/fref = 2.808e-03
+    it  3  |R|/fref = 2.878e-03
+    it  4  |R|/fref = 1.910e-02
+    it  5  |R|/fref = 7.537e-04
+    it  6  |R|/fref = 5.065e-02
+    it  7  |R|/fref = 7.127e-04
+    it  8  |R|/fref = 1.335e-02
+    it  9  |R|/fref = 3.206e-04
+    it 10  |R|/fref = 1.059e-04
+    ok=True it=10 rel=1.06e-04 max|u|=9.0625e-03 max|du|=5.8236e-05 t=40.7s
+--- F = 1.3038  c=7.670 phi=15.598  dF=0.0046 ---
+    it  1  |R|/fref = 2.924e-03
+    it  2  |R|/fref = 2.906e-03
+    it  3  |R|/fref = 2.858e-03
+    it  4  |R|/fref = 2.892e-03
+    it  5  |R|/fref = 2.065e-02
+    it  6  |R|/fref = 8.086e-04
+    it  7  |R|/fref = 3.665e-02
+    it  8  |R|/fref = 7.528e-04
+    it  9  |R|/fref = 1.854e-04
+    ok=True it=9 rel=1.85e-04 max|u|=9.1082e-03 max|du|=6.3406e-05 t=41.4s
+--- F = 1.3084  c=7.643 phi=15.545  dF=0.0046 ---
+    it  1  |R|/fref = 2.978e-03
+    it  2  |R|/fref = 2.974e-03
+    it  3  |R|/fref = 2.948e-03
+    it  4  |R|/fref = 2.862e-03
+    it  5  |R|/fref = 2.848e-03
+    it  6  |R|/fref = 2.784e-03
+    it  7  |R|/fref = 7.457e-03
+    it  8  |R|/fref = 7.180e-03
+    it  9  |R|/fref = 1.407e-03
+    it 10  |R|/fref = 4.250e-04
+    it 11  |R|/fref = 1.291e-04
+    ok=True it=11 rel=1.29e-04 max|u|=9.1601e-03 max|du|=7.5984e-05 t=42.3s
+--- F = 1.3130  c=7.616 phi=15.493  dF=0.0046 ---
+    it  1  |R|/fref = 2.944e-03
+    it  2  |R|/fref = 2.932e-03
+    it  3  |R|/fref = 2.786e-03
+    it  4  |R|/fref = 2.772e-03
+    it  5  |R|/fref = 2.837e-03
+    it  6  |R|/fref = 1.636e-02
+    it  7  |R|/fref = 5.081e-02
+    it  8  |R|/fref = 1.312e-03
+    it  9  |R|/fref = 4.409e-02
+    it 10  |R|/fref = 1.594e-03
+    it 11  |R|/fref = 4.716e-04
+    it 12  |R|/fref = 6.187e-04
+    it 13  |R|/fref = 7.011e-05
+    ok=True it=13 rel=7.01e-05 max|u|=9.2213e-03 max|du|=9.4587e-05 t=43.5s
+--- F = 1.3176  c=7.589 phi=15.442  dF=0.0046 ---
+    it  1  |R|/fref = 2.925e-03
+    it  2  |R|/fref = 2.911e-03
+    it  3  |R|/fref = 2.912e-03
+    it  4  |R|/fref = 2.822e-03
+    it  5  |R|/fref = 2.755e-03
+    it  6  |R|/fref = 2.811e-03
+    it  7  |R|/fref = 2.879e-03
+    it  8  |R|/fref = 9.085e-03
+    it  9  |R|/fref = 4.213e-02
+    it 10  |R|/fref = 7.624e-04
+    it 11  |R|/fref = 2.276e-04
+    it 12  |R|/fref = 1.412e-02
+    it 13  |R|/fref = 4.777e-04
+    it 14  |R|/fref = 1.001e-04
+    ok=True it=14 rel=1.00e-04 max|u|=9.2899e-03 max|du|=1.1431e-04 t=44.7s
+--- F = 1.3223  c=7.563 phi=15.390  dF=0.0046 ---
+    it  1  |R|/fref = 2.946e-03
+    it  2  |R|/fref = 2.928e-03
+    it  3  |R|/fref = 2.814e-03
+    it  4  |R|/fref = 2.675e-03
+    it  5  |R|/fref = 2.624e-03
+    it  6  |R|/fref = 2.697e-03
+    it  7  |R|/fref = 1.075e-02
+    it  8  |R|/fref = 4.135e-03
+    it  9  |R|/fref = 5.741e-04
+    it 10  |R|/fref = 1.071e-03
+    it 11  |R|/fref = 6.816e-04
+    it 12  |R|/fref = 4.637e-05
+    ok=True it=12 rel=4.64e-05 max|u|=9.3736e-03 max|du|=1.3176e-04 t=45.8s
+--- F = 1.3269  c=7.537 phi=15.339  dF=0.0046 ---
+    it  1  |R|/fref = 2.935e-03
+    it  2  |R|/fref = 2.924e-03
+    it  3  |R|/fref = 2.918e-03
+    it  4  |R|/fref = 2.877e-03
+    it  5  |R|/fref = 2.850e-03
+    it  6  |R|/fref = 2.840e-03
+    it  7  |R|/fref = 2.849e-03
+    it  8  |R|/fref = 2.810e-03
+    it  9  |R|/fref = 8.744e-03
+    it 10  |R|/fref = 8.568e-03
+    it 11  |R|/fref = 6.886e-03
+    it 12  |R|/fref = 2.303e-03
+    it 13  |R|/fref = 8.125e-04
+    it 14  |R|/fref = 3.747e-04
+    it 15  |R|/fref = 5.606e-04
+    it 16  |R|/fref = 3.706e-03
+    it 17  |R|/fref = 1.330e-02
+    it 18  |R|/fref = 1.045e-02
+    it 19  |R|/fref = 1.133e-02
+    it 20  |R|/fref = 1.178e-02
+    it 21  |R|/fref = 1.704e-02
+    it 22  |R|/fref = 5.926e-03
+    it 23  |R|/fref = 1.256e-03
+    it 24  |R|/fref = 5.039e-04
+    it 25  |R|/fref = 4.792e-04
+    it 26  |R|/fref = 3.043e-03
+    it 27  |R|/fref = 6.228e-03
+    it 28  |R|/fref = 4.170e-02
+    it 29  |R|/fref = 5.270e-03
+    it 30  |R|/fref = 4.454e-03
+    it 31  |R|/fref = 1.336e-02
+    it 32  |R|/fref = 2.852e-03
+    it 33  |R|/fref = 5.102e-03
+    it 34  |R|/fref = 1.989e-03
+    it 35  |R|/fref = 2.126e-02
+    it 36  |R|/fref = 3.054e-03
+    it 37  |R|/fref = 3.029e-03
+    it 38  |R|/fref = 1.812e-03
+    it 39  |R|/fref = 1.406e-01
+    it 40  |R|/fref = 3.972e-03
+    ok=False it=40 rel=3.97e-03 max|u|=9.4379e-03 max|du|=8.0463e-05 t=49.3s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.3246  c=7.550 phi=15.365  dF=0.0023 ---
+    it  1  |R|/fref = 1.607e-03
+    it  2  |R|/fref = 1.581e-03
+    it  3  |R|/fref = 1.606e-03
+    line search used best alpha=0.00012207 rn=1.607e-03
+    it  4  |R|/fref = 1.607e-03
+    it  5  |R|/fref = 1.607e-03
+    it  6  |R|/fref = 4.634e-03
+    it  7  |R|/fref = 3.920e-03
+    it  8  |R|/fref = 3.385e-04
+    it  9  |R|/fref = 5.913e-04
+    it 10  |R|/fref = 6.554e-05
+    ok=True it=10 rel=6.55e-05 max|u|=9.4222e-03 max|du|=7.2795e-05 t=50.1s
+--- F = 1.3269  c=7.537 phi=15.339  dF=0.0023 ---
+    it  1  |R|/fref = 1.648e-03
+    it  2  |R|/fref = 1.628e-03
+    it  3  |R|/fref = 1.625e-03
+    it  4  |R|/fref = 1.636e-03
+    it  5  |R|/fref = 1.580e-03
+    it  6  |R|/fref = 9.188e-03
+    it  7  |R|/fref = 9.047e-03
+    it  8  |R|/fref = 1.213e-03
+    it  9  |R|/fref = 3.337e-02
+    it 10  |R|/fref = 1.917e-01
+    it 11  |R|/fref = 7.214e-03
+    it 12  |R|/fref = 1.278e-02
+    it 13  |R|/fref = 1.700e-03
+    it 14  |R|/fref = 1.325e-02
+    it 15  |R|/fref = 1.998e-03
+    it 16  |R|/fref = 1.372e-03
+    it 17  |R|/fref = 8.613e-02
+    it 18  |R|/fref = 2.642e-01
+    it 19  |R|/fref = 3.371e-01
+    it 20  |R|/fref = 4.166e-03
+    it 21  |R|/fref = 5.810e-03
+    it 22  |R|/fref = 6.632e-03
+    it 23  |R|/fref = 6.140e-02
+    it 24  |R|/fref = 3.703e-03
+    it 25  |R|/fref = 6.848e-03
+    it 26  |R|/fref = 4.909e-02
+    it 27  |R|/fref = 4.994e-03
+    it 28  |R|/fref = 2.237e-03
+    it 29  |R|/fref = 1.900e-03
+    it 30  |R|/fref = 1.053e-01
+    it 31  |R|/fref = 2.224e-02
+    it 32  |R|/fref = 3.616e-03
+    it 33  |R|/fref = 2.535e-03
+    it 34  |R|/fref = 5.469e-03
+    it 35  |R|/fref = 4.699e-02
+    it 36  |R|/fref = 2.652e-03
+    it 37  |R|/fref = 3.248e-02
+    it 38  |R|/fref = 1.695e-03
+    it 39  |R|/fref = 1.301e-03
+    it 40  |R|/fref = 1.079e-03
+    ok=False it=40 rel=1.08e-03 max|u|=9.4528e-03 max|du|=3.8056e-05 t=53.5s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.3257  c=7.543 phi=15.352  dF=0.0012 ---
+    it  1  |R|/fref = 8.860e-04
+    it  2  |R|/fref = 8.724e-04
+    it  3  |R|/fref = 8.624e-04
+    it  4  |R|/fref = 8.595e-04
+    it  5  |R|/fref = 1.471e-03
+    it  6  |R|/fref = 1.182e-04
+    ok=True it=6 rel=1.18e-04 max|u|=9.4492e-03 max|du|=4.0418e-05 t=54.0s
+--- F = 1.3273  c=7.534 phi=15.334  dF=0.0016 ---
+    it  1  |R|/fref = 1.194e-03
+    it  2  |R|/fref = 1.194e-03
+    it  3  |R|/fref = 1.150e-03
+    it  4  |R|/fref = 4.634e-03
+    it  5  |R|/fref = 4.605e-03
+    it  6  |R|/fref = 1.734e-03
+    it  7  |R|/fref = 4.060e-03
+    it  8  |R|/fref = 9.094e-04
+    it  9  |R|/fref = 1.398e-03
+    it 10  |R|/fref = 2.808e-03
+    it 11  |R|/fref = 7.177e-04
+    it 12  |R|/fref = 2.417e-03
+    it 13  |R|/fref = 8.706e-04
+    it 14  |R|/fref = 1.260e-03
+    it 15  |R|/fref = 2.751e-03
+    it 16  |R|/fref = 7.169e-04
+    it 17  |R|/fref = 2.417e-03
+    it 18  |R|/fref = 8.706e-04
+    it 19  |R|/fref = 1.260e-03
+    it 20  |R|/fref = 1.622e-03
+    it 21  |R|/fref = 5.856e-04
+    it 22  |R|/fref = 1.859e-03
+    it 23  |R|/fref = 2.293e-03
+    it 24  |R|/fref = 1.709e-02
+    it 25  |R|/fref = 1.693e-02
+    it 26  |R|/fref = 6.099e-03
+    it 27  |R|/fref = 2.361e-03
+    it 28  |R|/fref = 1.590e-03
+    it 29  |R|/fref = 2.853e-03
+    it 30  |R|/fref = 1.844e-03
+    it 31  |R|/fref = 2.619e-03
+    it 32  |R|/fref = 6.832e-03
+    it 33  |R|/fref = 3.121e-03
+    it 34  |R|/fref = 6.487e-03
+    it 35  |R|/fref = 2.426e-03
+    it 36  |R|/fref = 2.183e-03
+    it 37  |R|/fref = 3.762e-03
+    it 38  |R|/fref = 5.026e-03
+    it 39  |R|/fref = 8.455e-04
+    it 40  |R|/fref = 1.994e-04
+    ok=True it=40 rel=1.99e-04 max|u|=9.5185e-03 max|du|=1.2185e-04 t=57.4s
+--- F = 1.3285  c=7.528 phi=15.322  dF=0.0011 ---
+    it  1  |R|/fref = 8.848e-04
+    line search used best alpha=0.00012207 rn=9.478e-04
+    it  2  |R|/fref = 9.478e-04
+    it  3  |R|/fref = 9.355e-04
+    it  4  |R|/fref = 9.272e-04
+    it  5  |R|/fref = 1.851e-03
+    it  6  |R|/fref = 1.949e-03
+    it  7  |R|/fref = 2.138e-03
+    it  8  |R|/fref = 1.710e-03
+    it  9  |R|/fref = 1.068e-02
+    it 10  |R|/fref = 3.839e-03
+    it 11  |R|/fref = 3.760e-03
+    it 12  |R|/fref = 2.435e-03
+    it 13  |R|/fref = 2.258e-02
+    it 14  |R|/fref = 2.846e-02
+    it 15  |R|/fref = 3.623e-03
+    it 16  |R|/fref = 4.115e-03
+    it 17  |R|/fref = 1.372e-02
+    it 18  |R|/fref = 1.962e-03
+    it 19  |R|/fref = 2.081e-03
+    it 20  |R|/fref = 1.876e-02
+    it 21  |R|/fref = 1.718e-03
+    it 22  |R|/fref = 1.437e-03
+    it 23  |R|/fref = 2.720e-03
+    it 24  |R|/fref = 9.031e-03
+    it 25  |R|/fref = 1.899e-03
+    it 26  |R|/fref = 1.291e-02
+    it 27  |R|/fref = 1.753e-02
+    it 28  |R|/fref = 2.360e-03
+    it 29  |R|/fref = 3.136e-03
+    it 30  |R|/fref = 6.447e-03
+    it 31  |R|/fref = 1.023e-02
+    it 32  |R|/fref = 2.169e-03
+    it 33  |R|/fref = 2.867e-03
+    it 34  |R|/fref = 3.479e-03
+    it 35  |R|/fref = 5.846e-03
+    it 36  |R|/fref = 3.453e-03
+    it 37  |R|/fref = 2.647e-03
+    it 38  |R|/fref = 2.549e-03
+    it 39  |R|/fref = 3.246e-03
+    it 40  |R|/fref = 5.108e-03
+    ok=False it=40 rel=5.11e-03 max|u|=9.6110e-03 max|du|=1.7144e-04 t=61.2s
+    step failed; reducing dF (fail_count=1)
+--- F = 1.3283  c=7.528 phi=15.323  dF=0.0010 ---
+    it  1  |R|/fref = 7.972e-04
+    it  2  |R|/fref = 7.967e-04
+    it  3  |R|/fref = 7.957e-04
+    it  4  |R|/fref = 7.908e-04
+    it  5  |R|/fref = 7.925e-04
+    it  6  |R|/fref = 7.783e-04
+    it  7  |R|/fref = 7.626e-04
+    it  8  |R|/fref = 7.487e-04
+    it  9  |R|/fref = 7.687e-04
+    it 10  |R|/fref = 7.842e-04
+    it 11  |R|/fref = 7.921e-04
+    it 12  |R|/fref = 7.924e-04
+    it 13  |R|/fref = 7.925e-04
+    line search used best alpha=0.00012207 rn=7.926e-04
+    it 14  |R|/fref = 7.926e-04
+    line search used best alpha=0.00012207 rn=7.926e-04
+    it 15  |R|/fref = 7.926e-04
+    line search used best alpha=0.00012207 rn=7.927e-04
+    it 16  |R|/fref = 7.927e-04
+    line search used best alpha=0.00012207 rn=7.928e-04
+    it 17  |R|/fref = 7.928e-04
+    line search used best alpha=0.00012207 rn=7.928e-04
+    it 18  |R|/fref = 7.928e-04
+    line search used best alpha=0.00012207 rn=7.929e-04
+    it 19  |R|/fref = 7.929e-04
+    line search used best alpha=0.00012207 rn=7.930e-04
+    it 20  |R|/fref = 7.930e-04
+    line search used best alpha=0.00012207 rn=7.930e-04
+    it 21  |R|/fref = 7.930e-04
+    line search used best alpha=0.00012207 rn=7.931e-04
+    it 22  |R|/fref = 7.931e-04
+    line search used best alpha=0.00012207 rn=7.932e-04
+    it 23  |R|/fref = 7.932e-04
+    line search used best alpha=0.00012207 rn=7.932e-04
+    it 24  |R|/fref = 7.932e-04
+    line search used best alpha=0.00012207 rn=7.933e-04
+    it 25  |R|/fref = 7.933e-04
+    line search used best alpha=0.00012207 rn=7.933e-04
+    it 26  |R|/fref = 7.933e-04
+    line search used best alpha=0.00012207 rn=7.934e-04
+    it 27  |R|/fref = 7.934e-04
+    line search used best alpha=0.00012207 rn=7.935e-04
+    it 28  |R|/fref = 7.935e-04
+    line search used best alpha=0.00012207 rn=7.935e-04
+    it 29  |R|/fref = 7.935e-04
+    line search used best alpha=0.00012207 rn=7.936e-04
+    it 30  |R|/fref = 7.936e-04
+    line search used best alpha=0.00012207 rn=7.937e-04
+    it 31  |R|/fref = 7.937e-04
+    line search used best alpha=0.00012207 rn=7.937e-04
+    it 32  |R|/fref = 7.937e-04
+    line search used best alpha=0.00012207 rn=7.938e-04
+    it 33  |R|/fref = 7.938e-04
+    line search used best alpha=0.00012207 rn=7.939e-04
+    it 34  |R|/fref = 7.939e-04
+    line search used best alpha=0.00012207 rn=7.939e-04
+    it 35  |R|/fref = 7.939e-04
+    line search used best alpha=0.00012207 rn=7.940e-04
+    it 36  |R|/fref = 7.940e-04
+    line search used best alpha=0.00012207 rn=7.941e-04
+    it 37  |R|/fref = 7.941e-04
+    line search used best alpha=0.00012207 rn=7.941e-04
+    it 38  |R|/fref = 7.941e-04
+    line search used best alpha=0.00012207 rn=7.942e-04
+    it 39  |R|/fref = 7.942e-04
+    line search used best alpha=0.00012207 rn=7.943e-04
+    it 40  |R|/fref = 7.943e-04
+    line search used best alpha=0.00012207 rn=7.943e-04
+    ok=False it=40 rel=7.94e-04 max|u|=9.5404e-03 max|du|=4.0517e-05 t=65.5s
+    step failed; reducing dF (fail_count=2)
+*** Failure at F=1.3283 (last good 1.3273)
+Done: last_good_F=1.3273 fail_F=1.3283319736799992 time=65.5s

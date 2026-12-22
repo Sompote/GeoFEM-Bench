@@ -1,0 +1,48 @@
+Mesh: 1344 elements, 4185 nodes, 8306 reduced dofs, footing nodes=33
+Stage1 V only converged: True time 0.11967015266418457
+  V reaction = 9.9999999999988  Ux= 2.118757914718913e-16  Uy= -0.0005856168583013917
+Stage1 H=  5.00: conv=True, it_tot=4, Ux=0.00046, Uy=-0.00059, Vreact=10.000
+Stage1 H= 10.00: conv=True, it_tot=6, Ux=0.00092, Uy=-0.00059, Vreact=10.000
+Stage1 H= 15.00: conv=True, it_tot=8, Ux=0.00139, Uy=-0.00059, Vreact=10.000
+Stage1 H= 20.00: conv=True, it_tot=10, Ux=0.00185, Uy=-0.00059, Vreact=10.000
+Stage1 H= 25.00: conv=True, it_tot=12, Ux=0.00231, Uy=-0.00059, Vreact=10.000
+Stage1 H= 30.00: conv=True, it_tot=14, Ux=0.00277, Uy=-0.00059, Vreact=10.000
+Stage1 H= 35.00: conv=True, it_tot=16, Ux=0.00323, Uy=-0.00059, Vreact=10.000
+Stage1 H= 40.00: conv=True, it_tot=18, Ux=0.00369, Uy=-0.00059, Vreact=10.000
+Stage1 H= 45.00: conv=True, it_tot=22, Ux=0.00416, Uy=-0.00059, Vreact=10.000
+Stage1 H= 50.00: conv=True, it_tot=26, Ux=0.00462, Uy=-0.00059, Vreact=10.000
+End stage 1: H=50, V=10.000, Uy=-0.000586, Ux=0.004621
+Done. Max V=501.999 kN/m at Uy=-0.10059. Total time 8.9s, newton its=104
+RESULT 16 16 28 V(-0.10)=501.911 time=8.9
+Mesh: 1624 elements, 5045 nodes, 10050 reduced dofs, footing nodes=21
+Stage1 V only converged: True time 0.23385381698608398
+  V reaction = 9.999999999998774  Ux= -4.784612789206917e-17  Uy= -0.0005858700258060213
+Stage1 H=  5.00: conv=True, it_tot=4, Ux=0.00046, Uy=-0.00059, Vreact=10.000
+Stage1 H= 10.00: conv=True, it_tot=6, Ux=0.00093, Uy=-0.00059, Vreact=10.000
+Stage1 H= 15.00: conv=True, it_tot=8, Ux=0.00139, Uy=-0.00059, Vreact=10.000
+Stage1 H= 20.00: conv=True, it_tot=10, Ux=0.00185, Uy=-0.00059, Vreact=10.000
+Stage1 H= 25.00: conv=True, it_tot=12, Ux=0.00232, Uy=-0.00059, Vreact=10.000
+Stage1 H= 30.00: conv=True, it_tot=14, Ux=0.00278, Uy=-0.00059, Vreact=10.000
+Stage1 H= 35.00: conv=True, it_tot=16, Ux=0.00324, Uy=-0.00059, Vreact=10.000
+Stage1 H= 40.00: conv=True, it_tot=18, Ux=0.00371, Uy=-0.00059, Vreact=10.000
+Stage1 H= 45.00: conv=True, it_tot=22, Ux=0.00417, Uy=-0.00059, Vreact=10.000
+Stage1 H= 50.00: conv=True, it_tot=26, Ux=0.00464, Uy=-0.00059, Vreact=10.000
+End stage 1: H=50, V=10.000, Uy=-0.000587, Ux=0.004637
+Done. Max V=486.596 kN/m at Uy=-0.10059. Total time 22.1s, newton its=124
+RESULT 10 24 28 V(-0.10)=486.562 time=22.1
+Mesh: 1764 elements, 5461 nodes, 10882 reduced dofs, footing nodes=21
+Stage1 V only converged: True time 0.19040703773498535
+  V reaction = 9.999999999991852  Ux= 3.0360728407495226e-18  Uy= -0.0005861364967483843
+Stage1 H=  5.00: conv=True, it_tot=4, Ux=0.00046, Uy=-0.00059, Vreact=10.000
+Stage1 H= 10.00: conv=True, it_tot=6, Ux=0.00093, Uy=-0.00059, Vreact=10.000
+Stage1 H= 15.00: conv=True, it_tot=8, Ux=0.00139, Uy=-0.00059, Vreact=10.000
+Stage1 H= 20.00: conv=True, it_tot=10, Ux=0.00185, Uy=-0.00059, Vreact=10.000
+Stage1 H= 25.00: conv=True, it_tot=12, Ux=0.00231, Uy=-0.00059, Vreact=10.000
+Stage1 H= 30.00: conv=True, it_tot=14, Ux=0.00278, Uy=-0.00059, Vreact=10.000
+Stage1 H= 35.00: conv=True, it_tot=16, Ux=0.00324, Uy=-0.00059, Vreact=10.000
+Stage1 H= 40.00: conv=True, it_tot=19, Ux=0.00370, Uy=-0.00059, Vreact=10.000
+Stage1 H= 45.00: conv=True, it_tot=23, Ux=0.00417, Uy=-0.00059, Vreact=10.000
+Stage1 H= 50.00: conv=True, it_tot=27, Ux=0.00463, Uy=-0.00059, Vreact=10.000
+End stage 1: H=50, V=10.000, Uy=-0.000587, Ux=0.004631
+Done. Max V=498.644 kN/m at Uy=-0.10059. Total time 21.7s, newton its=140
+RESULT 10 16 42 V(-0.10)=498.581 time=21.7

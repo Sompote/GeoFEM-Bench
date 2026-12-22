@@ -1,0 +1,118 @@
+[
+  {
+    "study": "outer",
+    "outer": 45.0,
+    "nel": 225,
+    "plastic_radius": 6.541841055682313,
+    "plastic_radius_sr": 6.613189929426039,
+    "wall_convergence_mm": 108.62566244068061
+  },
+  {
+    "study": "outer",
+    "outer": 90.0,
+    "nel": 261,
+    "plastic_radius": 6.575191058605692,
+    "plastic_radius_sr": 6.572211717194041,
+    "wall_convergence_mm": 113.46122883443363
+  },
+  {
+    "study": "outer",
+    "outer": 180.0,
+    "nel": 297,
+    "plastic_radius": 6.636355545558848,
+    "plastic_radius_sr": 6.555239357002933,
+    "wall_convergence_mm": 114.74434703057017
+  },
+  {
+    "study": "outer",
+    "outer": 450.0,
+    "nel": 344,
+    "plastic_radius": 6.614572114268876,
+    "plastic_radius_sr": 6.6058940425175185,
+    "wall_convergence_mm": 115.11670807205684
+  },
+  {
+    "study": "outer",
+    "outer": 900.0,
+    "nel": 379,
+    "plastic_radius": 6.6249053764606,
+    "plastic_radius_sr": 6.6147223563193736,
+    "wall_convergence_mm": 115.1687110676927
+  },
+  {
+    "study": "mesh",
+    "outer": 450.0,
+    "nel": 112,
+    "dr0": 0.04,
+    "q": 1.06,
+    "plastic_radius": 6.604249981429535,
+    "plastic_radius_sr": 6.579137780239577,
+    "wall_convergence_mm": 114.6387644396305
+  },
+  {
+    "study": "mesh",
+    "outer": 450.0,
+    "nel": 221,
+    "dr0": 0.02,
+    "q": 1.03,
+    "plastic_radius": 6.683227633264334,
+    "plastic_radius_sr": 6.551874507261373,
+    "wall_convergence_mm": 114.99243898268203
+  },
+  {
+    "study": "mesh",
+    "outer": 450.0,
+    "nel": 344,
+    "dr0": 0.01,
+    "q": 1.02,
+    "plastic_radius": 6.614572114268876,
+    "plastic_radius_sr": 6.6058940425175185,
+    "wall_convergence_mm": 115.11670807205684
+  },
+  {
+    "study": "mesh",
+    "outer": 450.0,
+    "nel": 484,
+    "dr0": 0.005,
+    "q": 1.015,
+    "plastic_radius": 6.605024946474055,
+    "plastic_radius_sr": 6.600013224407119,
+    "wall_convergence_mm": 115.1427372662289
+  },
+  {
+    "study": "steps",
+    "outer": 180.0,
+    "nel": 189,
+    "nsteps": 20,
+    "plastic_radius": 6.635261884349182,
+    "plastic_radius_sr": 6.618864852339196,
+    "wall_convergence_mm": 114.66034769310798
+  },
+  {
+    "study": "steps",
+    "outer": 180.0,
+    "nel": 189,
+    "nsteps": 40,
+    "plastic_radius": 6.635261884349182,
+    "plastic_radius_sr": 6.618864852339199,
+    "wall_convergence_mm": 114.66034769310843
+  },
+  {
+    "study": "steps",
+    "outer": 180.0,
+    "nel": 189,
+    "nsteps": 80,
+    "plastic_radius": 6.635261884349182,
+    "plastic_radius_sr": 6.6188648523391915,
+    "wall_convergence_mm": 114.66034769310694
+  },
+  {
+    "study": "steps",
+    "outer": 180.0,
+    "nel": 189,
+    "nsteps": 160,
+    "plastic_radius": 6.635261884349182,
+    "plastic_radius_sr": 6.618864852339199,
+    "wall_convergence_mm": 114.66034769310838
+  }
+]

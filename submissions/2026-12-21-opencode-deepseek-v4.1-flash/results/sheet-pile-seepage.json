@@ -1,0 +1,7 @@
+{
+  "task": "sheet-pile-seepage",
+  "software": "scikit-fem 12.0.2 (Python 3.11; NumPy 2.4.6, SciPy 1.17.1)",
+  "quantities": {
+    "flow_rate": 1.7300234996442628e-05
+  }
+}

@@ -1,0 +1,21 @@
+Matplotlib is building the font cache; this may take a moment.
+Rankine analytical c=0: Ka=0.333333, Kp=3.000000, P_active=75.0000, P_passive=675.0000
+c=0.0 mesh 10x 5 ACTIVE  Pmin= 75.0000 at disp=-0.0134  (0.33s)  theory c=0.0: 75.0000
+c=0.0 mesh 10x 5 PASSIVE Pmax=675.0000 at disp=+0.3800  (0.18s)  theory c=0.0: 675.0000
+c=0.0 mesh 20x10 ACTIVE  Pmin= 75.0000 at disp=-0.0138  (1.07s)  theory c=0.0: 75.0000
+c=0.0 mesh 20x10 PASSIVE Pmax=675.0000 at disp=+0.2000  (0.55s)  theory c=0.0: 675.0000
+c=0.0 mesh 30x15 ACTIVE  Pmin= 75.0000 at disp=-0.0136  (2.46s)  theory c=0.0: 75.0000
+c=0.0 mesh 30x15 PASSIVE Pmax=675.0000 at disp=+0.2000  (1.32s)  theory c=0.0: 675.0000
+step 134 delta -0.0135: Newton did not converge, rnorm=2.385e-03
+c=0.0 mesh 40x20 ACTIVE  Pmin= 75.0000 at disp=-0.0135  (10.06s)  theory c=0.0: 75.0000
+c=0.0 mesh 40x20 PASSIVE Pmax=675.0000 at disp=+0.2000  (2.63s)  theory c=0.0: 675.0000
+c=0.1 mesh 10x 5 ACTIVE  Pmin= 74.4226 at disp=-0.0200  (0.35s)  theory c=0.1: 74.4226
+c=0.1 mesh 10x 5 PASSIVE Pmax=676.7321 at disp=+0.3800  (0.18s)  theory c=0.1: 676.7321
+c=0.1 mesh 20x10 ACTIVE  Pmin= 74.4226 at disp=-0.0138  (0.91s)  theory c=0.1: 74.4226
+c=0.1 mesh 20x10 PASSIVE Pmax=676.7321 at disp=+0.2000  (0.58s)  theory c=0.1: 676.7321
+c=0.1 mesh 30x15 ACTIVE  Pmin= 74.4226 at disp=-0.0136  (2.50s)  theory c=0.1: 74.4226
+c=0.1 mesh 30x15 PASSIVE Pmax=676.7321 at disp=+0.2000  (1.30s)  theory c=0.1: 676.7321
+step 135 delta -0.013600000000000001: Newton did not converge, rnorm=2.944e-03
+c=0.1 mesh 40x20 ACTIVE  Pmin= 74.4226 at disp=-0.0137  (9.43s)  theory c=0.1: 74.4226
+c=0.1 mesh 40x20 PASSIVE Pmax=676.7321 at disp=+0.2100  (2.49s)  theory c=0.1: 676.7321
+saved results_summary.json, results_curves.csv, thrust_curves.png

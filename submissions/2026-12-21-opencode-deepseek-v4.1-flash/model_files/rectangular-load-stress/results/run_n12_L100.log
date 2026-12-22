@@ -1,0 +1,45 @@
+mesh x:30 y:30 z:41  elems:33640  nodes:36900  dofs:110700
+loaded top facets: 144, total applied force -100.000000 kN (expected -100)
+constrained dofs: 5820, free: 104880
+CG info 0
+stiffness assembly done before solve; solve 11.92s total 15.66s
+{
+  "sigma_z_1m": 69.8390741718899,
+  "sigma_z_1m_vol": 69.8390741718899,
+  "node_1": 7200,
+  "displacement_z_1m": -0.006629762426314031,
+  "sigma_z_2m": 33.52047099853226,
+  "sigma_z_2m_vol": 33.52047099853226,
+  "node_2": 14400,
+  "displacement_z_2m": -0.004230927592388455
+}
+axis stress profile z<=4:
+  z=  0.000  sigma_zz=  105.8357
+  z=  0.125  sigma_zz=   99.4030
+  z=  0.250  sigma_zz=   98.1372
+  z=  0.375  sigma_zz=   95.7698
+  z=  0.500  sigma_zz=   92.1525
+  z=  0.625  sigma_zz=   87.4205
+  z=  0.750  sigma_zz=   81.8862
+  z=  0.875  sigma_zz=   75.9155
+  z=  1.000  sigma_zz=   69.8391
+  z=  1.125  sigma_zz=   63.9086
+  z=  1.250  sigma_zz=   58.2908
+  z=  1.375  sigma_zz=   53.0794
+  z=  1.500  sigma_zz=   48.3142
+  z=  1.625  sigma_zz=   43.9993
+  z=  1.750  sigma_zz=   40.1163
+  z=  1.875  sigma_zz=   36.6352
+  z=  2.000  sigma_zz=   33.5205
+  z=  2.125  sigma_zz=   30.7354
+  z=  2.250  sigma_zz=   28.2443
+  z=  2.375  sigma_zz=   26.0141
+  z=  2.500  sigma_zz=   24.0145
+  z=  2.625  sigma_zz=   22.2185
+  z=  2.750  sigma_zz=   20.6019
+  z=  2.875  sigma_zz=   19.1437
+  z=  3.000  sigma_zz=   17.8250
+  z=  3.125  sigma_zz=   16.4724
+  z=  3.306  sigma_zz=   14.9234
+  z=  3.569  sigma_zz=   13.0388
+  z=  3.950  sigma_zz=   10.8828

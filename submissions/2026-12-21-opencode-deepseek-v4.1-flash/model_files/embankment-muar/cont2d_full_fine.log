@@ -1,0 +1,40 @@
+reached H2 t 6.8 set 0.08778672406271042
+  H=2.125 lift5 f=0.250 set=0.0931 rn=9.5e-05 t=0.2
+  H=2.250 lift5 f=0.500 set=0.0987 rn=1.2e-09 t=0.4
+  H=2.375 lift5 f=0.750 set=0.1049 rn=9.1e-05 t=0.5
+  H=2.500 lift5 f=1.000 set=0.1114 rn=9.7e-09 t=0.8
+  after consol H=2.50 set=0.1173 t=9.4
+  H=2.625 lift6 f=0.250 set=0.1249 rn=5.3e-09 t=0.2
+  H=2.750 lift6 f=0.500 set=0.1333 rn=1.2e-09 t=0.4
+  H=2.875 lift6 f=0.750 set=0.1422 rn=1.1e-09 t=0.7
+  H=3.000 lift6 f=1.000 set=0.1516 rn=6.1e-08 t=0.9
+  after consol H=3.00 set=0.1588 t=11.6
+  H=3.125 lift7 f=0.250 set=0.1694 rn=3.1e-08 t=0.2
+  H=3.250 lift7 f=0.500 set=0.1812 rn=6.1e-08 t=0.5
+  H=3.375 lift7 f=0.750 set=0.1938 rn=1.1e-06 t=0.7
+  H=3.500 lift7 f=1.000 set=0.2074 rn=1.6e-07 t=0.9
+  after consol H=3.50 set=0.2155 t=13.7
+  H=3.625 lift8 f=0.250 set=0.2301 rn=1.4e-06 t=0.2
+  H=3.750 lift8 f=0.500 set=0.2467 rn=2.4e-07 t=0.5
+  H=3.875 lift8 f=0.750 set=0.2647 rn=3.2e-07 t=0.7
+  H=4.000 lift8 f=1.000 set=0.2844 rn=4.2e-07 t=0.9
+  after consol H=4.00 set=0.2932 t=15.6
+  H=4.125 lift9 f=0.250 set=0.3137 rn=1.5e-05 t=0.2
+  H=4.250 lift9 f=0.500 set=0.3371 rn=1.8e-06 t=0.5
+  H=4.375 lift9 f=0.750 set=0.3633 rn=1.2e-06 t=0.7
+  H=4.500 lift9 f=1.000 set=0.3929 rn=3.0e-05 t=0.9
+  after consol H=4.50 set=0.4031 t=17.7
+  H=4.625 lift10 f=0.250 set=0.4345 rn=5.2e-05 t=0.2
+  H=4.750 lift10 f=0.500 set=0.4709 rn=8.4e-06 t=0.5
+  H=4.875 lift10 f=0.750 set=0.5124 rn=1.2e-05 t=0.7
+  H=5.000 lift10 f=1.000 set=0.5604 rn=9.7e-10 t=1.0
+  after consol H=5.00 set=0.5732 t=20.3
+  H=5.125 lift11 f=0.250 set=0.6227 rn=1.4e-05 t=0.3
+  H=5.250 lift11 f=0.500 set=0.6822 rn=2.2e-09 t=0.6
+  H=5.375 lift11 f=0.750 set=0.7538 rn=2.4e-04 t=0.9
+  FAIL attempt lift11 f=1.000 rn=3.07e+00
+  H=5.438 lift11 f=0.875 set=0.7942 rn=1.1e-05 t=5.2
+  FAIL attempt lift11 f=1.000 rn=6.89e+00
+  H=5.484 lift11 f=0.969 set=0.8269 rn=6.7e-07 t=9.5
+  H=5.500 lift11 f=1.000 set=0.8382 rn=1.6e-04 t=9.7
+FAIL consolidation lift 11 0 2.810075372836622

@@ -1,0 +1,26 @@
+mesh: 5670 nodes, 2900 elems built in 0.0s
+shape functions in 0.0s
+matrices in 0.0s
+restored H5 plastic set 0.744550464355415
+after consol H5 0.7747373562555887 t 78.88612985610962
+lift11 H=5.125 f=0.250 set=0.8767 rn=1.5e-04 t=89
+lift11 H=5.250 f=0.500 set=1.0211 rn=8.3e-08 t=100
+lift11 H=5.375 f=0.750 set=1.2339 rn=3.9e-04 t=111
+lift11 H=5.500 f=1.000 set=1.5750 rn=1.8e-07 t=123
+after consol lift11 H=5.50 set=1.6626 t=229
+lift12 H=5.625 f=0.250 set=1.9576 rn=1.5e-03 t=243
+lift12 H=5.750 f=0.500 set=2.5089 rn=3.3e-04 t=279
+lift12 H=5.875 f=0.750 set=3.2771 rn=5.8e-05 t=301
+lift12 H=6.000 f=1.000 set=4.2671 rn=1.3e-04 t=322
+after consol lift12 H=6.00 set=4.4676 t=451
+lift13 H=6.125 f=0.250 set=5.1799 rn=4.3e-05 t=482
+lift13 H=6.250 f=0.500 set=6.1559 rn=4.3e-04 t=504
+lift13 H=6.375 f=0.750 set=7.1419 rn=1.4e-05 t=523
+lift13 H=6.500 f=1.000 set=8.0991 rn=5.0e-06 t=543
+after consol lift13 H=6.50 set=8.2892 t=693
+lift14 H=6.625 f=0.250 set=8.9335 rn=1.6e-08 t=725
+lift14 H=6.750 f=0.500 set=9.7705 rn=6.0e-05 t=747
+lift14 H=6.875 f=0.750 set=10.6205 rn=1.6e-04 t=768
+lift14 H=7.000 f=1.000 set=11.4533 rn=1.2e-03 t=788
+after consol lift14 H=7.00 set=11.6443 t=967
+done all

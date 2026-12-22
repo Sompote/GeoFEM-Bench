@@ -1,0 +1,59 @@
+nodes 378 elems 229 soil 156 fill 73
+center node 0 [0. 0.]
+=== Lift 1 plastic H=0.5 m (2 load substeps) ===
+=== Lift 1 consolidation H=0.5 m (2 time substeps) ===
+=== Lift 2 plastic H=1.0 m (2 load substeps) ===
+=== Lift 2 consolidation H=1.0 m (2 time substeps) ===
+=== Lift 3 plastic H=1.5 m (2 load substeps) ===
+=== Lift 3 consolidation H=1.5 m (2 time substeps) ===
+=== Lift 4 plastic H=2.0 m (2 load substeps) ===
+=== Lift 4 consolidation H=2.0 m (2 time substeps) ===
+=== Lift 5 plastic H=2.5 m (2 load substeps) ===
+=== Lift 5 consolidation H=2.5 m (2 time substeps) ===
+=== Lift 6 plastic H=3.0 m (2 load substeps) ===
+=== Lift 6 consolidation H=3.0 m (2 time substeps) ===
+=== Lift 7 plastic H=3.5 m (2 load substeps) ===
+=== Lift 7 consolidation H=3.5 m (2 time substeps) ===
+=== Lift 8 plastic H=4.0 m (2 load substeps) ===
+=== Lift 8 consolidation H=4.0 m (2 time substeps) ===
+=== Lift 9 plastic H=4.5 m (2 load substeps) ===
+=== Lift 9 consolidation H=4.5 m (2 time substeps) ===
+=== Lift 10 plastic H=5.0 m (2 load substeps) ===
+=== Lift 10 consolidation H=5.0 m (2 time substeps) ===
+=== Lift 11 plastic H=5.5 m (2 load substeps) ===
+=== Lift 11 consolidation H=5.5 m (2 time substeps) ===
+=== Lift 12 plastic H=6.0 m (2 load substeps) ===
+=== Lift 12 consolidation H=6.0 m (2 time substeps) ===
+=== Lift 13 plastic H=6.5 m (2 load substeps) ===
+=== Lift 13 consolidation H=6.5 m (2 time substeps) ===
+=== Lift 14 plastic H=7.0 m (2 load substeps) ===
+=== Lift 14 consolidation H=7.0 m (2 time substeps) ===
+TOTAL 2.1186470985412598 failed None
+plastic 1    H=0.5 set=0.01455 pnorm=122
+consol 1     H=0.5 set=0.01815 pnorm=91.3
+plastic 2    H=1.0 set=0.03523 pnorm=191
+consol 2     H=1.0 set=0.04022 pnorm=175
+plastic 3    H=1.5 set=0.05761 pnorm=272
+consol 3     H=1.5 set=0.06316 pnorm=260
+plastic 4    H=2.0 set=0.07989 pnorm=357
+consol 4     H=2.0 set=0.08559 pnorm=347
+plastic 5    H=2.5 set=0.11138 pnorm=437
+consol 5     H=2.5 set=0.11729 pnorm=431
+plastic 6    H=3.0 set=0.15087 pnorm=524
+consol 6     H=3.0 set=0.15779 pnorm=518
+plastic 7    H=3.5 set=0.20883 pnorm=605
+consol 7     H=3.5 set=0.21709 pnorm=599
+plastic 8    H=4.0 set=0.28508 pnorm=690
+consol 8     H=4.0 set=0.29486 pnorm=684
+plastic 9    H=4.5 set=0.38873 pnorm=778
+consol 9     H=4.5 set=0.40035 pnorm=772
+plastic 10   H=5.0 set=0.53445 pnorm=855
+consol 10    H=5.0 set=0.54855 pnorm=849
+plastic 11   H=5.5 set=0.75020 pnorm=935
+consol 11    H=5.5 set=0.77076 pnorm=926
+plastic 12   H=6.0 set=1.02743 pnorm=993
+consol 12    H=6.0 set=1.05437 pnorm=984
+plastic 13   H=6.5 set=1.37546 pnorm=1.05e+03
+consol 13    H=6.5 set=1.40864 pnorm=1.04e+03
+plastic 14   H=7.0 set=1.78821 pnorm=1.09e+03
+consol 14    H=7.0 set=1.82495 pnorm=1.08e+03

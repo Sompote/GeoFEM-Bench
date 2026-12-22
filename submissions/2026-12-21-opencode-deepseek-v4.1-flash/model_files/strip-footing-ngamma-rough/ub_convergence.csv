@@ -1,0 +1,6 @@
+mesh,triangles,h_min_m,nfac16_q_ub_kPa,cone_extrap_q_ub_kPa
+small,648,0.125,561.17,525.9
+coarse,2592,0.0625,407.10,383.5
+medium,5832,0.041667,364.10,343.3
+fine,9800,0.03125,343.65,324.3
+ultrafine,15138,0.025,331.28,312.7
